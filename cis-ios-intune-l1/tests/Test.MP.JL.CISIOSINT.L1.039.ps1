@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationPasscodeBlockSimple {
         Id           = 'MP.JL.CISIOSINT.L1.039',
         Title        = 'Block simple passwords is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Password',
         ResourceType = 'Policy',
         Severity     = 'High',

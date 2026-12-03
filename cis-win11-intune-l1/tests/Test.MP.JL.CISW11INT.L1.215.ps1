@@ -3,7 +3,7 @@ function Test-JLSearchAllowsearchtouselocation {
         Id           = 'MP.JL.CISW11INT.L1.215',
         Title        = 'Allow Search To Use Location is set to Block',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Search',
         ResourceType = 'Policy',
         Severity     = 'Medium',

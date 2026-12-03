@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLSecurityLSecurityform
         Id           = 'MP.JL.CISOFFINT.L1.149',
         Title        = 'Allow users to demote attachments to Level 2 is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Form Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

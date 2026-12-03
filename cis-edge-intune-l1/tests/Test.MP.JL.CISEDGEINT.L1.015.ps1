@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev138PolicyMicrosoftEdgeNetworkLocalnetworkaccessres
         Id           = 'MP.JL.CISEDGEINT.L1.015',
         Title        = 'Specifies whether to block requests from public websites to devices on a user''s local network is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Network settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

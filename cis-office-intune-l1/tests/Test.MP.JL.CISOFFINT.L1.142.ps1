@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLSecurityLCryptography
         Id           = 'MP.JL.CISOFFINT.L1.142',
         Title        = 'Missing CRLs is set to Enabled: Error',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Signature Status dialog box',
         ResourceType = 'Policy',
         Severity     = 'Medium',

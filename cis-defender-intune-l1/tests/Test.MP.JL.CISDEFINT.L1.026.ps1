@@ -3,7 +3,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockprocesscreationsfrompsex
         Id           = 'MP.JL.CISDEFINT.L1.026',
         Title        = 'ASR: Block process creations originating from PSExec and WMI commands is set to Audit or Block',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'High',

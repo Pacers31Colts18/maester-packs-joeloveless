@@ -3,7 +3,7 @@ function Test-JLWindows10CompliancePolicyBitLockerEnabled {
         Id           = 'MP.JL.CISW11INT.L1.301',
         Title        = 'Require BitLocker is set to Require',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device compliance',
         Area         = 'Device Compliance - Device Health',
         ResourceType = 'Policy',
         Severity     = 'Medium',

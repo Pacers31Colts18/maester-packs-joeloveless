@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev104PolicyMicrosoftEdgeImportoneachlaunch {
         Id           = 'MP.JL.CISEDGEINT.L1.028',
         Title        = 'Allow import of data from other browsers on each Microsoft Edge launch is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

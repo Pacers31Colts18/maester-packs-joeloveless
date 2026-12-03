@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev117PolicyMicrosoftEdgeInternetexplorerintegrationz
         Id           = 'MP.JL.CISEDGEINT.L1.044',
         Title        = 'Automatically open downloaded MHT or MHTML files from the web in Internet Explorer mode is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

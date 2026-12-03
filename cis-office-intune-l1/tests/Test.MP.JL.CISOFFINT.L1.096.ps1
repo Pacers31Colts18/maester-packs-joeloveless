@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLSecuritysettingsLSupp
         Id           = 'MP.JL.CISOFFINT.L1.096',
         Title        = 'Suppress hyperlink warnings is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

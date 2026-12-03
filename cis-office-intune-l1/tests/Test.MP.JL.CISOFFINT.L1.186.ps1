@@ -3,7 +3,7 @@ function Test-JLUserPpt16v2PolicyLPptLPowerpointoptionsLSecurityLTrustcenterLFil
         Id           = 'MP.JL.CISOFFINT.L1.186',
         Title        = 'PowerPoint 97-2003 presentations, shows, templates and add-in files is set to Enabled: Open/Save blocked, use open policy',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'File Block Settings',
         ResourceType = 'Policy',
         Severity     = 'High',

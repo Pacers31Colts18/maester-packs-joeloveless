@@ -3,7 +3,7 @@ function Test-JLUserPpt16v2PolicyLMicrosoftofficepowerpointLPowerpointoptionsLSa
         Id           = 'MP.JL.CISOFFINT.L1.175',
         Title        = 'Default file format is set to Enabled: PowerPoint Presentation (*pptx)',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Save',
         ResourceType = 'Policy',
         Severity     = 'High',

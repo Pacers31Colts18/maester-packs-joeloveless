@@ -3,7 +3,7 @@ function Test-JLFirewallMdmstorePublicprofileLogmaxfilesize {
         Id           = 'MP.JL.CISW11INT.L1.161',
         Title        = 'Enable Public Network Firewall: Log Max File Size is set to True: 16,384 KB or more',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Firewall',
         ResourceType = 'Policy',
         Severity     = 'High',

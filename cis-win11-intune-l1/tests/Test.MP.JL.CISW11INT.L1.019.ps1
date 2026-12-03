@@ -3,7 +3,7 @@ function Test-JLAdmxNetworkconnectionsNcStddomainusersetlocation {
         Id           = 'MP.JL.CISW11INT.L1.019',
         Title        = 'Require domain users to elevate when setting a network''s location is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Network Connections',
         ResourceType = 'Policy',
         Severity     = 'Medium',

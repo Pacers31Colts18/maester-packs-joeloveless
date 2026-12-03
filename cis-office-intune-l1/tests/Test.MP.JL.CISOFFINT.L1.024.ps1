@@ -3,7 +3,7 @@ function Test-JLUserAccess16v2PolicyLMicrosoftofficeaccessLMiscellaneousLDefault
         Id           = 'MP.JL.CISOFFINT.L1.024',
         Title        = 'Default file format is set to Enabled: Access 2007',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Miscellaneous',
         ResourceType = 'Policy',
         Severity     = 'Medium',

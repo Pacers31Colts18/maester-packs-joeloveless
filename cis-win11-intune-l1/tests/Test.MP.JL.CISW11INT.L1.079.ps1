@@ -3,7 +3,7 @@ function Test-JLFileexplorerTurnoffdataexecutionpreventionforexplorer {
         Id           = 'MP.JL.CISW11INT.L1.079',
         Title        = 'Turn off Data Execution Prevention for Explorer is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'File Explorer',
         ResourceType = 'Policy',
         Severity     = 'Medium',

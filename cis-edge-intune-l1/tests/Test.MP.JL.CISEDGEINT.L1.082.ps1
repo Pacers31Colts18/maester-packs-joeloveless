@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev98PolicyMicrosoftEdgeEnhancesecuritymodeEnhancesec
         Id           = 'MP.JL.CISEDGEINT.L1.082',
         Title        = 'Enhance the security state in Microsoft Edge is set to Enabled: Balanced mode or Strict mode',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

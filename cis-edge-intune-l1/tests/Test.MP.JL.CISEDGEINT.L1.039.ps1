@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev81diffPolicyMicrosoftEdgeAudiosandboxenabled {
         Id           = 'MP.JL.CISEDGEINT.L1.039',
         Title        = 'Allow the audio sandbox to run is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

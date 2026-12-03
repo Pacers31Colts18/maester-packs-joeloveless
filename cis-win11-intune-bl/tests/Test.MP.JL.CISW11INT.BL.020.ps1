@@ -3,7 +3,7 @@ function Test-JLBitlockerSystemdrivesrecoveryoptionsOsactivedirectorybackupdropd
         Id           = 'MP.JL.CISW11INT.BL.020',
         Title        = 'Choose how BitLocker-protected operating system drives can be recovered: Configure storage of BitLocker recovery information to AD DS is set to Enabled: Store recovery passwords and key packages',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (BL)',
+        Feature      = 'Device configuration',
         Area         = 'Operating System Drives',
         ResourceType = 'Policy',
         Severity     = 'Medium',

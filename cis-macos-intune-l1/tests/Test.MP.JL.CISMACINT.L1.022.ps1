@@ -3,7 +3,7 @@ function Test-JLPasscodePasscodereuselimit {
         Id           = 'MP.JL.CISMACINT.L1.022',
         Title        = 'Passcode Reuse Limit is at least 24',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Passcode',
         ResourceType = 'Policy',
         Severity     = 'Medium',

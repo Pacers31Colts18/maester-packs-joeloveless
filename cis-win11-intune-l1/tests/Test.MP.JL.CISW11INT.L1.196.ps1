@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsNetworksecurityMinimumsessionsecurit
         Id           = 'MP.JL.CISW11INT.L1.196',
         Title        = 'Network Security Minimum Session Security For NTLMSSP Based Servers is set to Require NTLM and 128-bit encryption',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

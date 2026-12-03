@@ -3,7 +3,7 @@ function Test-JLSystemAllowtelemetry {
         Id           = 'MP.JL.CISW11INT.L1.221',
         Title        = 'Allow Telemetry is set to Basic',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'System',
         ResourceType = 'Policy',
         Severity     = 'Medium',

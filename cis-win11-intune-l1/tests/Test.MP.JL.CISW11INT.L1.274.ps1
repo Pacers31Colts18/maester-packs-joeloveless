@@ -3,7 +3,7 @@ function Test-JLLapsPoliciesPasswordagedaysAad {
         Id           = 'MP.JL.CISW11INT.L1.274',
         Title        = 'Password Age Days is at most 30',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'LAPS',
         ResourceType = 'Policy',
         Severity     = 'High',

@@ -3,7 +3,7 @@ function Test-JLAppruntimeAllowmicrosoftaccountstobeoptional {
         Id           = 'MP.JL.CISW11INT.L1.058',
         Title        = 'Allow Microsoft accounts to be optional is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'App runtime',
         ResourceType = 'Policy',
         Severity     = 'Medium',

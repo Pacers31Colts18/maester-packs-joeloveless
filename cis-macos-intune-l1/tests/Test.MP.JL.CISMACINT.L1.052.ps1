@@ -3,7 +3,7 @@ function Test-JLComAppleApplicationaccessAllowcloudbookmarks {
         Id           = 'MP.JL.CISMACINT.L1.052',
         Title        = 'Allow Cloud Bookmarks is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',

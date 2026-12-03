@@ -3,7 +3,7 @@ function Test-JLComAppleSystempolicyManagedDisableoverride {
         Id           = 'MP.JL.CISMACINT.L1.088',
         Title        = 'Disable Override is set to True',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'System Policy Managed',
         ResourceType = 'Policy',
         Severity     = 'Medium',

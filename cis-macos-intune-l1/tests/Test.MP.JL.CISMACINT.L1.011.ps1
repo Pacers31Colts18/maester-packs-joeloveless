@@ -3,7 +3,7 @@ function Test-JLIntelligencesettingsAppsNotesAllowtranscriptionsummary {
         Id           = 'MP.JL.CISMACINT.L1.011',
         Title        = 'Allow Transcription Summary is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Intelligence Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

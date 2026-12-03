@@ -3,7 +3,7 @@ function Test-JLUserAccess16v2PolicyLMicrosoftofficeaccessLMiscellaneousLDonotpr
         Id           = 'MP.JL.CISOFFINT.L1.025',
         Title        = 'Do not prompt to convert older databases is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Miscellaneous',
         ResourceType = 'Policy',
         Severity     = 'Medium',

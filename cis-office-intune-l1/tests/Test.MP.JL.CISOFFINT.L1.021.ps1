@@ -3,7 +3,7 @@ function Test-JLUserAccess16v2PolicyLMicrosoftofficeaccessLApplicationsettingsLS
         Id           = 'MP.JL.CISOFFINT.L1.021',
         Title        = 'Access: Require that application add-ins are signed by Trusted Publisher is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Trust Center',
         ResourceType = 'Policy',
         Severity     = 'Medium',

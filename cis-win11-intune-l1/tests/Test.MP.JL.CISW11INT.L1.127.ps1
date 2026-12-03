@@ -3,7 +3,7 @@ function Test-JLAuditSystemAuditsecuritystatechange {
         Id           = 'MP.JL.CISW11INT.L1.127',
         Title        = 'System Audit Security State Change is set to Success or Success and Failure',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Auditing',
         ResourceType = 'Policy',
         Severity     = 'Medium',

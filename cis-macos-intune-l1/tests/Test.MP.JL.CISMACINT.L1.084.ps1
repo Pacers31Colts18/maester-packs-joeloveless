@@ -3,7 +3,7 @@ function Test-JLComAppleScreensaverAskforpassword {
         Id           = 'MP.JL.CISMACINT.L1.084',
         Title        = 'Ask For Password is set to True',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Screensaver',
         ResourceType = 'Policy',
         Severity     = 'High',

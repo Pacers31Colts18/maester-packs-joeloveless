@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLOutlookoptionsLOtherL
         Id           = 'MP.JL.CISOFFINT.L1.159',
         Title        = 'Do not allow Outlook object model scripts to run for shared folders is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Form Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

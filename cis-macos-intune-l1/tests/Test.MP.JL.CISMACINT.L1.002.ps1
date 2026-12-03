@@ -3,7 +3,7 @@ function Test-JLExternalintelligencesettingsAllowsignin {
         Id           = 'MP.JL.CISMACINT.L1.002',
         Title        = 'Allow Sign In is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'External Intelligence Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

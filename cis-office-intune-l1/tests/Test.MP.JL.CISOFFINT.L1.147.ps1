@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLSecurityLTrustcenterL
         Id           = 'MP.JL.CISOFFINT.L1.147',
         Title        = 'Allow hyperlinks in suspected phishing e-mail messages is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Form Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

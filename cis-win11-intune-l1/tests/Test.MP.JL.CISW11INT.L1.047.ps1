@@ -3,7 +3,7 @@ function Test-JLWindowslogonDisablelockscreenappnotifications {
         Id           = 'MP.JL.CISW11INT.L1.047',
         Title        = 'Turn off app notifications on the lock screen is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Logon',
         ResourceType = 'Policy',
         Severity     = 'Medium',

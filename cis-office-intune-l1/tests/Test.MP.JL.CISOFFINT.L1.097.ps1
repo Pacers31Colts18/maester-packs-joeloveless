@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLSecuritysettingsLTrus
         Id           = 'MP.JL.CISOFFINT.L1.097',
         Title        = 'Allow mix of policy and user locations is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Trust Center',
         ResourceType = 'Policy',
         Severity     = 'Medium',

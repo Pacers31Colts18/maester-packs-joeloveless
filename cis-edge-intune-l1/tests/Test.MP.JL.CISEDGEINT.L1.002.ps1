@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev133PolicyMicrosoftEdgeCertificatemanagementCacerti
         Id           = 'MP.JL.CISEDGEINT.L1.002',
         Title        = 'Allow users to manage installed CA certificates is set to Enabled: Disallow users from managing certificates',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Certificate management settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

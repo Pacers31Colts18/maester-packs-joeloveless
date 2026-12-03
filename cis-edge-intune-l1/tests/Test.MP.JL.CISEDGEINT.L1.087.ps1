@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgeDiskcachesizeDiskcachesize {
         Id           = 'MP.JL.CISEDGEINT.L1.087',
         Title        = 'Set disk cache size, in bytes is set to Enabled: 250609664',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

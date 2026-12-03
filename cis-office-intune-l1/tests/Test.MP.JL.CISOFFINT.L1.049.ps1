@@ -3,7 +3,7 @@ function Test-JLUserExcel16v2PolicyLMicrosoftofficeexcelLExceloptionsLSecurityLT
         Id           = 'MP.JL.CISOFFINT.L1.049',
         Title        = 'dBase III /IV files is set to Enable: Open/Save blocked, use open policy',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'File Block Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

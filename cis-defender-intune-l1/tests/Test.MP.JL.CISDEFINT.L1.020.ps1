@@ -3,7 +3,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockexecutionofpotentiallyob
         Id           = 'MP.JL.CISDEFINT.L1.020',
         Title        = 'ASR: Block execution of potentially obfuscated scripts is set to Audit or Block',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'High',

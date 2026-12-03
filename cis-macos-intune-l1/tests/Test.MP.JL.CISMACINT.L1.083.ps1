@@ -3,7 +3,7 @@ function Test-JLComAppleMcxDestroyfvkeyonstandby {
         Id           = 'MP.JL.CISMACINT.L1.083',
         Title        = 'Destroy FV Key On Standby is set to True',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Energy Saver',
         ResourceType = 'Policy',
         Severity     = 'High',

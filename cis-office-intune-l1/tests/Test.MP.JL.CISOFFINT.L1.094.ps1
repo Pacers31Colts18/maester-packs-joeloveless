@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLSecuritysettingsLProt
         Id           = 'MP.JL.CISOFFINT.L1.094',
         Title        = 'Protect document metadata for password protected files is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

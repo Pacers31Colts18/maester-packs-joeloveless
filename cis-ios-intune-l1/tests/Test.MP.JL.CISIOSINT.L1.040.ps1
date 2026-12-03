@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationPasscodeMinimumLength {
         Id           = 'MP.JL.CISIOSINT.L1.040',
         Title        = 'Minimum password length is at least 6',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Password',
         ResourceType = 'Policy',
         Severity     = 'High',

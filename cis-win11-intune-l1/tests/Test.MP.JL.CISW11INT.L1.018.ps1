@@ -3,7 +3,7 @@ function Test-JLAdmxNetworkconnectionsNcShowsharedaccessui {
         Id           = 'MP.JL.CISW11INT.L1.018',
         Title        = 'Prohibit use of Internet Connection Sharing on your DNS domain network is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Network Connections',
         ResourceType = 'Policy',
         Severity     = 'Medium',

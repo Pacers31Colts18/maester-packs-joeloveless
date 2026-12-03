@@ -3,7 +3,7 @@ function Test-JLPasscodeChangeatnextauth {
         Id           = 'MP.JL.CISMACINT.L1.015',
         Title        = 'Change At Next Auth is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Passcode',
         ResourceType = 'Policy',
         Severity     = 'Medium',

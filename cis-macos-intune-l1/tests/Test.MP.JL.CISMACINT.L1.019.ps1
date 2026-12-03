@@ -3,7 +3,7 @@ function Test-JLPasscodeMaximumfailedattempts {
         Id           = 'MP.JL.CISMACINT.L1.019',
         Title        = 'Maximum Number of Failed Attempts is set to 5 or less, but not 0',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Passcode',
         ResourceType = 'Policy',
         Severity     = 'Medium',

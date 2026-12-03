@@ -3,7 +3,7 @@ function Test-JLDefenderRealtimescandirection {
         Id           = 'MP.JL.CISDEFINT.L1.042',
         Title        = 'Real Time Scan Direction is set to Monitor all files bi-directional',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLDdmLatestsoftwareupdateEnforcelatestsoftwareupdateversion {
         Id           = 'MP.JL.CISMACINT.L1.026',
         Title        = 'Enforce Latest Software Update Version is set to True',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Software Update Enforce Latest',
         ResourceType = 'Policy',
         Severity     = 'High',

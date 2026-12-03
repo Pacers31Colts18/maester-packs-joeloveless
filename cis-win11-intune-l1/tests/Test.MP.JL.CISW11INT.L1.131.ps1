@@ -3,7 +3,7 @@ function Test-JLDeviceguardConfiguresystemguardlaunch {
         Id           = 'MP.JL.CISW11INT.L1.131',
         Title        = 'Configure System Guard Launch is set to Unmanaged Enables Secure Launch if supported by hardware',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Device Guard',
         ResourceType = 'Policy',
         Severity     = 'High',

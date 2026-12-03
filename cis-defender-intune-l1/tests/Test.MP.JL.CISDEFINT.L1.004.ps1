@@ -3,7 +3,7 @@ function Test-JLAdmxMicrosoftdefenderantivirusDisableroutinelytakingaction {
         Id           = 'MP.JL.CISDEFINT.L1.004',
         Title        = 'Turn off routine remediation is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Defender Antivirus',
         ResourceType = 'Policy',
         Severity     = 'Medium',

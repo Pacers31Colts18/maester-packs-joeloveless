@@ -3,7 +3,7 @@ function Test-JLComAppleApplicationaccessAllowmultiplayergaming {
         Id           = 'MP.JL.CISMACINT.L1.072',
         Title        = 'Allow Multiplayer Gaming is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',

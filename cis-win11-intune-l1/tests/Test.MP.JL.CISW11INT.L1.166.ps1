@@ -3,7 +3,7 @@ function Test-JLLanmanserverEnableauthratelimiter {
         Id           = 'MP.JL.CISW11INT.L1.166',
         Title        = 'Enable Auth Rate Limiter is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Lanman Server',
         ResourceType = 'Policy',
         Severity     = 'Medium',

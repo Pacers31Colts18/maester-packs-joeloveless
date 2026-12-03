@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLSecurityLCryptography
         Id           = 'MP.JL.CISOFFINT.L1.138',
         Title        = 'Do not provide Continue option on Encryption warning dialog boxes is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Cryptography',
         ResourceType = 'Policy',
         Severity     = 'Medium',

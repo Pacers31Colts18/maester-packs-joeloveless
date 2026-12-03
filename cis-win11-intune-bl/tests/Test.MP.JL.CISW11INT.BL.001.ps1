@@ -3,7 +3,7 @@ function Test-JLBitlockerRequiredeviceencryption {
         Id           = 'MP.JL.CISW11INT.BL.001',
         Title        = 'Require Device Encryption is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (BL)',
+        Feature      = 'Device configuration',
         Area         = 'BitLocker',
         ResourceType = 'Policy',
         Severity     = 'High',

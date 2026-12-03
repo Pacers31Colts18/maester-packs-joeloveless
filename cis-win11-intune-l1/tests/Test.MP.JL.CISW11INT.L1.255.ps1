@@ -3,7 +3,7 @@ function Test-JLUserrightsShutdownthesystem {
         Id           = 'MP.JL.CISW11INT.L1.255',
         Title        = 'Shut Down The System is set to *S-1-5-32-544, *S-1-5-32-545',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'User Rights',
         ResourceType = 'Policy',
         Severity     = 'Medium',

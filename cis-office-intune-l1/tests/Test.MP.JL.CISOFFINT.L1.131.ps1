@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLSecurityLDonotautomat
         Id           = 'MP.JL.CISOFFINT.L1.131',
         Title        = 'Do not automatically sign replies is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

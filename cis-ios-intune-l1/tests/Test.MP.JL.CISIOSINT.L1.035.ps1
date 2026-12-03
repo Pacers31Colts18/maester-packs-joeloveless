@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationLockScreenBlockControlCenter {
         Id           = 'MP.JL.CISIOSINT.L1.035',
         Title        = 'Block Control Center access in lock screen is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Locked Screen Experience',
         ResourceType = 'Policy',
         Severity     = 'Medium',

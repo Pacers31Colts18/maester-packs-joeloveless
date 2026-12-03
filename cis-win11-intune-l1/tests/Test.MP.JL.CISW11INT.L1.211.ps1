@@ -3,7 +3,7 @@ function Test-JLApplicationmanagementMsialwaysinstallwithelevatedprivileges {
         Id           = 'MP.JL.CISW11INT.L1.211',
         Title        = 'MSI Always Install With Elevated Privileges is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft App Store',
         ResourceType = 'Policy',
         Severity     = 'Medium',

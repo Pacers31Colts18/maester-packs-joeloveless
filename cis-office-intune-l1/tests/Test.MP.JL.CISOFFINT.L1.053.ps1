@@ -3,7 +3,7 @@ function Test-JLUserExcel16v2PolicyLMicrosoftofficeexcelLExceloptionsLSecurityLT
         Id           = 'MP.JL.CISOFFINT.L1.053',
         Title        = 'Excel 3 macrosheets and add-in files is set to Enabled: Open/Save blocked, use open policy',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'File Block Settings',
         ResourceType = 'Policy',
         Severity     = 'High',

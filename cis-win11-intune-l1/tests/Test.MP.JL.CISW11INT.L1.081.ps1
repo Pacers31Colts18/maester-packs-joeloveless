@@ -3,7 +3,7 @@ function Test-JLAdmxWindowsexplorerShellprotocolprotectedmodetitle2 {
         Id           = 'MP.JL.CISW11INT.L1.081',
         Title        = 'Turn off shell protocol protected mode is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'File Explorer',
         ResourceType = 'Policy',
         Severity     = 'Medium',

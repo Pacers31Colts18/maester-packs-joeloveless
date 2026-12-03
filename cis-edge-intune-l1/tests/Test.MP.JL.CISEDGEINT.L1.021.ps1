@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev78diffPolicyMicrosoftEdgeSmartscreenSmartscreenfor
         Id           = 'MP.JL.CISEDGEINT.L1.021',
         Title        = 'Force Microsoft Defender SmartScreen checks on downloads from trusted sources is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'SmartScreen settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

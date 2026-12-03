@@ -3,7 +3,7 @@ function Test-JLMsslegacyIpv6sourceroutingprotectionlevel {
         Id           = 'MP.JL.CISW11INT.L1.010',
         Title        = 'MSS: (DisableIPSourceRouting IPv6) IP source routing protection level (protects against packet spoofing) is set to Enabled: Highest protection, source routing is completely disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Administrative Templates\MSS (Legacy)',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgeHttpauthenticationAllowcrossorig
         Id           = 'MP.JL.CISEDGEINT.L1.013',
         Title        = 'Allow cross-origin HTTP Basic Auth prompts is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'HTTP authentication',
         ResourceType = 'Policy',
         Severity     = 'Medium',

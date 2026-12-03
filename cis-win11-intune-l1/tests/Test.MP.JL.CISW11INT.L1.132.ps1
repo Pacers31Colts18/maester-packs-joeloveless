@@ -3,7 +3,7 @@ function Test-JLDeviceguardLsacfgflags {
         Id           = 'MP.JL.CISW11INT.L1.132',
         Title        = 'Credential Guard is set to (Enabled with UEFI lock) Turns on Credential Guard with UEFI lock.',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Device Guard',
         ResourceType = 'Policy',
         Severity     = 'High',

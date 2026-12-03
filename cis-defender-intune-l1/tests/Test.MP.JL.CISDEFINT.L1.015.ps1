@@ -3,7 +3,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockadobereaderfromcreatingc
         Id           = 'MP.JL.CISDEFINT.L1.015',
         Title        = 'ASR: Block Adobe Reader from creating child processes is set to Block',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'High',

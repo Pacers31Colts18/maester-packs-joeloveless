@@ -3,7 +3,7 @@ function Test-JLFileexplorerTurnoffheapterminationoncorruption {
         Id           = 'MP.JL.CISW11INT.L1.080',
         Title        = 'Turn off heap termination on corruption is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'File Explorer',
         ResourceType = 'Policy',
         Severity     = 'Medium',

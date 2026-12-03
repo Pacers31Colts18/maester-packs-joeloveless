@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLPrivacyLTrustcenterLS
         Id           = 'MP.JL.CISOFFINT.L1.104',
         Title        = 'Send Office Feedback is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Trust Center',
         ResourceType = 'Policy',
         Severity     = 'Medium',

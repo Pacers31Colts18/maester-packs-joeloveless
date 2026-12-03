@@ -3,7 +3,7 @@ function Test-JLWebthreatdefenseNotifymalicious {
         Id           = 'MP.JL.CISW11INT.L1.216',
         Title        = 'Notify Malicious is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Enhanced Phishing Protection',
         ResourceType = 'Policy',
         Severity     = 'Medium',

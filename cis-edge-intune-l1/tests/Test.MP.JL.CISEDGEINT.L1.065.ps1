@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgeAutofilladdressenabled {
         Id           = 'MP.JL.CISEDGEINT.L1.065',
         Title        = 'Enable AutoFill for addresses is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLOutlookoptionsLPrefer
         Id           = 'MP.JL.CISOFFINT.L1.126',
         Title        = 'Add e-mail recipients to users'' Safe Senders Lists is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Junk E-mail',
         ResourceType = 'Policy',
         Severity     = 'Medium',

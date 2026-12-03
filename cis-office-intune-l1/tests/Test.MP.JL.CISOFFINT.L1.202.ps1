@@ -3,7 +3,7 @@ function Test-JLUserWord16v2PolicyLMicrosoftofficewordLWordoptionsLSecurityLMake
         Id           = 'MP.JL.CISOFFINT.L1.202',
         Title        = 'Word: Make hidden markup visible is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

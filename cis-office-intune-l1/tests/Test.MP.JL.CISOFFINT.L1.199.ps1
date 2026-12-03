@@ -3,7 +3,7 @@ function Test-JLUserWord16v2PolicyLMicrosoftofficewordLWordoptionsLAdvancedLUpda
         Id           = 'MP.JL.CISOFFINT.L1.199',
         Title        = 'Update automatic links at Open is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Advanced',
         ResourceType = 'Policy',
         Severity     = 'Medium',

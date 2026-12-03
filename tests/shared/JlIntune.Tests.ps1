@@ -16,8 +16,8 @@ BeforeAll {
         $script:Graph[$RelativeUri]
     }
     function Add-MtTestResultDetail {
-        param([string] $Result, [string] $SkippedBecause)
-        $script:Detail = [pscustomobject]@{ Result = $Result; SkippedBecause = $SkippedBecause }
+        param([string] $Result, [string] $SkippedBecause, [switch] $Investigate)
+        $script:Detail = [pscustomobject]@{ Result = $Result; SkippedBecause = $SkippedBecause; Investigate = $Investigate.IsPresent }
     }
     function Get-MtSetting {
         param([string] $Name, $Default)
@@ -274,6 +274,46 @@ Describe 'JlIntune helpers' {
             & $test @('desktop_timer_0', 'battery_timer_1', 'portable_timer_0') 'eq' | Should -BeFalse
             { & $test @('desktop_timer_0', 'battery_timer_0') 'eq' } | Should -Throw '*one value for all of them, or one per setting*'
             { Test-JlIntuneSetting -Source settingsCatalog -Platform macOS -SettingDefinitionId $timers -Operator eq -Expected x -ChildSettingDefinitionId c -ChildExpected c_1 } | Should -Throw '*one SettingDefinitionId*'
+        }
+
+        It 'with InvestigateExpected, makes a pass Investigate when a pattern matches no value, and leaves a fail a fail' {
+            # As the DoD STIG's Deny access from network: Guests is required, the domain groups only on domain systems.
+            $right = 'device_vendor_msft_policy_config_userrights_denyaccessfromnetwork'
+            $setPolicy = {
+                param([string[]] $Values)
+                $script:Graph["deviceManagement/configurationPolicies('u1')/settings"] = @([pscustomobject]@{ settingInstance = [pscustomobject]@{
+                            '@odata.type'                = '#microsoft.graph.deviceManagementConfigurationSimpleSettingCollectionInstance'
+                            settingDefinitionId          = $right
+                            simpleSettingCollectionValue = @($Values | ForEach-Object { [pscustomobject]@{ value = $_ } })
+                        } })
+                $script:Graph["deviceManagement/configurationPolicies('u1')/assignments"] = @([pscustomobject]@{ target = [pscustomobject]@{ '@odata.type' = '#microsoft.graph.allDevicesAssignmentTarget' } })
+                $script:Graph['deviceManagement/configurationPolicies'] = @([pscustomobject]@{ id = 'u1'; name = 'DoD STIG'; platforms = 'windows10' })
+            }
+            $investigate = @('^(?!ADD YOUR\b).*\bDomain Admins$|-512$', '^Local account$|^\*?S-1-5-113$')
+            $test = { Test-JlIntuneSetting -Source settingsCatalog -Platform windows10 -SettingDefinitionId $right -Operator contains -Expected @('Guests') -InvestigateExpected $investigate -InvestigateReason 'Domain systems only.' }
+
+            & $setPolicy @('Guests', 'CONTOSO\Domain Admins', 'Local account')
+            & $test | Should -BeTrue
+            $script:Detail.Investigate | Should -BeFalse
+            $script:Detail.Result | Should -Match 'Well done'
+
+            # A SID counts; DISA's placeholder text does not.
+            & $setPolicy @('Guests', '*S-1-5-21-1-2-3-512', '*S-1-5-113')
+            & $test | Should -BeTrue
+            $script:Detail.Investigate | Should -BeFalse
+            & $setPolicy @('Guests', 'ADD YOUR DOMAIN ADMINS', 'Local account')
+            & $test | Should -BeTrue
+            $script:Detail.Investigate | Should -BeTrue
+            $script:Detail.Result | Should -Match 'Investigate\. The setting meets the requirement, but no passing policy sets `\^\(\?!ADD YOUR.+Domain systems only\.'
+            $script:Detail.Result | Should -Not -Match 'Local account\$'
+
+            # Guests missing: Failed, not Investigate.
+            & $setPolicy @('CONTOSO\Domain Admins', 'Local account')
+            & $test | Should -BeFalse
+            $script:Detail.Investigate | Should -BeFalse
+
+            { Test-JlIntuneSetting -Source settingsCatalog -Platform windows10 -SettingDefinitionId $right -Operator contains -Expected Guests -InvestigateExpected 'x' } | Should -Throw '*needs -InvestigateReason*'
+            { Test-JlIntuneSetting -Source settingsCatalog -Platform windows10 -SettingDefinitionId 'a', 'b' -Operator eq -Expected x -InvestigateExpected 'x' -InvestigateReason 'r' } | Should -Throw '*one SettingDefinitionId*'
         }
 
         It 'checks a property path for the other sources' {

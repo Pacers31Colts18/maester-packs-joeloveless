@@ -3,7 +3,7 @@ function Test-JLIntelligencesettingsAllowappleintelligencereport {
         Id           = 'MP.JL.CISMACINT.L1.004',
         Title        = 'Allow Apple Intelligence Report is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Intelligence Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

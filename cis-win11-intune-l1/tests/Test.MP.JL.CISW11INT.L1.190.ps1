@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsNetworkaccessRestrictanonymousaccess
         Id           = 'MP.JL.CISW11INT.L1.190',
         Title        = 'Network Access Restrict Anonymous Access To Named Pipes And Shares is set to Enable',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

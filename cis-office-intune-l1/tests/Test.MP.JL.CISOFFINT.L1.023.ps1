@@ -3,7 +3,7 @@ function Test-JLUserAccess16v2PolicyLMicrosoftofficeaccessLApplicationsettingsLW
         Id           = 'MP.JL.CISOFFINT.L1.023',
         Title        = 'Underline hyperlinks is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Web Options - General',
         ResourceType = 'Policy',
         Severity     = 'Medium',

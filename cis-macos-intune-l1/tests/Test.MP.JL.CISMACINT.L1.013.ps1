@@ -3,7 +3,7 @@ function Test-JLIntelligencesettingsForceondeviceonlydictation {
         Id           = 'MP.JL.CISMACINT.L1.013',
         Title        = 'Force On Device Only Dictation is set to True',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Intelligence Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

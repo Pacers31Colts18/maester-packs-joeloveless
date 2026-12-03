@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsMicrosoftnetworkclientDigitallysignc
         Id           = 'MP.JL.CISW11INT.L1.185',
         Title        = 'Microsoft Network Client Digitally Sign Communications Always is set to Enable',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

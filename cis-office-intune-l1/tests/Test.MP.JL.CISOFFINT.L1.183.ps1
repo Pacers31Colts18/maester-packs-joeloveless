@@ -3,7 +3,7 @@ function Test-JLUserPpt16v2PolicyLMicrosoftofficepowerpointLPowerpointoptionsLSe
         Id           = 'MP.JL.CISOFFINT.L1.183',
         Title        = 'PowerPoint: Disable Trust Bar Notification for unsigned application add-ins and block them is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Trust Center',
         ResourceType = 'Policy',
         Severity     = 'Medium',

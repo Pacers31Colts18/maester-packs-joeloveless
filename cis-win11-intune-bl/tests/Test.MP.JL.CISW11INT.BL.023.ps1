@@ -3,7 +3,7 @@ function Test-JLBitlockerSystemdrivesrecoveryoptionsOsallowdraName {
         Id           = 'MP.JL.CISW11INT.BL.023',
         Title        = 'Choose how BitLocker-protected operating system drives can be recovered: Allow data recovery agent is set to Enabled: FALSE',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (BL)',
+        Feature      = 'Device configuration',
         Area         = 'Operating System Drives',
         ResourceType = 'Policy',
         Severity     = 'Medium',

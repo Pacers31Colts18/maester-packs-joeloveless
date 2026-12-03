@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgeGooglecastEnablemediarouter {
         Id           = 'MP.JL.CISEDGEINT.L1.001',
         Title        = 'Enable Google Cast is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Cast',
         ResourceType = 'Policy',
         Severity     = 'Medium',

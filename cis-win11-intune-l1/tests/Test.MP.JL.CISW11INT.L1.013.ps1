@@ -3,7 +3,7 @@ function Test-JLMsslegacyAllowthecomputertoignorenetbiosnamereleaserequestsexcep
         Id           = 'MP.JL.CISW11INT.L1.013',
         Title        = 'MSS: (NoNameReleaseOnDemand) Allow the computer to ignore NetBIOS name release requests except from WINS servers is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Administrative Templates\MSS (Legacy)',
         ResourceType = 'Policy',
         Severity     = 'Medium',

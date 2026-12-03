@@ -3,7 +3,7 @@ function Test-JLUserExcel16v2PolicyLMicrosoftofficeexcelLExceloptionsLSaveLDisab
         Id           = 'MP.JL.CISOFFINT.L1.032',
         Title        = 'Disable AutoRepublish is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Save',
         ResourceType = 'Policy',
         Severity     = 'Medium',

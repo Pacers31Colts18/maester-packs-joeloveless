@@ -3,7 +3,7 @@ function Test-JLIosCompliancePolicySecurityBlockJailbrokenDevices {
         Id           = 'MP.JL.CISIOSINT.L1.050',
         Title        = 'Jailbroken devices is set to Block',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device compliance',
         Area         = 'Device Health',
         ResourceType = 'Policy',
         Severity     = 'High',

@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLSigningLLegacyformats
         Id           = 'MP.JL.CISOFFINT.L1.100',
         Title        = 'Legacy format signatures is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Signing',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev83diffPolicyMicrosoftEdgeClearcachedimagesandfiles
         Id           = 'MP.JL.CISEDGEINT.L1.047',
         Title        = 'Clear cached images and files when Microsoft Edge closes is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

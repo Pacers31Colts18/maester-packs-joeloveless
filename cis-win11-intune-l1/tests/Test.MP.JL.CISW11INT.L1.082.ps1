@@ -3,7 +3,7 @@ function Test-JLAdmxMsapolicyMicrosoftaccountDisableuserauth {
         Id           = 'MP.JL.CISW11INT.L1.082',
         Title        = 'Block all consumer Microsoft account user authentication is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft account',
         ResourceType = 'Policy',
         Severity     = 'Medium',

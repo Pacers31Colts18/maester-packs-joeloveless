@@ -4,7 +4,7 @@
   "Guid": "7d3ae6e8-a277-40a5-b7fe-7b01f9411552",
   "Name": "CIS Microsoft Intune for Office Benchmark",
   "Description": "Checks that Intune policies configure the Level 1 recommendations of the CIS Microsoft Intune for Office Benchmark v1.1.0. One test per setting.",
-  "Version": "0.1.0",
+  "Version": "0.1.1",
   "Publisher": "pacers31colts18",
   "License": "MIT",
   "Homepage": "https://github.com/Pacers31Colts18/maester-packs-joeloveless/tree/main/cis-office-intune-l1",

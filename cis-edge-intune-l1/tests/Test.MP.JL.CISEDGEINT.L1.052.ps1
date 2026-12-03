@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev83diffPolicyMicrosoftEdgeSynctypeslistdisabledSync
         Id           = 'MP.JL.CISEDGEINT.L1.052',
         Title        = 'Configure the list of types that are excluded from synchronization is set to Enabled and includes passwords',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

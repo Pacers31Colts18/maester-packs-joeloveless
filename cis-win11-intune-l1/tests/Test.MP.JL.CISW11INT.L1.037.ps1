@@ -3,7 +3,7 @@ function Test-JLDeviceinstallationPreventdevicemetadatafromnetwork {
         Id           = 'MP.JL.CISW11INT.L1.037',
         Title        = 'Prevent automatic download of applications associated with device metadata is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Device Installation',
         ResourceType = 'Policy',
         Severity     = 'Medium',

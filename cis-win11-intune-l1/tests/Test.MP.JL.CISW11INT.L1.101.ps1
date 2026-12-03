@@ -3,7 +3,7 @@ function Test-JLRemotemanagementDisallowstoringofrunascredentials {
         Id           = 'MP.JL.CISW11INT.L1.101',
         Title        = 'Disallow WinRM from storing RunAs credentials is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Win RM Service',
         ResourceType = 'Policy',
         Severity     = 'Medium',

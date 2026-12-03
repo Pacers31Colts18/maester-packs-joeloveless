@@ -3,7 +3,7 @@ function Test-JLAutoplayDisallowautoplayfornonvolumedevices {
         Id           = 'MP.JL.CISW11INT.L1.061',
         Title        = 'Disallow Autoplay for non-volume devices is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Auto Play Policies',
         ResourceType = 'Policy',
         Severity     = 'Medium',

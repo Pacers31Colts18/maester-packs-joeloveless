@@ -3,7 +3,7 @@ function Test-JLUserExcel16v3PolicyLMicrosoftofficeexcelLExceloptionsLSecurityLT
         Id           = 'MP.JL.CISOFFINT.L1.063',
         Title        = 'Always open untrusted database files in Protected View is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Protected View',
         ResourceType = 'Policy',
         Severity     = 'Medium',

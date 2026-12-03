@@ -3,7 +3,7 @@ function Test-JLWindows10CompliancePolicyAntiSpywareRequired {
         Id           = 'MP.JL.CISW11INT.L1.307',
         Title        = 'Antispyware is set to Require',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device compliance',
         Area         = 'Device Compliance -System Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

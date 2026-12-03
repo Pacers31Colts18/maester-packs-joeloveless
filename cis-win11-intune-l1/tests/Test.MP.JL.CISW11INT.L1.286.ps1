@@ -3,7 +3,7 @@ function Test-JLRoutingAndRemoteAccessRemoteAccess {
         Id           = 'MP.JL.CISW11INT.L1.286',
         Title        = 'Routing and Remote Access (RemoteAccess) is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'System Services',
         ResourceType = 'Policy',
         Severity     = 'Info',

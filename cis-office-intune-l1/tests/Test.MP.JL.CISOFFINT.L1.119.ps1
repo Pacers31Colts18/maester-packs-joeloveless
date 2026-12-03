@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLOutlookoptionsLOtherL
         Id           = 'MP.JL.CISOFFINT.L1.119',
         Title        = 'Make Outlook the default program for E-mail, Contacts, and Calendar is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Other',
         ResourceType = 'Policy',
         Severity     = 'Medium',

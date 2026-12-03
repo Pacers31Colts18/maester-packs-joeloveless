@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev128PolicyMicrosoftEdgeDownloadsShowdownloadsinsecu
         Id           = 'MP.JL.CISEDGEINT.L1.007',
         Title        = 'Enable insecure download warnings is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Downloads',
         ResourceType = 'Policy',
         Severity     = 'Medium',

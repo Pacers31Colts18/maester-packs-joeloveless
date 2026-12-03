@@ -3,7 +3,7 @@ function Test-JLDeviceguardEnablevirtualizationbasedsecurity {
         Id           = 'MP.JL.CISW11INT.L1.133',
         Title        = 'Enable Virtualization Based Security is set to enable virtualization based security.',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Device Guard',
         ResourceType = 'Policy',
         Severity     = 'High',

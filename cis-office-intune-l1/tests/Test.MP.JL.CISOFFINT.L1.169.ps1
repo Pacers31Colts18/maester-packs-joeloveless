@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLSecurityLTrustcenterL
         Id           = 'MP.JL.CISOFFINT.L1.169',
         Title        = 'Security setting for macros is set to Enabled: Warn for signed, disable unsigned',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Form Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

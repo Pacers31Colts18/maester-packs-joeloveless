@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationAirPrintBlockiBeaconDiscovery {
         Id           = 'MP.JL.CISIOSINT.L1.022',
         Title        = 'Block iBeacon discovery of AirPrint printers is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Connected Devices',
         ResourceType = 'Policy',
         Severity     = 'Medium',

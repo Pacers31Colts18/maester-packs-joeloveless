@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgeNetworkpredictionoptionsNetworkp
         Id           = 'MP.JL.CISEDGEINT.L1.071',
         Title        = 'Enable network prediction is set to Enabled: Don''t predict network actions on any network connection',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

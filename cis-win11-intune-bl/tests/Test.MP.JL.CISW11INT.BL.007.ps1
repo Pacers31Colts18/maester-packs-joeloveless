@@ -3,7 +3,7 @@ function Test-JLDeviceinstallationPreventinstallationofmatchingdevicesetupclasse
         Id           = 'MP.JL.CISW11INT.BL.007',
         Title        = 'Prevent installation of devices using drivers that match these device setup classes is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (BL)',
+        Feature      = 'Device configuration',
         Area         = 'Device Installation Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',

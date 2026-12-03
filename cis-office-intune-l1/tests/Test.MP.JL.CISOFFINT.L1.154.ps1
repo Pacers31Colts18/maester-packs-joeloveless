@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLSecurityLSecurityform
         Id           = 'MP.JL.CISOFFINT.L1.154',
         Title        = 'Configure Outlook object model prompt when reading address information is set to Enabled: Automatically Deny',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Form Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

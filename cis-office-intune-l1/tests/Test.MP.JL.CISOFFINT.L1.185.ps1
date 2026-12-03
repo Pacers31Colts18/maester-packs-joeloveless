@@ -3,7 +3,7 @@ function Test-JLUserPpt16v2PolicyLMicrosoftofficepowerpointLPowerpointoptionsLSe
         Id           = 'MP.JL.CISOFFINT.L1.185',
         Title        = 'PowerPoint: VBA Macro Notification Settings is set to Enabled: Disable all except digitally signed macros',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Trust Center',
         ResourceType = 'Policy',
         Severity     = 'High',

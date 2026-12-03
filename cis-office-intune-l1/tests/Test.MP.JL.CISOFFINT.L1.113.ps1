@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLToolsaccountsLRsssubs
         Id           = 'MP.JL.CISOFFINT.L1.113',
         Title        = 'Synchronize Outlook RSS Feeds with Common Feed List is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'RSS Feeds',
         ResourceType = 'Policy',
         Severity     = 'Medium',

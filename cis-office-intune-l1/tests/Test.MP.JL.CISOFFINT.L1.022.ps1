@@ -3,7 +3,7 @@ function Test-JLUserAccess16v2PolicyLMicrosoftofficeaccessLApplicationsettingsLS
         Id           = 'MP.JL.CISOFFINT.L1.022',
         Title        = 'Access: Allow Trusted Locations on the network is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Trusted Locations',
         ResourceType = 'Policy',
         Severity     = 'High',

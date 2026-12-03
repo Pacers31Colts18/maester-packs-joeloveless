@@ -3,7 +3,7 @@ function Test-JLCredentialsdelegationRemotehostallowsdelegationofnonexportablecr
         Id           = 'MP.JL.CISW11INT.L1.036',
         Title        = 'Remote host allows delegation of non-exportable credentials is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Credentials Delegation',
         ResourceType = 'Policy',
         Severity     = 'Medium',

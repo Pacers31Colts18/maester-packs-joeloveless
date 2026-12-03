@@ -3,7 +3,7 @@ function Test-JLAdmxTerminalserverTsTempDelete {
         Id           = 'MP.JL.CISW11INT.L1.091',
         Title        = 'Do not delete temp folders upon exit is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Temporary folders',
         ResourceType = 'Policy',
         Severity     = 'Medium',

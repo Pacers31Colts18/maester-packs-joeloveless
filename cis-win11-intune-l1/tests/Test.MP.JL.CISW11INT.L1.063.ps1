@@ -3,7 +3,7 @@ function Test-JLAutoplayTurnoffautoplay {
         Id           = 'MP.JL.CISW11INT.L1.063',
         Title        = 'Turn off Autoplay is set to Enabled: All drives',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Auto Play Policies',
         ResourceType = 'Policy',
         Severity     = 'Medium',

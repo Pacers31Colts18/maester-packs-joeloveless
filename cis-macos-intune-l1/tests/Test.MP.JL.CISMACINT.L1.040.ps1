@@ -3,7 +3,7 @@ function Test-JLComAppleLoginwindowShowfullname {
         Id           = 'MP.JL.CISMACINT.L1.040',
         Title        = 'Show Full Name is set to True',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Login Window Behavior',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLSecuritysettingsLMacr
         Id           = 'MP.JL.CISOFFINT.L1.093',
         Title        = 'Macro Runtime Scan Scope is set to Enabled: Enable for all documents',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

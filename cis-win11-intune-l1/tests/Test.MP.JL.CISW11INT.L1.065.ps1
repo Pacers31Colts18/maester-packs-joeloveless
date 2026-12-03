@@ -3,7 +3,7 @@ function Test-JLCredentialsuiEnumerateadministrators {
         Id           = 'MP.JL.CISW11INT.L1.065',
         Title        = 'Enumerate administrator accounts on elevation is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Credential User Interface',
         ResourceType = 'Policy',
         Severity     = 'Medium',

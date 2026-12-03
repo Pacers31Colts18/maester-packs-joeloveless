@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsUseraccountcontrolUseadminapprovalmo
         Id           = 'MP.JL.CISW11INT.L1.202',
         Title        = 'User Account Control Use Admin Approval Mode is set to Enable',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

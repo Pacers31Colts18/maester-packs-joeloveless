@@ -3,7 +3,7 @@ function Test-JLDeviceguardRequireplatformsecurityfeatures {
         Id           = 'MP.JL.CISW11INT.L1.134',
         Title        = 'Require Platform Security Features is set to Turns on VBS with Secure Boot, with or without DMA',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Device Guard',
         ResourceType = 'Policy',
         Severity     = 'High',

@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLOfficeconvertersLBloc
         Id           = 'MP.JL.CISOFFINT.L1.080',
         Title        = 'Block opening of pre-release versions of file formats new to PowerPoint 2016 through the Compatibility Pack for Office 2016 and PowerPoint 2016 Converter is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Office 2016 Converters',
         ResourceType = 'Policy',
         Severity     = 'Medium',

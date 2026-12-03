@@ -3,7 +3,7 @@ function Test-JLPrintersConfigureredirectionguardpolicyRedirectionguardpolicyEnu
         Id           = 'MP.JL.CISW11INT.L1.024',
         Title        = 'Configure Redirection Guard: Redirection Guard Options is set to Enabled: Redirection Guard Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Printers',
         ResourceType = 'Policy',
         Severity     = 'Medium',

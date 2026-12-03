@@ -3,7 +3,7 @@ function Test-JLUserExcel16v2PolicyLMicrosoftofficeexcelLExceloptionsLSecurityLD
         Id           = 'MP.JL.CISOFFINT.L1.035',
         Title        = 'Scan encrypted macros in Excel Open XML workbooks is set to Enabled: Scan encrypted macros (default)',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

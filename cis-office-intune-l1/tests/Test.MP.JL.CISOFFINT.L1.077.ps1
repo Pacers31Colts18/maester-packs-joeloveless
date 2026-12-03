@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLMiscellaneous437LSign
         Id           = 'MP.JL.CISOFFINT.L1.077',
         Title        = 'Block signing into Office is set to Enabled: Org ID only',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Miscellaneous',
         ResourceType = 'Policy',
         Severity     = 'High',

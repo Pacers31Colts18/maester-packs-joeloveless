@@ -3,7 +3,7 @@ function Test-JLPasscodeFailedattemptsresetinminutes {
         Id           = 'MP.JL.CISMACINT.L1.017',
         Title        = 'Failed Attempts Reset In Minutes is at least 15',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Passcode',
         ResourceType = 'Policy',
         Severity     = 'Medium',

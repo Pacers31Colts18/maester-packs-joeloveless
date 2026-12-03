@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLDocumentinformationpa
         Id           = 'MP.JL.CISOFFINT.L1.071',
         Title        = 'Document Information Panel Beaconing UI is set to Enabled: Always show UI',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Document Information Panel',
         ResourceType = 'Policy',
         Severity     = 'Medium',

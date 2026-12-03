@@ -3,7 +3,7 @@ function Test-JLIosCompliancePolicyOsMinimumVersion {
         Id           = 'MP.JL.CISIOSINT.L1.051',
         Title        = 'Minimum OS version is configured',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device compliance',
         Area         = 'Device Properties',
         ResourceType = 'Policy',
         Severity     = 'High',

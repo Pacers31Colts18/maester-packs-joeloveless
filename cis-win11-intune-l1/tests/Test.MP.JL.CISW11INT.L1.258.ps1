@@ -3,7 +3,7 @@ function Test-JLVirtualizationbasedtechnologyRequireuefimemoryattributestable {
         Id           = 'MP.JL.CISW11INT.L1.258',
         Title        = 'Require UEFI Memory Attributes Table is set to Require UEFI Memory Attributes Table',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Virtualization Based Technology',
         ResourceType = 'Policy',
         Severity     = 'High',

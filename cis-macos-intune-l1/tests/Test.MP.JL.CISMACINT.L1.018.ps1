@@ -3,7 +3,7 @@ function Test-JLPasscodeMaximumgraceperiodinminutes {
         Id           = 'MP.JL.CISMACINT.L1.018',
         Title        = 'Maximum Grace Period is set to 0',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Passcode',
         ResourceType = 'Policy',
         Severity     = 'Medium',

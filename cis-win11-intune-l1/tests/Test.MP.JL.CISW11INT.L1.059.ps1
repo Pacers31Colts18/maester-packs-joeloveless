@@ -3,7 +3,7 @@ function Test-JLUserAttachmentmanagerDonotpreservezoneinformation {
         Id           = 'MP.JL.CISW11INT.L1.059',
         Title        = 'Do not preserve zone information in file attachments (User) is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Attachment Manager',
         ResourceType = 'Policy',
         Severity     = 'Medium',

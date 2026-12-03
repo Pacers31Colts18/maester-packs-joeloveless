@@ -3,7 +3,7 @@ function Test-JLFirewallMdmstorePublicprofileEnablefirewall {
         Id           = 'MP.JL.CISW11INT.L1.153',
         Title        = 'Enable Public Network Firewall is set to True',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Firewall',
         ResourceType = 'Policy',
         Severity     = 'High',

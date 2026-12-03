@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLSecurityLAutomaticpic
         Id           = 'MP.JL.CISOFFINT.L1.135',
         Title        = 'Display pictures and external content in HTML e-mail is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Automatic Picture Download Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

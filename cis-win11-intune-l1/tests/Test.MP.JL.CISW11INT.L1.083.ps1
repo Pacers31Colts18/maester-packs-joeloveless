@@ -3,7 +3,7 @@ function Test-JLUserAdmxSharingNoinplacesharing {
         Id           = 'MP.JL.CISW11INT.L1.083',
         Title        = 'Prevent users from sharing files within their profile. (User) is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Network Sharing',
         ResourceType = 'Policy',
         Severity     = 'Medium',

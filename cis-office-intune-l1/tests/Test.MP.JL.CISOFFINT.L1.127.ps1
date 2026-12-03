@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLOutlookoptionsLPrefer
         Id           = 'MP.JL.CISOFFINT.L1.127',
         Title        = 'Hide Junk Mail UI is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Junk E-mail',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLXboxLiveAuthManagerXblAuthManager {
         Id           = 'MP.JL.CISW11INT.L1.296',
         Title        = 'Xbox Live Auth Manager (XblAuthManager) is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'System Services',
         ResourceType = 'Policy',
         Severity     = 'Info',

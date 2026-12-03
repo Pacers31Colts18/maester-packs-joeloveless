@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationDateAndTimeForceSetAutomatically {
         Id           = 'MP.JL.CISIOSINT.L1.033',
         Title        = 'Force automatic date and time is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'General',
         ResourceType = 'Policy',
         Severity     = 'Medium',

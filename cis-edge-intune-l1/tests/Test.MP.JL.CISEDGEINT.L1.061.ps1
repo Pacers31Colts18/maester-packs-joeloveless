@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev128PolicyMicrosoftEdgeDynamiccodesettingsDynamicco
         Id           = 'MP.JL.CISEDGEINT.L1.061',
         Title        = 'Dynamic Code Settings is set to Enabled: Prevent the browser process from creating dynamic code',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

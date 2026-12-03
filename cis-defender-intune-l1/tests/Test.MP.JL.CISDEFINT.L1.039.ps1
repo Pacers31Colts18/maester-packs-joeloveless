@@ -3,7 +3,7 @@ function Test-JLDefenderConfigurationOobeenablertpandsigupdate {
         Id           = 'MP.JL.CISDEFINT.L1.039',
         Title        = 'Oobe Enable Rtp And Sig Update is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

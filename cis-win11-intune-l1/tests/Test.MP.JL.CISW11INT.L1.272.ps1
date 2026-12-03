@@ -3,7 +3,7 @@ function Test-JLWirelessdisplayRequirepinforpairing {
         Id           = 'MP.JL.CISW11INT.L1.272',
         Title        = 'Require Pin For Pairing is set to Pairing ceremony for new devices will always require a PIN',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Wireless Display',
         ResourceType = 'Policy',
         Severity     = 'Medium',

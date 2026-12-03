@@ -3,7 +3,7 @@ function Test-JLUserrightsAllowlocallogon {
         Id           = 'MP.JL.CISW11INT.L1.226',
         Title        = 'Allow Local Log On is set to *S-1-5-32-544, *S-1-5-32-545',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'User Rights',
         ResourceType = 'Policy',
         Severity     = 'Medium',

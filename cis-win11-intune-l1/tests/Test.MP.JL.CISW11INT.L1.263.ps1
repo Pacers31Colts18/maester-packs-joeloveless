@@ -3,7 +3,7 @@ function Test-JLPassportforworkTenantidPoliciesRequiresecuritydevice {
         Id           = 'MP.JL.CISW11INT.L1.263',
         Title        = 'Require Security Device is set to true',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Windows Hello For Business',
         ResourceType = 'Policy',
         Severity     = 'High',

@@ -3,7 +3,7 @@ function Test-JLWindowsinkworkspaceAllowwindowsinkworkspace {
         Id           = 'MP.JL.CISW11INT.L1.264',
         Title        = 'Allow Windows Ink Workspace is set to Disabled, or enabled but not above the lock screen',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Windows Ink Workspace',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev80diffPolicyMicrosoftEdgePaymentmethodqueryenabled
         Id           = 'MP.JL.CISEDGEINT.L1.042',
         Title        = 'Allow websites to query for available payment methods is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

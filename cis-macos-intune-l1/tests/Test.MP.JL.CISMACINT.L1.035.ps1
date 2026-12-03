@@ -3,7 +3,7 @@ function Test-JLComAppleMcxFilevault2Enable {
         Id           = 'MP.JL.CISMACINT.L1.035',
         Title        = 'Enable is set to On',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'FileVault',
         ResourceType = 'Policy',
         Severity     = 'High',

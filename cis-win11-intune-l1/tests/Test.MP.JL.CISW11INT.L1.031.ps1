@@ -3,7 +3,7 @@ function Test-JLPrintersConfigurecopyfilespolicyCopyfilespolicyEnum {
         Id           = 'MP.JL.CISW11INT.L1.031',
         Title        = 'Manage processing of Queue-specific files: Manage processing of Queue-Specific files is set to Enabled: Limit Queue-specific files to Color profiles',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Printers',
         ResourceType = 'Policy',
         Severity     = 'Medium',

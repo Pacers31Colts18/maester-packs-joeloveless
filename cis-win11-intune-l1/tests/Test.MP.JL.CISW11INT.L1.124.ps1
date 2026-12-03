@@ -3,7 +3,7 @@ function Test-JLAuditPrivilegeuseAuditsensitiveprivilegeuse {
         Id           = 'MP.JL.CISW11INT.L1.124',
         Title        = 'Privilege Use Audit Sensitive Privilege Use is set to Success',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Auditing',
         ResourceType = 'Policy',
         Severity     = 'Medium',

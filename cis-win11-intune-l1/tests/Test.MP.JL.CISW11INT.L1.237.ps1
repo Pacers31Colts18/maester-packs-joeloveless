@@ -3,7 +3,7 @@ function Test-JLUserrightsDenylogonasbatchjob {
         Id           = 'MP.JL.CISW11INT.L1.237',
         Title        = 'Deny Log On As Batch Job includes *S-1-5-32-546',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'User Rights',
         ResourceType = 'Policy',
         Severity     = 'Medium',

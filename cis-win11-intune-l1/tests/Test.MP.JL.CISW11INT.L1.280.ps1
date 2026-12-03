@@ -3,7 +3,7 @@ function Test-JLIISAdminServiceIISADMIN {
         Id           = 'MP.JL.CISW11INT.L1.280',
         Title        = 'IIS Admin Service (IISADMIN) is set to Disabled or Not Installed',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'System Services',
         ResourceType = 'Policy',
         Severity     = 'Info',

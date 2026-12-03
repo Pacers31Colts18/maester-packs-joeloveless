@@ -3,7 +3,7 @@ function Test-JLBitlockerFixeddrivesrecoveryoptionsFdvrecoverypasswordusagedropd
         Id           = 'MP.JL.CISW11INT.BL.011',
         Title        = 'Choose how BitLocker-protected fixed drives can be recovered: Configure user storage of BitLocker recovery information is set to Enabled: Allow 48-digit recovery password',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (BL)',
+        Feature      = 'Device configuration',
         Area         = 'Fixed Data Drives',
         ResourceType = 'Policy',
         Severity     = 'Medium',

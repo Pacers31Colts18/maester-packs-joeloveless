@@ -3,7 +3,7 @@ function Test-JLXboxLiveGameSaveXblGameSave {
         Id           = 'MP.JL.CISW11INT.L1.297',
         Title        = 'Xbox Live Game Save (XblGameSave) is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'System Services',
         ResourceType = 'Policy',
         Severity     = 'Info',

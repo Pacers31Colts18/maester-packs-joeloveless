@@ -3,7 +3,7 @@ function Test-JLSecureByDefault {
         Id           = 'MP.JL.CISIOSINT.L1.054',
         Title        = 'Mark devices with no compliance policy assigned as is set to Not compliant',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Tenant administration',
         Area         = 'Compliance policy settings',
         ResourceType = 'Policy',
         Severity     = 'High',

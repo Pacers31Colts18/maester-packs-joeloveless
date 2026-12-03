@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsNetworksecurityLanmanagerauthenticat
         Id           = 'MP.JL.CISW11INT.L1.194',
         Title        = 'Network Security LAN Manager Authentication Level is set to Send LM and NTLMv2 responses only. Refuse LM and NTLM',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

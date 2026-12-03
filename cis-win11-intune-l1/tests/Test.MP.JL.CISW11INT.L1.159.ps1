@@ -3,7 +3,7 @@ function Test-JLFirewallMdmstorePublicprofileEnablelogsuccessconnections {
         Id           = 'MP.JL.CISW11INT.L1.159',
         Title        = 'Enable Public Network Firewall: Enable Log Success Connections is set to True: Enable Logging Of Successful Connections',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Firewall',
         ResourceType = 'Policy',
         Severity     = 'High',

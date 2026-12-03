@@ -3,7 +3,7 @@ function Test-JLAuditDetailedtrackingAuditprocesscreation {
         Id           = 'MP.JL.CISW11INT.L1.118',
         Title        = 'Detailed Tracking Audit Process Creation is set to Success or Success and Failure',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Auditing',
         ResourceType = 'Policy',
         Severity     = 'Medium',

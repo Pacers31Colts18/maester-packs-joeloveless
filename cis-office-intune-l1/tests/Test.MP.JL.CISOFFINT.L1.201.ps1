@@ -3,7 +3,7 @@ function Test-JLUserWord16v2PolicyLMicrosoftofficewordLWordoptionsLSaveLSaveword
         Id           = 'MP.JL.CISOFFINT.L1.201',
         Title        = 'Default file format is set to Enabled: Word Document (.docx)',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Save',
         ResourceType = 'Policy',
         Severity     = 'Medium',

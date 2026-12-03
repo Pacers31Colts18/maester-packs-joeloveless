@@ -3,7 +3,7 @@ function Test-JLMssecurityguideEnablestructuredexceptionhandlingoverwriteprotect
         Id           = 'MP.JL.CISW11INT.L1.007',
         Title        = 'Enable Structured Exception Handling Overwrite Protection (SEHOP) is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'MS Security Guide',
         ResourceType = 'Policy',
         Severity     = 'Medium',

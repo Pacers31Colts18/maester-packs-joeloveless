@@ -3,7 +3,7 @@ function Test-JLDefenderCloudblocklevel {
         Id           = 'MP.JL.CISDEFINT.L1.032',
         Title        = 'Cloud Block Level is set to High or higher',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLExperienceAllowcortana {
         Id           = 'MP.JL.CISW11INT.L1.135',
         Title        = 'Allow Cortana is set to Block',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Experience',
         ResourceType = 'Policy',
         Severity     = 'Medium',

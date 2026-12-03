@@ -3,7 +3,7 @@ function Test-JLAdmxWindowsstoreDisableosupgrade2 {
         Id           = 'MP.JL.CISW11INT.L1.093',
         Title        = 'Turn off the offer to update to the latest version of Windows is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Store',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLUserrightsEnabledelegation {
         Id           = 'MP.JL.CISW11INT.L1.240',
         Title        = 'Enable Delegation is set to (<![CDATA[]]>)',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'User Rights',
         ResourceType = 'Policy',
         Severity     = 'Medium',

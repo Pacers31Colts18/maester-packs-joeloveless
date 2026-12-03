@@ -3,7 +3,7 @@ function Test-JLDeliveryoptimizationDodownloadmode {
         Id           = 'MP.JL.CISW11INT.L1.130',
         Title        = 'DO Download Mode is not set to HTTP blended with Internet peering',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Delivery Optimization',
         ResourceType = 'Policy',
         Severity     = 'Medium',

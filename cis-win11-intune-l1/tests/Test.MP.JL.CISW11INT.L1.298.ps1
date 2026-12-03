@@ -3,7 +3,7 @@ function Test-JLXboxLiveNetworkingServiceXboxNetApiSvc {
         Id           = 'MP.JL.CISW11INT.L1.298',
         Title        = 'Xbox Live Networking Service (XboxNetApiSvc) is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'System Services',
         ResourceType = 'Policy',
         Severity     = 'Info',

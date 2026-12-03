@@ -3,7 +3,7 @@ function Test-JLFirewallMdmstorePublicprofileAllowlocalpolicymerge {
         Id           = 'MP.JL.CISW11INT.L1.155',
         Title        = 'Enable Public Network Firewall: Allow Local Policy Merge is set to True: False',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Firewall',
         ResourceType = 'Policy',
         Severity     = 'High',

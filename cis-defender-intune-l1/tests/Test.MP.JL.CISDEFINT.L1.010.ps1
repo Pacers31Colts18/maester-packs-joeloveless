@@ -3,7 +3,7 @@ function Test-JLDefenderAllowonaccessprotection {
         Id           = 'MP.JL.CISDEFINT.L1.010',
         Title        = 'Allow On Access Protection is set to Allow',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev93PolicyMicrosoftEdgeExperimentationFeatureflagove
         Id           = 'MP.JL.CISEDGEINT.L1.009',
         Title        = 'Configure users ability to override feature flags is set to Enabled: Prevent users from overriding feature flags',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Experimentation',
         ResourceType = 'Policy',
         Severity     = 'Medium',

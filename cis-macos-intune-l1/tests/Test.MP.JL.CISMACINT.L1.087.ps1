@@ -3,7 +3,7 @@ function Test-JLComAppleSystempolicyControlEnablexprotectmalwareupload {
         Id           = 'MP.JL.CISMACINT.L1.087',
         Title        = 'Enable XProtect Malware Upload is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'System Policy Control',
         ResourceType = 'Policy',
         Severity     = 'Medium',

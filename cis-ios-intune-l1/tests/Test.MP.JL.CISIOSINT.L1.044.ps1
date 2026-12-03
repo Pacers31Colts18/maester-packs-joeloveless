@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationPasswordBlockAirDropSharing {
         Id           = 'MP.JL.CISIOSINT.L1.044',
         Title        = 'Block password sharing is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Password',
         ResourceType = 'Policy',
         Severity     = 'High',

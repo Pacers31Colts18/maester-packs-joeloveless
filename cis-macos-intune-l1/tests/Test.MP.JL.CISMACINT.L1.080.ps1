@@ -3,7 +3,7 @@ function Test-JLComAppleMcxSystemSleepTimer {
         Id           = 'MP.JL.CISMACINT.L1.080',
         Title        = 'System Sleep Timer is set to 15 or less, but not 0',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Energy Saver',
         ResourceType = 'Policy',
         Severity     = 'Medium',

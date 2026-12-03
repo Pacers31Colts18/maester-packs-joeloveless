@@ -3,7 +3,7 @@ function Test-JLPrintersConfigurerpclistenerpolicyRpcauthenticationprotocolEnum 
         Id           = 'MP.JL.CISW11INT.L1.027',
         Title        = 'Configure RPC listener settings: Authentication protocol to use for incoming RPC connections is set to Enabled: Negotiate or Kerberos',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Printers',
         ResourceType = 'Policy',
         Severity     = 'Medium',

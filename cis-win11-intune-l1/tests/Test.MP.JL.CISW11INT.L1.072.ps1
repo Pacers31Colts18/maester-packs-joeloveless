@@ -3,7 +3,7 @@ function Test-JLAdmxEventlogChannelLogRetention2 {
         Id           = 'MP.JL.CISW11INT.L1.072',
         Title        = 'Control Event Log behavior when the log file reaches its maximum size is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

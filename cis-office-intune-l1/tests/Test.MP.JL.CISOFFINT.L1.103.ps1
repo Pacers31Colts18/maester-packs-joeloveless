@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLToolsoptionsgeneralwe
         Id           = 'MP.JL.CISOFFINT.L1.103',
         Title        = 'Open Office documents as read/write while browsing is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Files',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLEventlogserviceControleventlogbehavior {
         Id           = 'MP.JL.CISW11INT.L1.070',
         Title        = 'Control Event Log behavior when the log file reaches its maximum size is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Application',
         ResourceType = 'Policy',
         Severity     = 'Medium',

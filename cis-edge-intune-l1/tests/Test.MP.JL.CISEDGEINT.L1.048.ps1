@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev111PolicyMicrosoftEdgeInternetexplorermodecleardat
         Id           = 'MP.JL.CISEDGEINT.L1.048',
         Title        = 'Clear history for IE and IE mode every time you exit is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

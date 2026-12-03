@@ -3,7 +3,7 @@ function Test-JLDefenderAllowioavprotection {
         Id           = 'MP.JL.CISDEFINT.L1.012',
         Title        = 'Allow scanning of all downloaded files and attachments is set to Allowed',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

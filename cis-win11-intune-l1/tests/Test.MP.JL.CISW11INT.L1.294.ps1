@@ -3,7 +3,7 @@ function Test-JLWorldWideWebPublishingServiceW3SVC {
         Id           = 'MP.JL.CISW11INT.L1.294',
         Title        = 'World Wide Web Publishing Service (W3SVC) is set to Disabled or Not Installed',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'System Services',
         ResourceType = 'Policy',
         Severity     = 'Info',

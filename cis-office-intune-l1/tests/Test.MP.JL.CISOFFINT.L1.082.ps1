@@ -3,7 +3,7 @@ function Test-JLUserOffice16v12PolicyLMicrosoftofficesystemLSecuritysettingsLBas
         Id           = 'MP.JL.CISOFFINT.L1.082',
         Title        = 'Allow Basic Authentication prompts from network proxies is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

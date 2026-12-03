@@ -3,7 +3,7 @@ function Test-JLComAppleApplicationaccessAllowiphonemirroring {
         Id           = 'MP.JL.CISMACINT.L1.068',
         Title        = 'Allow iPhone Mirroring is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',

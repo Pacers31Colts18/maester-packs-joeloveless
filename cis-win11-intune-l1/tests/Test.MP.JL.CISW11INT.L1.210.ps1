@@ -3,7 +3,7 @@ function Test-JLApplicationmanagementMsiallowusercontroloverinstall {
         Id           = 'MP.JL.CISW11INT.L1.210',
         Title        = 'MSI Allow User Control Over Install is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft App Store',
         ResourceType = 'Policy',
         Severity     = 'Medium',

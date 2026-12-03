@@ -3,7 +3,7 @@ function Test-JLRemotedesktopservicesDonotallowdriveredirection {
         Id           = 'MP.JL.CISW11INT.L1.085',
         Title        = 'Do not allow drive redirection is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Device and Resource Redirection',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLDevicelockPreventenablinglockscreencamera {
         Id           = 'MP.JL.CISW11INT.L1.003',
         Title        = 'Prevent enabling lock screen camera is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Personalization',
         ResourceType = 'Policy',
         Severity     = 'Medium',

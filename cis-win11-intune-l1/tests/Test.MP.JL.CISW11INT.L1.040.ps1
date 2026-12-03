@@ -3,7 +3,7 @@ function Test-JLConnectivityDisabledownloadingofprintdriversoverhttp {
         Id           = 'MP.JL.CISW11INT.L1.040',
         Title        = 'Turn off downloading of print drivers over HTTP is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Internet Communication settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

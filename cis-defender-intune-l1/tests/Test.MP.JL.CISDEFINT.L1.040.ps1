@@ -3,7 +3,7 @@ function Test-JLDefenderPuaprotection {
         Id           = 'MP.JL.CISDEFINT.L1.040',
         Title        = 'PUA Protection is set to PUA Protection on',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

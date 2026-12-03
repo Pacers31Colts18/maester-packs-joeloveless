@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLSigningLSupressextern
         Id           = 'MP.JL.CISOFFINT.L1.101',
         Title        = 'Suppress external signature services menu item is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Signing',
         ResourceType = 'Policy',
         Severity     = 'Medium',

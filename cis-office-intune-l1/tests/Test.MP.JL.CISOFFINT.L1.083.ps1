@@ -3,7 +3,7 @@ function Test-JLUserOffice16v6PolicyLMicrosoftofficesystemLSecuritysettingsLAllo
         Id           = 'MP.JL.CISOFFINT.L1.083',
         Title        = 'Allow VBA to load typelib references by path from untrusted intranet locations is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

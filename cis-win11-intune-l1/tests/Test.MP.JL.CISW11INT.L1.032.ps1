@@ -3,7 +3,7 @@ function Test-JLPrintersPointandprintrestrictionsPointandprintNowarningnoelevati
         Id           = 'MP.JL.CISW11INT.L1.032',
         Title        = 'Point and Print Restrictions: When installing drivers for a new connection is set to Enabled: Show warning and elevation prompt',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Printers',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLDefenderThreatseveritydefaultactionModerateseveritythreats {
         Id           = 'MP.JL.CISDEFINT.L1.050',
         Title        = 'Remediation action for Moderate severity threats is set to Quarantine or Remove',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLVirtualizationbasedtechnologyHypervisorenforcedcodeintegrity {
         Id           = 'MP.JL.CISW11INT.L1.257',
         Title        = 'Hypervisor Enforced Code Integrity is set to (Enabled with UEFI lock) Turns on Hypervisor-Protected Code Integrity with UEFI lock.',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Virtualization Based Technology',
         ResourceType = 'Policy',
         Severity     = 'High',

@@ -3,7 +3,7 @@ function Test-JLWebthreatdefenseNotifypasswordreuse {
         Id           = 'MP.JL.CISW11INT.L1.217',
         Title        = 'Notify Password Reuse is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Enhanced Phishing Protection',
         ResourceType = 'Policy',
         Severity     = 'Medium',

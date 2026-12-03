@@ -3,7 +3,7 @@ function Test-JLDefenderScanparameter {
         Id           = 'MP.JL.CISDEFINT.L1.044',
         Title        = 'Scan Parameter is set to Quick scan or Full scan',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

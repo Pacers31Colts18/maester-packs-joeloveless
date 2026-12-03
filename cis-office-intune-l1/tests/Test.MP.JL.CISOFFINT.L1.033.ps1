@@ -3,7 +3,7 @@ function Test-JLUserExcel16v2PolicyLMicrosoftofficeexcelLExceloptionsLSaveLDonot
         Id           = 'MP.JL.CISOFFINT.L1.033',
         Title        = 'Do not show AutoRepublish warning alert is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Save',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLApplicationmanagementBlocknonadminuserinstall {
         Id           = 'MP.JL.CISW11INT.L1.209',
         Title        = 'Block Non Admin User Install is set to Allow',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft App Store',
         ResourceType = 'Policy',
         Severity     = 'Medium',

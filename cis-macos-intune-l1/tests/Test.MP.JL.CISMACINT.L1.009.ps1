@@ -3,7 +3,7 @@ function Test-JLIntelligencesettingsAppsMailAllowsummary {
         Id           = 'MP.JL.CISMACINT.L1.009',
         Title        = 'Allow Summary is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Intelligence Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLComAppleApplicationaccessAllowerasecontentandsettings {
         Id           = 'MP.JL.CISMACINT.L1.064',
         Title        = 'Allow Erase Content And Settings is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',

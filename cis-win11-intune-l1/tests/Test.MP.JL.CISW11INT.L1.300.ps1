@@ -3,7 +3,7 @@ function Test-JLDmclientProviderProvideridConfigrefreshEnabled {
         Id           = 'MP.JL.CISW11INT.L1.300',
         Title        = 'Config refresh is set to Enabled.',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Config Refresh',
         ResourceType = 'Policy',
         Severity     = 'Medium',

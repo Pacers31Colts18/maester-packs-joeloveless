@@ -3,7 +3,7 @@ function Test-JLUserOffice16v5PolicyLMicrosoftofficesystemLSecuritysettingsLAuth
         Id           = 'MP.JL.CISOFFINT.L1.085',
         Title        = 'Control how Office handles form-based sign-in prompts is set to Enabled: Block all prompts',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

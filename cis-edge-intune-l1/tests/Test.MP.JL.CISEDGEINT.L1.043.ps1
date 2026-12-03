@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgeAutoimportatfirstrunAutoimportat
         Id           = 'MP.JL.CISEDGEINT.L1.043',
         Title        = 'Automatically import another browser''s data and settings at first run is set to Enabled: Disables automatic import, and the import section of the first-run experience is skipped',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

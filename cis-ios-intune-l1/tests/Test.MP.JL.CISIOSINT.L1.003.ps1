@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationManagedPasteboardRequired {
         Id           = 'MP.JL.CISIOSINT.L1.003',
         Title        = 'Allow copy/paste to be affected by managed open-in is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'App Store, Doc Viewing, Gaming',
         ResourceType = 'Policy',
         Severity     = 'Medium',

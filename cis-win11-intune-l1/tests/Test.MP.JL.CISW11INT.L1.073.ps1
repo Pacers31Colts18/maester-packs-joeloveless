@@ -3,7 +3,7 @@ function Test-JLEventlogserviceSpecifymaximumfilesizesecuritylogChannelLogmaxsiz
         Id           = 'MP.JL.CISW11INT.L1.073',
         Title        = 'Specify the maximum log file size (KB): Maximum Log Size (KB) is set to Enabled: 196,608 or more',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

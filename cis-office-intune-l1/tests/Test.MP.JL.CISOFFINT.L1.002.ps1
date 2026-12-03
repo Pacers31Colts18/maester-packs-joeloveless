@@ -3,7 +3,7 @@ function Test-JLSecguidev22h2PolicyCatSecguidePolSecguideLegacyJscript {
         Id           = 'MP.JL.CISOFFINT.L1.002',
         Title        = 'Restrict legacy JScript execution for Office is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'MS Security Guide',
         ResourceType = 'Policy',
         Severity     = 'Medium',

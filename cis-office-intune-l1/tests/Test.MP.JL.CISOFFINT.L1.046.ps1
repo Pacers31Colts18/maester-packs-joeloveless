@@ -3,7 +3,7 @@ function Test-JLUserExcel16v3PolicyLMicrosoftofficeexcelLExceloptionsLSecurityLT
         Id           = 'MP.JL.CISOFFINT.L1.046',
         Title        = 'Always prevent untrusted Microsoft Query files from opening is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'External Content',
         ResourceType = 'Policy',
         Severity     = 'Medium',

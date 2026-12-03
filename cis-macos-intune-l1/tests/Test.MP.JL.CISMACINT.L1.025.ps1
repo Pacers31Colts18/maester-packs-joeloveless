@@ -3,7 +3,7 @@ function Test-JLSirisettingsEnabled {
         Id           = 'MP.JL.CISMACINT.L1.025',
         Title        = 'Enabled is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Siri Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLSoftwareupdateAutomaticactionsInstallosupdates {
         Id           = 'MP.JL.CISMACINT.L1.029',
         Title        = 'Install OS Updates is set to Always On',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Software Update Settings',
         ResourceType = 'Policy',
         Severity     = 'High',

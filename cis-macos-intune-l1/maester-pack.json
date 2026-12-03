@@ -4,7 +4,7 @@
   "Guid": "d5452118-f4cf-402f-8372-d3ff290b7238",
   "Name": "CIS Apple MacOS 26 Tahoe Intune Benchmark",
   "Description": "Checks that Intune policies configure the Level 1 recommendations of the CIS Apple MacOS 26 Tahoe Intune Benchark v1.0.0. One test per setting.",
-  "Version": "0.1.0",
+  "Version": "0.1.1",
   "Publisher": "pacers31colts18",
   "License": "MIT",
   "Homepage": "https://github.com/Pacers31Colts18/maester-packs-joeloveless/tree/main/cis-macos-intune-l1",

@@ -3,7 +3,7 @@ function Test-JLComAppleMcxFilevault2Deferforceatuserloginmaxbypassattempts {
         Id           = 'MP.JL.CISMACINT.L1.034',
         Title        = 'Defer Force At User Login Max Bypass Attempts is set to 0',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'FileVault',
         ResourceType = 'Policy',
         Severity     = 'High',

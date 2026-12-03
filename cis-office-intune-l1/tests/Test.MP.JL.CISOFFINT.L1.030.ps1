@@ -3,7 +3,7 @@ function Test-JLUserExcel16v2PolicyLMicrosoftofficeexcelLExceloptionsLProofingLA
         Id           = 'MP.JL.CISOFFINT.L1.030',
         Title        = 'Internet and network paths as hyperlinks is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Autocorrect Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

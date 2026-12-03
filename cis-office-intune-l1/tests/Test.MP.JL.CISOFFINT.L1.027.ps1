@@ -3,7 +3,7 @@ function Test-JLUserExcel16v2PolicyLMicrosoftofficeexcelLDatarecoveryLDonotshowd
         Id           = 'MP.JL.CISOFFINT.L1.027',
         Title        = 'Do not show data extraction options when opening corrupt workbooks is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Data Recovery',
         ResourceType = 'Policy',
         Severity     = 'Medium',

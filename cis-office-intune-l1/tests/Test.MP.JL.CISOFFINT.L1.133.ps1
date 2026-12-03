@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLSecurityLAutomaticpic
         Id           = 'MP.JL.CISOFFINT.L1.133',
         Title        = 'Automatically download content for e-mail from people in Safe Senders and Safe Recipients Lists is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Automatic Picture Download Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

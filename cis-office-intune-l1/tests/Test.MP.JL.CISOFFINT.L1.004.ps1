@@ -3,7 +3,7 @@ function Test-JLOffice16v2PolicyLMicrosoftofficemachineLSecuritysettingsmachineL
         Id           = 'MP.JL.CISOFFINT.L1.004',
         Title        = 'Bind to object is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'IE Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

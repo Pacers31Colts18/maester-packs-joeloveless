@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgeContentsettingsDefaultgeolocatio
         Id           = 'MP.JL.CISEDGEINT.L1.006',
         Title        = 'Default geolocation setting is set to Enabled: Don''t allow any site to track users'' physical location',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Content settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

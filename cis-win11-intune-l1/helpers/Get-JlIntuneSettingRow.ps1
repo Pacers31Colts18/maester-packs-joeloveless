@@ -2,7 +2,8 @@
 function Get-JlIntuneSettingRow {
     <#
     .SYNOPSIS
-        One row per policy in scope that configures the setting: Name, Value, Assigned, Targets, Meets. With child
+        One row per policy in scope that configures the setting: Name, Value, Values (the setting's own values, not
+        formatted), Assigned, Targets, Meets. With child
         settings, Meets needs the setting and every child (its ChildOperator, eq by default, against its ChildExpected)
         in that policy, and Value lists the children's values after the setting's. For in, notIn and contains a child's
         expected values are separated by '|'.
@@ -44,6 +45,7 @@ function Get-JlIntuneSettingRow {
         [pscustomobject]@{
             Name     = Get-JlIntunePolicyName -Policy $policy
             Value    = $value
+            Values   = @($configured.Values)
             Assigned = $assignment.IsAssigned
             Targets  = $assignment.Targets
             Meets    = $meets

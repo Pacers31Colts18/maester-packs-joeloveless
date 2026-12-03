@@ -1,0 +1,14 @@
+{
+  "Id": "JL.DODW11INT",
+  "Name": "DoD Windows 11 STIG",
+  "Source": "Custom",
+  "Tags": [
+    "DoD"
+  ],
+  "RequiresMaester": "3.0",
+  "Frameworks": [
+    {
+      "Key": "dod-win11-stig"
+    }
+  ]
+}

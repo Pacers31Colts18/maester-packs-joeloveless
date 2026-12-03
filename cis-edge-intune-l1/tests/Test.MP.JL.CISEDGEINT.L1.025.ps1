@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev78diffPolicyMicrosoftEdgeAdssettingforintrusiveads
         Id           = 'MP.JL.CISEDGEINT.L1.025',
         Title        = 'Ads setting for sites with intrusive ads is set to Enabled: Block ads on sites with intrusive ads',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

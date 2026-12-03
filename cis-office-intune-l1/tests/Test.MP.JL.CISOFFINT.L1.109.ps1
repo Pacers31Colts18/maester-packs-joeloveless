@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLToolsaccountsLExchang
         Id           = 'MP.JL.CISOFFINT.L1.109',
         Title        = 'Do not allow users to change permissions on folders is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Exchange',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev78diffPolicyMicrosoftEdgeTrackingpreventionTrackin
         Id           = 'MP.JL.CISEDGEINT.L1.045',
         Title        = 'Block tracking of users'' web-browsing activity is set to Enabled: Balanced or Strict',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

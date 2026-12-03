@@ -3,7 +3,7 @@ function Test-JLComAppleApplicationaccessAllowautounlock {
         Id           = 'MP.JL.CISMACINT.L1.049',
         Title        = 'Allow Auto Unlock is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',

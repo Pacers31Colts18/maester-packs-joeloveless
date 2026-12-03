@@ -3,7 +3,7 @@ function Test-JLFirewallMdmstorePublicprofileLogfilepath {
         Id           = 'MP.JL.CISW11INT.L1.160',
         Title        = 'Enable Public Network Firewall: Log File Path is set to True: %SystemRoot%\System32\logfiles\firewall\publicfw.log',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Firewall',
         ResourceType = 'Policy',
         Severity     = 'High',

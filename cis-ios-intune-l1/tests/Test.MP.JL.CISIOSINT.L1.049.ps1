@@ -3,7 +3,7 @@ function Test-JLSyncWithComputers {
         Id           = 'MP.JL.CISIOSINT.L1.049',
         Title        = 'Sync with computers is set to Deny All',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Additional Recommendations',
         ResourceType = 'Policy',
         Severity     = 'High',

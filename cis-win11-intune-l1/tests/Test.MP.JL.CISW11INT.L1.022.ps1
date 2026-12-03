@@ -3,7 +3,7 @@ function Test-JLWindowsconnectionmanagerProhitconnectiontonondomainnetworkswhenc
         Id           = 'MP.JL.CISW11INT.L1.022',
         Title        = 'Prohibit connection to non-domain networks when connected to domain authenticated network is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Windows Connection Manager',
         ResourceType = 'Policy',
         Severity     = 'Medium',

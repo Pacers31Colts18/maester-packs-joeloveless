@@ -3,7 +3,7 @@ function Test-JLUserrightsModifyobjectlabel {
         Id           = 'MP.JL.CISW11INT.L1.249',
         Title        = 'Modify Object Label is set to (<![CDATA[]]>)',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'User Rights',
         ResourceType = 'Policy',
         Severity     = 'Medium',

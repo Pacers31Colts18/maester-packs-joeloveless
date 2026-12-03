@@ -3,7 +3,7 @@ function Test-JLComAppleSecurityFirewallEnablestealthmode {
         Id           = 'MP.JL.CISMACINT.L1.043',
         Title        = 'Enable Stealth Mode is set to True',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Firewall',
         ResourceType = 'Policy',
         Severity     = 'High',

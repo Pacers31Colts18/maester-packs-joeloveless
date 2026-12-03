@@ -3,7 +3,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockofficeapplicationsfromcr
         Id           = 'MP.JL.CISDEFINT.L1.022',
         Title        = 'ASR: Block Office applications from creating executable content is set to Block',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'High',

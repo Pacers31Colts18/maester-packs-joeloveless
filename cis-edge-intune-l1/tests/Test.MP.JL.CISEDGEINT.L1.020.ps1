@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev97PolicyMicrosoftEdgeSmartscreenSmartscreendnsrequ
         Id           = 'MP.JL.CISEDGEINT.L1.020',
         Title        = 'Enable Microsoft Defender SmartScreen DNS requests is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'SmartScreen settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

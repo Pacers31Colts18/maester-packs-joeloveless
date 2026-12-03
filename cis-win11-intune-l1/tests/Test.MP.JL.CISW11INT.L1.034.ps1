@@ -3,7 +3,7 @@ function Test-JLAdmxAuditsettingsIncludecmdline {
         Id           = 'MP.JL.CISW11INT.L1.034',
         Title        = 'Include command line in process creation events is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Audit Process Creation',
         ResourceType = 'Policy',
         Severity     = 'Medium',

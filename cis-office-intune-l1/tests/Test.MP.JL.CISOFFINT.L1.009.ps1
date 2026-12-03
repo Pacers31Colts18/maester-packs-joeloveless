@@ -3,7 +3,7 @@ function Test-JLOffice16v2PolicyLMicrosoftofficemachineLSecuritysettingsmachineL
         Id           = 'MP.JL.CISOFFINT.L1.009',
         Title        = 'Mime Sniffing Safety Feature is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'IE Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

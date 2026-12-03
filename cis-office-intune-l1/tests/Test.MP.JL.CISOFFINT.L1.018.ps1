@@ -3,7 +3,7 @@ function Test-JLOffice16v2PolicyLMicrosoftofficemachineLUpdatesLHideenabledisabl
         Id           = 'MP.JL.CISOFFINT.L1.018',
         Title        = 'Hide option to enable or disable updates is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Updates',
         ResourceType = 'Policy',
         Severity     = 'Medium',

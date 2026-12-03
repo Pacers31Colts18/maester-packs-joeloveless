@@ -3,7 +3,7 @@ function Test-JLBitlockerFixeddrivesrecoveryoptions {
         Id           = 'MP.JL.CISW11INT.BL.010',
         Title        = 'Choose how BitLocker-protected fixed drives can be recovered is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (BL)',
+        Feature      = 'Device configuration',
         Area         = 'Fixed Data Drives',
         ResourceType = 'Policy',
         Severity     = 'Medium',

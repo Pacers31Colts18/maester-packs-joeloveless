@@ -3,7 +3,7 @@ function Test-JLDeviceComplianceStatus {
         Id           = 'MP.JL.CISIOSINT.L1.053',
         Title        = 'Device compliance status is set to Compliant',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Compliance',
         ResourceType = 'Policy',
         Severity     = 'High',

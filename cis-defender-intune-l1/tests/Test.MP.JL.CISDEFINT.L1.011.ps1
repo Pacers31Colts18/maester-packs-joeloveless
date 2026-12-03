@@ -3,7 +3,7 @@ function Test-JLDefenderAllowrealtimemonitoring {
         Id           = 'MP.JL.CISDEFINT.L1.011',
         Title        = 'Allow Realtime Monitoring is set to Allowed',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

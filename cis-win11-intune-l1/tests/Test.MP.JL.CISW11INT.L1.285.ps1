@@ -3,7 +3,7 @@ function Test-JLRemoteProcedureCallRPCLocatorRpcLocator {
         Id           = 'MP.JL.CISW11INT.L1.285',
         Title        = 'Remote Procedure Call (RPC) Locator (RpcLocator) is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'System Services',
         ResourceType = 'Policy',
         Severity     = 'Info',

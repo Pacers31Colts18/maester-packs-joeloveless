@@ -3,7 +3,7 @@ function Test-JLUserPub16v2PolicyLMicrosoftofficepublisherLSecurityLPublisheraut
         Id           = 'MP.JL.CISOFFINT.L1.194',
         Title        = 'Publisher Automation Security Level is set to Enabled: By UI (prompted)',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

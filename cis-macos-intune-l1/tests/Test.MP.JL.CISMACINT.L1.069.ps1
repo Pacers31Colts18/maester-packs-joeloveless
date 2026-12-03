@@ -3,7 +3,7 @@ function Test-JLComAppleApplicationaccessAllowitunesfilesharing {
         Id           = 'MP.JL.CISMACINT.L1.069',
         Title        = 'Allow iTunes File Sharing is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',

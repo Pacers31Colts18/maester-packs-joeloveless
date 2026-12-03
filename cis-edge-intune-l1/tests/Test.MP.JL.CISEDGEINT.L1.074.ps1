@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev78diffPolicyMicrosoftEdgeCommandlineflagsecuritywa
         Id           = 'MP.JL.CISEDGEINT.L1.074',
         Title        = 'Enable security warnings for command-line flags is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

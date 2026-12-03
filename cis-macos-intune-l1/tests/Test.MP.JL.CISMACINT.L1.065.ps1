@@ -3,7 +3,7 @@ function Test-JLComAppleApplicationaccessAllowfilesharingmodification {
         Id           = 'MP.JL.CISMACINT.L1.065',
         Title        = 'Allow File Sharing Modification is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',

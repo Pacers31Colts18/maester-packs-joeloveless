@@ -3,7 +3,7 @@ function Test-JLAdmxCredsspAllowencryptionoracle {
         Id           = 'MP.JL.CISW11INT.L1.035',
         Title        = 'Encryption Oracle Remediation is set to Enabled: Force Updated Clients',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Credentials Delegation',
         ResourceType = 'Policy',
         Severity     = 'Medium',

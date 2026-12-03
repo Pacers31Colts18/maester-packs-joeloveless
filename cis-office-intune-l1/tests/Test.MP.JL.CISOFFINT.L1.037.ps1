@@ -3,7 +3,7 @@ function Test-JLUserExcel16v2PolicyLMicrosoftofficeexcelLExceloptionsLSecurityLW
         Id           = 'MP.JL.CISOFFINT.L1.037',
         Title        = 'WEBSERVICE Function Notification Settings is set to Enabled: Disable all with notification or Disable all without notification',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

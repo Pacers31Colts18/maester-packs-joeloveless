@@ -3,7 +3,7 @@ function Test-JLLanmanworkstationEnableinsecureguestlogons {
         Id           = 'MP.JL.CISW11INT.L1.172',
         Title        = 'Enable Insecure Guest Logons is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Lanman Workstation',
         ResourceType = 'Policy',
         Severity     = 'Medium',

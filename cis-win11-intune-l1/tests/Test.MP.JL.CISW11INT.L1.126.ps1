@@ -3,7 +3,7 @@ function Test-JLAuditSystemAuditothersystemevents {
         Id           = 'MP.JL.CISW11INT.L1.126',
         Title        = 'System Audit Other System Events is set to Success+ Failure',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Auditing',
         ResourceType = 'Policy',
         Severity     = 'Medium',

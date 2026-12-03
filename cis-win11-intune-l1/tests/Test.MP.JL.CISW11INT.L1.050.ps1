@@ -3,7 +3,7 @@ function Test-JLPowerRequirepasswordwhencomputerwakesonbattery {
         Id           = 'MP.JL.CISW11INT.L1.050',
         Title        = 'Require a password when a computer wakes (on battery) is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Sleep Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

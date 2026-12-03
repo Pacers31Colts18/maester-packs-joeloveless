@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev81diffPolicyMicrosoftEdgeGloballyscopehttpauthcach
         Id           = 'MP.JL.CISEDGEINT.L1.070',
         Title        = 'Enable globally scoped HTTP auth cache is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

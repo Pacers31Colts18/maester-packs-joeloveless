@@ -3,7 +3,7 @@ function Test-JLSystemEnableonesettingsauditing {
         Id           = 'MP.JL.CISW11INT.L1.222',
         Title        = 'Enable One Settings Auditing is set to Enabled.',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'System',
         ResourceType = 'Policy',
         Severity     = 'Medium',

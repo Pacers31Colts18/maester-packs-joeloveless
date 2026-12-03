@@ -3,7 +3,7 @@ function Test-JLFirewallMdmstorePublicprofileDisableinboundnotifications {
         Id           = 'MP.JL.CISW11INT.L1.157',
         Title        = 'Enable Public Network Firewall: Disable Inbound Notifications is set to True: True',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Firewall',
         ResourceType = 'Policy',
         Severity     = 'High',

@@ -3,7 +3,7 @@ function Test-JLDefenderCheckforsignaturesbeforerunningscan {
         Id           = 'MP.JL.CISDEFINT.L1.031',
         Title        = 'Check For Signatures Before Running Scan is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'High',

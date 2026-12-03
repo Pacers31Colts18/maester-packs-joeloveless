@@ -3,7 +3,7 @@ function Test-JLLanmanserverAuditclientdoesnotsupportencryption {
         Id           = 'MP.JL.CISW11INT.L1.162',
         Title        = 'Audit Client Does Not Support Encryption is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Lanman Server',
         ResourceType = 'Policy',
         Severity     = 'Medium',

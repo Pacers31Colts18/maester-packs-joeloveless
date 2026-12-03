@@ -3,7 +3,7 @@ function Test-JLUpdatePolicyCatGoogleCatGoogleupdateCatPreferencesPolAutoupdatec
         Id           = 'MP.JL.CISEDGEINT.L1.099',
         Title        = 'Auto-update check period override is set to Enabled: any value except 0',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Preferences',
         ResourceType = 'Policy',
         Severity     = 'Medium',

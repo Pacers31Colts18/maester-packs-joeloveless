@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev118PolicyMicrosoftEdgeStartupNewtabpagebingchatena
         Id           = 'MP.JL.CISEDGEINT.L1.024',
         Title        = 'Disable Bing chat entry-points on Microsoft Edge Enterprise new tab page is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Startup, home page and new tab page',
         ResourceType = 'Policy',
         Severity     = 'Medium',

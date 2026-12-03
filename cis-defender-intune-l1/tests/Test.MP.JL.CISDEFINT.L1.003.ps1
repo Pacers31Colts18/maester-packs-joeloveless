@@ -3,7 +3,7 @@ function Test-JLAdmxMicrosoftdefenderantivirusRealtimeprotectionDisablescanonrea
         Id           = 'MP.JL.CISDEFINT.L1.003',
         Title        = 'Turn on process scanning whenever real-time protection is enabled is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Real-time Protection',
         ResourceType = 'Policy',
         Severity     = 'Medium',
