@@ -3,7 +3,7 @@ function Test-JLBitlockerFixeddrivesrecoveryoptionsFdvactivedirectorybackupdropd
         Id           = 'MP.JL.CISW11INT.BL.015',
         Title        = 'Choose how BitLocker-protected fixed drives can be recovered: Configure storage of BitLocker recovery information to AD DS is set to Enabled: Backup recovery passwords only',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (BL)',
+        Feature      = 'Device configuration',
         Area         = 'Fixed Data Drives',
         ResourceType = 'Policy',
         Severity     = 'Medium',

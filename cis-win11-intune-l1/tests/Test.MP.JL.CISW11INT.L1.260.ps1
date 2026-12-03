@@ -3,7 +3,7 @@ function Test-JLPassportforworkBiometricsEnableesswithsupportedperipherals {
         Id           = 'MP.JL.CISW11INT.L1.260',
         Title        = 'Enable ESS with Supported Peripherals is set to Enhanced sign-in security will be enabled on systems with capable software and hardware, following the existing default behavior in Windows. For systems with one secure modality (face or fingerprint) and one insecure modality (fingerprint or face), only the secure sensor can be used for sign-in and the insecure sensor(s) will be blocked. This includes peripheral devices, which are unsupported and will be unusable. (default and recommended for highest security)',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Windows Hello For Business',
         ResourceType = 'Policy',
         Severity     = 'High',

@@ -3,7 +3,7 @@ function Test-JLUserExcel16v2PolicyLMicrosoftofficeexcelLExceloptionsLSecurityLT
         Id           = 'MP.JL.CISOFFINT.L1.040',
         Title        = 'Excel: VBA Macro Notification Settings is set to Enabled: Disable all except digitally signed macros',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Trust Center',
         ResourceType = 'Policy',
         Severity     = 'High',

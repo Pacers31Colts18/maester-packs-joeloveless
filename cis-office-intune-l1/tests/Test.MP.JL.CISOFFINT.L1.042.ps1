@@ -3,7 +3,7 @@ function Test-JLUserExcel16v2PolicyLMicrosoftofficeexcelLExceloptionsLSecurityLT
         Id           = 'MP.JL.CISOFFINT.L1.042',
         Title        = 'Excel: Require that application add-ins are signed by Trusted Publisher is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Trust Center',
         ResourceType = 'Policy',
         Severity     = 'High',

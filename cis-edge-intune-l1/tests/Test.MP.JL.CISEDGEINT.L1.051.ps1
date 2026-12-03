@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev79diffPolicyMicrosoftEdgeHstspolicybypasslist {
         Id           = 'MP.JL.CISEDGEINT.L1.051',
         Title        = 'Configure the list of names that will bypass the HSTS policy check is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

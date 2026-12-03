@@ -3,7 +3,7 @@ function Test-JLComAppleApplicationaccessAllowapplepersonalizedadvertising {
         Id           = 'MP.JL.CISMACINT.L1.047',
         Title        = 'Allow Apple Personalized Advertising is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',

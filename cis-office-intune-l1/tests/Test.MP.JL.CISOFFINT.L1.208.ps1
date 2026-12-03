@@ -3,7 +3,7 @@ function Test-JLUserWord16v2PolicyLMicrosoftofficewordLWordoptionsLSecurityLTrus
         Id           = 'MP.JL.CISOFFINT.L1.208',
         Title        = 'Scan encrypted macros in Word Open XML Documents is set to Enabled: Scan encrypted macros (default)',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Trust Center',
         ResourceType = 'Policy',
         Severity     = 'Medium',

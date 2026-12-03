@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgeImportsearchengine {
         Id           = 'MP.JL.CISEDGEINT.L1.034',
         Title        = 'Allow importing of search engine settings is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

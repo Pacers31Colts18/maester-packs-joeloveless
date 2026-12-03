@@ -3,7 +3,7 @@ function Test-JLUserAttachmentmanagerNotifyantivirusprograms {
         Id           = 'MP.JL.CISW11INT.L1.060',
         Title        = 'Notify antivirus programs when opening attachments (User) is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Attachment Manager',
         ResourceType = 'Policy',
         Severity     = 'Medium',

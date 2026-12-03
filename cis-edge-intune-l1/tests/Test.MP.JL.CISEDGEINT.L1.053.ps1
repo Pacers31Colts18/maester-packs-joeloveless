@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev83diffPolicyMicrosoftEdgeConfigureshareConfiguresh
         Id           = 'MP.JL.CISEDGEINT.L1.053',
         Title        = 'Configure the Share experience is set to Enabled: Don''t allow using the Share experience',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

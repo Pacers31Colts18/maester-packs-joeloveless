@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev1281PolicyMicrosoftEdgeApplicationboundencryptione
         Id           = 'MP.JL.CISEDGEINT.L1.064',
         Title        = 'Enable Application Bound Encryption is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

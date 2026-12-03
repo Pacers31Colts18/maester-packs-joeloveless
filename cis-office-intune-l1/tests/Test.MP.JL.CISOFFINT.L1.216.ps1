@@ -3,7 +3,7 @@ function Test-JLUserWord16v2PolicyLMicrosoftofficewordLWordoptionsLSecurityLTrus
         Id           = 'MP.JL.CISOFFINT.L1.216',
         Title        = 'Word 6.0 binary documents and templates is set to Enabled: Open/Save blocked, use open policy',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'File Block Settings',
         ResourceType = 'Policy',
         Severity     = 'High',

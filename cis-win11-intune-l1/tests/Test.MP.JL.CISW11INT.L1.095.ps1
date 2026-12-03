@@ -3,7 +3,7 @@ function Test-JLWindowslogonAllowautomaticrestartsignon {
         Id           = 'MP.JL.CISW11INT.L1.095',
         Title        = 'Sign-in and lock last interactive user automatically after a restart is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Windows Logon Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

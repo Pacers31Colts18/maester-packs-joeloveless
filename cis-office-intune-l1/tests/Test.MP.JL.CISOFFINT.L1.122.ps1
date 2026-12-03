@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLOutlookoptionsLPrefer
         Id           = 'MP.JL.CISOFFINT.L1.122',
         Title        = 'Prevent publishing to a DAV server is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Office.com Sharing Service',
         ResourceType = 'Policy',
         Severity     = 'Medium',

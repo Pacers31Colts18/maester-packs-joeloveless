@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLManagerestrictedpermi
         Id           = 'MP.JL.CISOFFINT.L1.076',
         Title        = 'Prevent users from changing permissions on rights managed content is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Manage Restricted Permissions',
         ResourceType = 'Policy',
         Severity     = 'Medium',

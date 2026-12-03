@@ -3,7 +3,7 @@ function Test-JLUserWord16v2PolicyLMicrosoftofficewordLWordoptionsLSecurityLTrus
         Id           = 'MP.JL.CISOFFINT.L1.209',
         Title        = 'Word: Trust access to Visual Basic Project is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Trust Center',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsUseraccountcontrolOnlyelevateuiacces
         Id           = 'MP.JL.CISW11INT.L1.201',
         Title        = 'User Account Control Only Elevate UI Access Applications That Are Installed In Secure Locations is set to Enabled: Application runs with UIAccess integrity only if it resides in secure location.',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLComAppleMcxFilevault2Showrecoverykey {
         Id           = 'MP.JL.CISMACINT.L1.037',
         Title        = 'Show Recovery Key is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'FileVault',
         ResourceType = 'Policy',
         Severity     = 'High',

@@ -3,7 +3,7 @@ function Test-JLUserWord16v2PolicyLMicrosoftofficewordLWordoptionsLSecurityLTrus
         Id           = 'MP.JL.CISOFFINT.L1.222',
         Title        = 'Word: Set document behavior if file validation fails is set to Enabled: Open in Protected View',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Protected View',
         ResourceType = 'Policy',
         Severity     = 'Medium',

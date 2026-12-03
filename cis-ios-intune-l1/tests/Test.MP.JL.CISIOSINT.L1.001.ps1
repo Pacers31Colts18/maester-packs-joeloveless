@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationDocumentsBlockManagedDocumentsInUnm
         Id           = 'MP.JL.CISIOSINT.L1.001',
         Title        = 'Block viewing corporate documents in unmanaged apps is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'App Store, Doc Viewing, Gaming',
         ResourceType = 'Policy',
         Severity     = 'High',

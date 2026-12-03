@@ -3,7 +3,7 @@ function Test-JLBitlockerSystemdrivesrecoveryoptionsOsrecoverykeyusagedropdownNa
         Id           = 'MP.JL.CISW11INT.BL.019',
         Title        = 'Choose how BitLocker-protected operating system drives can be recovered: OSRecoveryKeyUsageDropDown_Name is set to Enabled: Do not allow 256-bit recovery key',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (BL)',
+        Feature      = 'Device configuration',
         Area         = 'Operating System Drives',
         ResourceType = 'Policy',
         Severity     = 'Medium',

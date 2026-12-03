@@ -3,7 +3,7 @@ function Test-JLLapsPoliciesPasswordcomplexity {
         Id           = 'MP.JL.CISW11INT.L1.275',
         Title        = 'Password Complexity is set to Large letters + small letters + numbers + special characters or stronger',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'LAPS',
         ResourceType = 'Policy',
         Severity     = 'High',

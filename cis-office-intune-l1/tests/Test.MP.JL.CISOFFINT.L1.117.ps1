@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLMiscellaneousLPstsett
         Id           = 'MP.JL.CISOFFINT.L1.117',
         Title        = 'PST Null Data on Delete is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'PST Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

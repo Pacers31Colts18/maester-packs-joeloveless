@@ -3,7 +3,7 @@ function Test-JLUserPpt16v2PolicyLMicrosoftofficepowerpointLPowerpointoptionsLSe
         Id           = 'MP.JL.CISOFFINT.L1.176',
         Title        = 'PowerPoint: Make hidden markup visible is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

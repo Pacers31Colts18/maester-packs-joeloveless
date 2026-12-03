@@ -3,7 +3,7 @@ function Test-JLExperienceDonotshowfeedbacknotifications {
         Id           = 'MP.JL.CISW11INT.L1.138',
         Title        = 'Do Not Show Feedback Notifications is set to Feedback notifications are disabled.',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Experience',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLUserPpt16v2PolicyLMicrosoftofficepowerpointLPowerpointoptionsLSe
         Id           = 'MP.JL.CISOFFINT.L1.184',
         Title        = 'PowerPoint: Trust Access to Visual Basic Project is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Trust Center',
         ResourceType = 'Policy',
         Severity     = 'Medium',

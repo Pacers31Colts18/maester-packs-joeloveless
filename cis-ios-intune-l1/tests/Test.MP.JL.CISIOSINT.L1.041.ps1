@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationPasscodeMinutesOfInactivityBeforeLo
         Id           = 'MP.JL.CISIOSINT.L1.041',
         Title        = 'Maximum minutes after screen lock before password is required is set to Immediately',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Password',
         ResourceType = 'Policy',
         Severity     = 'High',

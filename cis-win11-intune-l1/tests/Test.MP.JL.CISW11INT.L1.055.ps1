@@ -3,7 +3,7 @@ function Test-JLRemoteprocedurecallRestrictunauthenticatedrpcclients {
         Id           = 'MP.JL.CISW11INT.L1.055',
         Title        = 'Restrict Unauthenticated RPC clients is set to Enabled: Authenticated',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Remote Procedure Call',
         ResourceType = 'Policy',
         Severity     = 'Medium',

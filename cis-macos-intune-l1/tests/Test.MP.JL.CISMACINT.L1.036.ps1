@@ -3,7 +3,7 @@ function Test-JLComAppleMcxFilevault2Forceenableinsetupassistant {
         Id           = 'MP.JL.CISMACINT.L1.036',
         Title        = 'Force Enable In Setup Assistant is set to True',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'FileVault',
         ResourceType = 'Policy',
         Severity     = 'High',

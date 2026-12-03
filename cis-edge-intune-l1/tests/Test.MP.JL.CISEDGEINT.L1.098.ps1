@@ -3,7 +3,7 @@ function Test-JLUpdatePolicyCatGoogleCatGoogleupdateCatApplicationsPolDefaultupd
         Id           = 'MP.JL.CISEDGEINT.L1.098',
         Title        = 'Update policy override default is set to Enabled: Always allow updates or Automatic silent updates only',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Applications',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev80diffPolicyMicrosoftEdgeHidefirstrunexperience {
         Id           = 'MP.JL.CISEDGEINT.L1.083',
         Title        = 'Hide the First-run experience and splash screen is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

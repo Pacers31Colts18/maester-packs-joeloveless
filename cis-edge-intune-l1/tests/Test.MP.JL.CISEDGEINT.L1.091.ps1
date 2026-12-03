@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev96PolicyMicrosoftEdgeInternetexplorermodetoolbarbu
         Id           = 'MP.JL.CISEDGEINT.L1.091',
         Title        = 'Show the Reload in Internet Explorer mode button in the toolbar is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

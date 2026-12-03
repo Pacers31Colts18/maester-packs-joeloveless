@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLToolsaccountsLWebcals
         Id           = 'MP.JL.CISOFFINT.L1.111',
         Title        = 'Do not include Internet Calendar integration in Outlook is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Internet Calendars',
         ResourceType = 'Policy',
         Severity     = 'Medium',

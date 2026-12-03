@@ -3,7 +3,7 @@ function Test-JLPasscodeRequirealphanumericpasscode {
         Id           = 'MP.JL.CISMACINT.L1.023',
         Title        = 'Require Alphanumeric Passcode is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Passcode',
         ResourceType = 'Policy',
         Severity     = 'Medium',

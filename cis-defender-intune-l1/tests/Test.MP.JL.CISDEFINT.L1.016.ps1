@@ -3,7 +3,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockallofficeapplicationsfro
         Id           = 'MP.JL.CISDEFINT.L1.016',
         Title        = 'ASR: Block all Office applications from creating child processes is set to Audit or Block',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'High',

@@ -3,7 +3,7 @@ function Test-JLDefenderSchedulescanday {
         Id           = 'MP.JL.CISDEFINT.L1.047',
         Title        = 'Schedule Scan Day is not set to No scheduled scan',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

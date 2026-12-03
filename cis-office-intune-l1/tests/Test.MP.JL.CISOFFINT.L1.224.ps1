@@ -3,7 +3,7 @@ function Test-JLUserWord16v2PolicyLMicrosoftofficewordLWordoptionsLSecurityLTrus
         Id           = 'MP.JL.CISOFFINT.L1.224',
         Title        = 'Word: Turn off Protected View for attachments opened from Outlook is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Protected View',
         ResourceType = 'Policy',
         Severity     = 'Medium',

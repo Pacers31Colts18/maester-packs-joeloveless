@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLSecurityLAutomaticpic
         Id           = 'MP.JL.CISOFFINT.L1.161',
         Title        = 'Include Internet in Safe Zones for Automatic Picture Download is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Form Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

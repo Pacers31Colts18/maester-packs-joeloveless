@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev114PolicyMicrosoftEdgeStandalonehubssidebarenabled
         Id           = 'MP.JL.CISEDGEINT.L1.093',
         Title        = 'Standalone Sidebar Enabled is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

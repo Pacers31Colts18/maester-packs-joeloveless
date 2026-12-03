@@ -3,7 +3,7 @@ function Test-JLAdmxCreduiNolocalpasswordresetquestions {
         Id           = 'MP.JL.CISW11INT.L1.066',
         Title        = 'Prevent the use of security questions for local accounts is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Credential User Interface',
         ResourceType = 'Policy',
         Severity     = 'Medium',

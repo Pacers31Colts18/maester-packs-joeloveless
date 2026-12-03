@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLSecurityLSecurityform
         Id           = 'MP.JL.CISOFFINT.L1.166',
         Title        = 'Remove file extensions blocked as Level 1 is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Form Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

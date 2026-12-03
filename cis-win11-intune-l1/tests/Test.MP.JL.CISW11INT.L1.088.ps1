@@ -3,7 +3,7 @@ function Test-JLAdmxTerminalserverTsSecurityLayerPolicy {
         Id           = 'MP.JL.CISW11INT.L1.088',
         Title        = 'Require use of specific security layer for remote (RDP) connections is set to Enabled: SSL',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

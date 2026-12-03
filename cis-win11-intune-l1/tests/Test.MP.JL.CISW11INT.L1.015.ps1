@@ -3,7 +3,7 @@ function Test-JLAdmxMssLegacyPolMssWarninglevelWarninglevel {
         Id           = 'MP.JL.CISW11INT.L1.015',
         Title        = 'MSS: (WarningLevel) Percentage threshold for the security event log at which the system will generate a warning: WarningLevel is set to Enabled: 90% or less',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'MSS (Legacy)',
         ResourceType = 'Policy',
         Severity     = 'Medium',

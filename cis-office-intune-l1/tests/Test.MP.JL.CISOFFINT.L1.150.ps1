@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v6PolicyLMicrosoftofficeoutlookLToolsaccountsLExchang
         Id           = 'MP.JL.CISOFFINT.L1.150',
         Title        = 'Authentication with Exchange server is set to Enabled: Kerberos Password Authentication',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Form Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

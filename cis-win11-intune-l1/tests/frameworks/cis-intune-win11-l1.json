@@ -4,7 +4,7 @@
   "Version": "5.0.0",
   "Url": "https://www.cisecurity.org/benchmark/intune",
   "Product": "Intune",
-  "Notes": "The one place this pack's benchmark name and version are set. Maester writes Version on every result row. tools/Test-Pack.ps1 fails until the manifest Description, the guide Summary and both READMEs say v<Version>. New-JLMaesterTest gives every test Product from here and Feature from Name without (Level n), followed by the pack's level, such as (L1); Maester ignores Product.",
+  "Notes": "The one place this pack's benchmark name and version are set. Maester writes Version on every result row. tools/Test-Pack.ps1 fails until the manifest Description, the guide Summary and both READMEs say v<Version>. New-JLMaesterTest gives every test Product from here; Feature is the Intune feature (Device configuration, ...), from where the setting lives.",
   "Requirements": [
     { "Id": "1.1", "Level": "L1" },
     { "Id": "1.2", "Level": "L1" },

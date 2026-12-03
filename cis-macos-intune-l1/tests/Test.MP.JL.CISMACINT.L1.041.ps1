@@ -3,7 +3,7 @@ function Test-JLLoginwindowDisableloginitemssuppression {
         Id           = 'MP.JL.CISMACINT.L1.041',
         Title        = 'Disable Login Items Suppression is set to True',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Login Window Login Items',
         ResourceType = 'Policy',
         Severity     = 'Medium',

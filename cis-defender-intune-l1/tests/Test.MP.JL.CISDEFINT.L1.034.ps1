@@ -3,7 +3,7 @@ function Test-JLDefenderConfigurationDaysuntilaggressivecatchupquickscan {
         Id           = 'MP.JL.CISDEFINT.L1.034',
         Title        = 'Days Until Aggressive Catchup Quick Scan is set to 7',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

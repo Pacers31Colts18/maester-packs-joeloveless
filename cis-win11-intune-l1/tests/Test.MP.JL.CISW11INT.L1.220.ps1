@@ -3,7 +3,7 @@ function Test-JLSudoEnablesudo {
         Id           = 'MP.JL.CISW11INT.L1.220',
         Title        = 'Enable Sudo is set to Sudo is disabled.',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Sudo',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLPrintersConfigurerpcconnectionpolicyRpcconnectionauthenticationE
         Id           = 'MP.JL.CISW11INT.L1.026',
         Title        = 'Configure RPC connection settings: Use authentication for outgoing RPC connections is set to Enabled: Default',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Printers',
         ResourceType = 'Policy',
         Severity     = 'Medium',

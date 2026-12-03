@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLSecurityLCryptography
         Id           = 'MP.JL.CISOFFINT.L1.143',
         Title        = 'Missing Root Certificates is set to Enabled: Error',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Signature Status dialog box',
         ResourceType = 'Policy',
         Severity     = 'Medium',

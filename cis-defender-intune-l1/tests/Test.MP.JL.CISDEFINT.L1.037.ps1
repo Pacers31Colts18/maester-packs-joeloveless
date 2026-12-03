@@ -3,7 +3,7 @@ function Test-JLDefenderEnablenetworkprotection {
         Id           = 'MP.JL.CISDEFINT.L1.037',
         Title        = 'Enable Network Protection is set to Enabled (block mode)',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

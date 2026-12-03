@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsInteractivelogonDonotdisplaylastsign
         Id           = 'MP.JL.CISW11INT.L1.180',
         Title        = 'Interactive Logon Do Not Display Last Signed In is set to Enabled (username will not be shown)',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

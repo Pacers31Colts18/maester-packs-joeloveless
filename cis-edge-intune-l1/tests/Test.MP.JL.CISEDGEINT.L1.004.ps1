@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev86PolicyMicrosoftEdgeContentsettingsDefaultfilesys
         Id           = 'MP.JL.CISEDGEINT.L1.004',
         Title        = 'Control use of the File System API for writing is set to Enabled: Don''t allow any site to request write access to files and directories',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Content settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

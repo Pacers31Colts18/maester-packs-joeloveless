@@ -3,7 +3,7 @@ function Test-JLUserrightsGeneratesecurityaudits {
         Id           = 'MP.JL.CISW11INT.L1.241',
         Title        = 'Generate Security Audits is set to *S-1-5-19, *S-1-5-20, *S-1-5-99',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'User Rights',
         ResourceType = 'Policy',
         Severity     = 'Medium',

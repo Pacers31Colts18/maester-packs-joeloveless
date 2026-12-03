@@ -3,7 +3,7 @@ function Test-JLIntelligencesettingsAllowgenmoji {
         Id           = 'MP.JL.CISMACINT.L1.005',
         Title        = 'Allow Genmoji is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Intelligence Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

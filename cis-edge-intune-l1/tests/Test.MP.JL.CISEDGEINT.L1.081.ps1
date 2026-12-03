@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev122PolicyMicrosoftEdgeAigenthemesenabled {
         Id           = 'MP.JL.CISEDGEINT.L1.081',
         Title        = 'Enables DALL-E themes generation is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

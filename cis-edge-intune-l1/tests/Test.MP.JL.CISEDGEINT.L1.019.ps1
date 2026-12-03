@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev80diffPolicyMicrosoftEdgeSmartscreenSmartscreenpua
         Id           = 'MP.JL.CISEDGEINT.L1.019',
         Title        = 'Configure Microsoft Defender SmartScreen to block potentially unwanted apps is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'SmartScreen settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

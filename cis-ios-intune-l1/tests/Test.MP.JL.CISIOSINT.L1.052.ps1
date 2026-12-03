@@ -3,7 +3,7 @@ function Test-JLIosCompliancePolicyScheduledActionsForRuleScheduledActionConfigu
         Id           = 'MP.JL.CISIOSINT.L1.052',
         Title        = 'Mark device noncompliant is set to Immediately',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device compliance',
         Area         = 'Actions for noncompliance',
         ResourceType = 'Policy',
         Severity     = 'High',

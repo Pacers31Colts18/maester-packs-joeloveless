@@ -3,7 +3,7 @@ function Test-JLPrivacyLetappsactivatewithvoiceabovelock {
         Id           = 'MP.JL.CISW11INT.L1.213',
         Title        = 'Let Apps Activate With Voice Above Lock is set to Force deny. Windows apps cannot be activated by voice while the screen is locked, and users cannot change it.',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Privacy',
         ResourceType = 'Policy',
         Severity     = 'Medium',

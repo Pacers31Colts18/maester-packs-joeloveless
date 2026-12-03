@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLSecurityLAllowactivex
         Id           = 'MP.JL.CISOFFINT.L1.146',
         Title        = 'Allow Active X One Off Forms is set to Enabled: Load only Outlook Controls',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Form Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

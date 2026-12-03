@@ -3,7 +3,7 @@ function Test-JLConnectivityProhibitinstallationandconfigurationofnetworkbridge 
         Id           = 'MP.JL.CISW11INT.L1.017',
         Title        = 'Prohibit installation and configuration of Network Bridge on your DNS domain network is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Network Connections',
         ResourceType = 'Policy',
         Severity     = 'Medium',

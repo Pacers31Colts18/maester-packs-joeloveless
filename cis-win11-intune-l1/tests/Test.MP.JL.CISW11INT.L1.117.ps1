@@ -3,7 +3,7 @@ function Test-JLAuditDetailedtrackingAuditpnpactivity {
         Id           = 'MP.JL.CISW11INT.L1.117',
         Title        = 'Detailed Tracking Audit PNP Activity is set to Success or Success and Failure',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Auditing',
         ResourceType = 'Policy',
         Severity     = 'Medium',

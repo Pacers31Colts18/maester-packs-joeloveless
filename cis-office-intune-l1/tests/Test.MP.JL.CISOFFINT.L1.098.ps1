@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLServersettingsLDisabl
         Id           = 'MP.JL.CISOFFINT.L1.098',
         Title        = 'Disable the Office client from polling the SharePoint Server for published links is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Server Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLSoftwareupdateRapidsecurityresponseEnablerollback {
         Id           = 'MP.JL.CISMACINT.L1.032',
         Title        = 'Enable Rollback is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Software Update Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

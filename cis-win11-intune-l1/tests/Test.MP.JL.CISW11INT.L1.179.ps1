@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsAccountsRenameguestaccount {
         Id           = 'MP.JL.CISW11INT.L1.179',
         Title        = 'Accounts Rename Guest Account is not Guest',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

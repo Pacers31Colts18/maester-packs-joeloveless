@@ -3,7 +3,7 @@ function Test-JLDefenderSubmitsamplesconsent {
         Id           = 'MP.JL.CISDEFINT.L1.049',
         Title        = 'Submit Samples Consent is set to Send safe samples or all samples automatically',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

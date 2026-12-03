@@ -3,7 +3,7 @@ function Test-JLRemotemanagementAllowunencryptedtrafficService {
         Id           = 'MP.JL.CISW11INT.L1.100',
         Title        = 'Allow unencrypted traffic is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Win RM Service',
         ResourceType = 'Policy',
         Severity     = 'Medium',

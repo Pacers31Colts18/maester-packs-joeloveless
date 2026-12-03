@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev98PolicyMicrosoftEdgeInappsupportenabled {
         Id           = 'MP.JL.CISEDGEINT.L1.084',
         Title        = 'In-app support Enabled is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

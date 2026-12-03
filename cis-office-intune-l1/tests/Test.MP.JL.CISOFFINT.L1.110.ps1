@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLToolsaccountsLWebcals
         Id           = 'MP.JL.CISOFFINT.L1.110',
         Title        = 'Automatically download attachments is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Internet Calendars',
         ResourceType = 'Policy',
         Severity     = 'Medium',

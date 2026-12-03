@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLOutlooksocialconnecto
         Id           = 'MP.JL.CISOFFINT.L1.129',
         Title        = 'Turn off Outlook Social Connector is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Outlook Social Connector',
         ResourceType = 'Policy',
         Severity     = 'Medium',

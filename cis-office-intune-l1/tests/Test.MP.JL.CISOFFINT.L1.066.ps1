@@ -3,7 +3,7 @@ function Test-JLUserExcel16v2PolicyLMicrosoftofficeexcelLExceloptionsLSecurityLT
         Id           = 'MP.JL.CISOFFINT.L1.066',
         Title        = 'Excel: Set document behavior if file validation fails is set to Enabled: Open in Protected View',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Protected View',
         ResourceType = 'Policy',
         Severity     = 'Medium',

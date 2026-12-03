@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev88PolicyMicrosoftEdgePerformanceStartupboostenable
         Id           = 'MP.JL.CISEDGEINT.L1.017',
         Title        = 'Enable startup boost is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Performance',
         ResourceType = 'Policy',
         Severity     = 'Medium',

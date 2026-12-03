@@ -3,7 +3,7 @@ function Test-JLUpdateManagepreviewbuilds {
         Id           = 'MP.JL.CISW11INT.L1.269',
         Title        = 'Manage Preview Builds is set to Disable Preview builds',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Windows Update For Business',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLComAppleSystempolicyControlAllowidentifieddevelopers {
         Id           = 'MP.JL.CISMACINT.L1.086',
         Title        = 'Allow Identified Developers is set to True',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'System Policy Control',
         ResourceType = 'Policy',
         Severity     = 'Medium',

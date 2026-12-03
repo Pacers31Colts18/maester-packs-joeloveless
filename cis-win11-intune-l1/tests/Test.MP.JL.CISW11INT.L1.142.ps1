@@ -3,7 +3,7 @@ function Test-JLFirewallMdmstoreDomainprofileEnablelogdroppedpackets {
         Id           = 'MP.JL.CISW11INT.L1.142',
         Title        = 'Enable Domain Network Firewall: Enable Log Dropped Packets is set to True: Enable Logging Of Dropped Packets',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Firewall',
         ResourceType = 'Policy',
         Severity     = 'High',

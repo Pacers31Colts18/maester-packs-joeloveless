@@ -3,7 +3,7 @@ function Test-JLUserrightsAccessfromnetwork {
         Id           = 'MP.JL.CISW11INT.L1.224',
         Title        = 'Access From Network is set to *S-1-5-32-544, *S-1-5-32-555',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'User Rights',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLPrintersRestrictdriverinstallationtoadministrators {
         Id           = 'MP.JL.CISW11INT.L1.030',
         Title        = 'Limits print driver installation to Administrators is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Printers',
         ResourceType = 'Policy',
         Severity     = 'Medium',

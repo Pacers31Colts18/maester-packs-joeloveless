@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationFilesNetworkDriveAccessBlocked {
         Id           = 'MP.JL.CISIOSINT.L1.005',
         Title        = 'Block access to network drive in Files app is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'App Store, Doc Viewing, Gaming',
         ResourceType = 'Policy',
         Severity     = 'Medium',

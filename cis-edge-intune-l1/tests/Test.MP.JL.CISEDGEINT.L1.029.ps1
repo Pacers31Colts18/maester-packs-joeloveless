@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgeImportautofillformdata {
         Id           = 'MP.JL.CISEDGEINT.L1.029',
         Title        = 'Allow importing of autofill form data is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

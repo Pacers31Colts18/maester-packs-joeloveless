@@ -3,7 +3,7 @@ function Test-JLSystemBootstartdriverinitialization {
         Id           = 'MP.JL.CISW11INT.L1.038',
         Title        = 'Boot-Start Driver Initialization Policy is set to Enabled: Good, unknown and bad but critical',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Early Launch Antimalware',
         ResourceType = 'Policy',
         Severity     = 'Medium',

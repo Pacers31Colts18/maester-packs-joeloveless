@@ -3,7 +3,7 @@ function Test-JLBitlockerRemovabledrivesrequireencryption {
         Id           = 'MP.JL.CISW11INT.BL.027',
         Title        = 'Deny write access to removable drives not protected by BitLocker is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (BL)',
+        Feature      = 'Device configuration',
         Area         = 'Removable Data Drives',
         ResourceType = 'Policy',
         Severity     = 'Medium',

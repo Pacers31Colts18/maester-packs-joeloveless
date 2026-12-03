@@ -3,7 +3,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockexecutablecontentfromema
         Id           = 'MP.JL.CISDEFINT.L1.018',
         Title        = 'ASR: Block executable content from email client and webmail is set to Block',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'High',

@@ -3,7 +3,7 @@ function Test-JLComAppleApplicationaccessAllowpasswordproximityrequests {
         Id           = 'MP.JL.CISMACINT.L1.073',
         Title        = 'Allow Password Proximity Requests is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',

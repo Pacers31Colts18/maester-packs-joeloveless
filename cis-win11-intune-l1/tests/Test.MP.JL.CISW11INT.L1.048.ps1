@@ -3,7 +3,7 @@ function Test-JLCredentialprovidersBlockpicturepassword {
         Id           = 'MP.JL.CISW11INT.L1.048',
         Title        = 'Turn off picture password sign-in is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Logon',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsUseraccountcontrolDetectapplicationi
         Id           = 'MP.JL.CISW11INT.L1.200',
         Title        = 'User Account Control Detect Application Installations And Prompt For Elevation is set to Enable',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

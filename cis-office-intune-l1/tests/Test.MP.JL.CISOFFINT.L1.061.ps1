@@ -3,7 +3,7 @@ function Test-JLUserExcel16v2PolicyLMicrosoftofficeexcelLExceloptionsLSecurityLT
         Id           = 'MP.JL.CISOFFINT.L1.061',
         Title        = 'Excel: Set default file block behavior is set to Enabled: Blocked files are not opened',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'File Block Settings',
         ResourceType = 'Policy',
         Severity     = 'High',

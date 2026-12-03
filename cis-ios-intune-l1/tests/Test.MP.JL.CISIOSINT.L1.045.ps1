@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationAutoFillForceAuthentication {
         Id           = 'MP.JL.CISIOSINT.L1.045',
         Title        = 'Require Touch ID or Face ID authentication for AutoFill of password or credit card information is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Password',
         ResourceType = 'Policy',
         Severity     = 'High',

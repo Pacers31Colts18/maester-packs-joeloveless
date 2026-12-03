@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsNetworkaccessRestrictclientsallowedt
         Id           = 'MP.JL.CISW11INT.L1.191',
         Title        = 'Network Access Restrict Clients Allowed To Make Remote Calls To SAM is set to O:BAG:BAD:(A;;RC;;;BA)',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

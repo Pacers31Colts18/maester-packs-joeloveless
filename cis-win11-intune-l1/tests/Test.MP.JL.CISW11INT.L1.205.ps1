@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsUseraccountcontrolVirtualizefileandr
         Id           = 'MP.JL.CISW11INT.L1.205',
         Title        = 'User Account Control Virtualize File And Registry Write Failures To Per User Locations is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

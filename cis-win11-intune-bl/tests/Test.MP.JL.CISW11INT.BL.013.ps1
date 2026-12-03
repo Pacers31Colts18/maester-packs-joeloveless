@@ -3,7 +3,7 @@ function Test-JLBitlockerFixeddrivesrecoveryoptionsFdvallowdraName {
         Id           = 'MP.JL.CISW11INT.BL.013',
         Title        = 'Choose how BitLocker-protected fixed drives can be recovered: Allow data recovery agent is set to Enabled: TRUE',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (BL)',
+        Feature      = 'Device configuration',
         Area         = 'Fixed Data Drives',
         ResourceType = 'Policy',
         Severity     = 'Medium',

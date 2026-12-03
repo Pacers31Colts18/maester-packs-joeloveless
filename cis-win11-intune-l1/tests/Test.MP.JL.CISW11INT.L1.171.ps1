@@ -3,7 +3,7 @@ function Test-JLLanmanworkstationAuditserverdoesnotsupportsigning {
         Id           = 'MP.JL.CISW11INT.L1.171',
         Title        = 'Audit Server Does Not Support Signing is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Lanman Workstation',
         ResourceType = 'Policy',
         Severity     = 'Medium',

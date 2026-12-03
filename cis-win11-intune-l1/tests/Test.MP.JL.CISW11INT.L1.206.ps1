@@ -3,7 +3,7 @@ function Test-JLLocalsecurityauthorityConfigurelsaprotectedprocess {
         Id           = 'MP.JL.CISW11INT.L1.206',
         Title        = 'Configure Lsa Protected Process is set to Enabled with UEFI lock. LSA will run as protected process and this configuration is UEFI locked.',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Security Authority',
         ResourceType = 'Policy',
         Severity     = 'Medium',

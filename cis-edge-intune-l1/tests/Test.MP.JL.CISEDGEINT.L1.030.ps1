@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev78diffPolicyMicrosoftEdgeImportbrowsersettings {
         Id           = 'MP.JL.CISEDGEINT.L1.030',
         Title        = 'Allow importing of browser settings is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

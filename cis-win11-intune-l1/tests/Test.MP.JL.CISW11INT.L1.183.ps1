@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsInteractivelogonMessagetextforusersa
         Id           = 'MP.JL.CISW11INT.L1.183',
         Title        = 'Interactive Logon Message Text For Users Attempting To Log On is configured',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

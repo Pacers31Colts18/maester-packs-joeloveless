@@ -3,7 +3,7 @@ function Test-JLSecguidev22h2PolicyCatSecguidePolSecguideA001BlockFlashPolSecgui
         Id           = 'MP.JL.CISOFFINT.L1.001',
         Title        = 'Block Flash activation in Office documents is set to Enabled: Block all activation',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'MS Security Guide',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLCredentialsuiDisablepasswordreveal {
         Id           = 'MP.JL.CISW11INT.L1.064',
         Title        = 'Do not display the password reveal button is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Credential User Interface',
         ResourceType = 'Policy',
         Severity     = 'Medium',

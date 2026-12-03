@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationConfigurationProfileBlockChanges {
         Id           = 'MP.JL.CISIOSINT.L1.031',
         Title        = 'Block configuration profile changes is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'General',
         ResourceType = 'Policy',
         Severity     = 'High',

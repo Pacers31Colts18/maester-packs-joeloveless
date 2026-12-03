@@ -3,7 +3,7 @@ function Test-JLSearchAllowindexingencryptedstoresoritems {
         Id           = 'MP.JL.CISW11INT.L1.214',
         Title        = 'Allow Indexing Encrypted Stores Or Items is set to Block',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Search',
         ResourceType = 'Policy',
         Severity     = 'Medium',

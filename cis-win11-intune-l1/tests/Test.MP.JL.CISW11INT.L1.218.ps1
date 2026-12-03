@@ -3,7 +3,7 @@ function Test-JLWebthreatdefenseNotifyunsafeapp {
         Id           = 'MP.JL.CISW11INT.L1.218',
         Title        = 'Notify Unsafe App is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Enhanced Phishing Protection',
         ResourceType = 'Policy',
         Severity     = 'Medium',

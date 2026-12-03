@@ -3,7 +3,7 @@ function Test-JLUserPpt16v2PolicyLMicrosoftofficepowerpointLPowerpointoptionsLSe
         Id           = 'MP.JL.CISOFFINT.L1.187',
         Title        = 'PowerPoint: Set default file block behavior is set to Enabled: Blocked files are not opened',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'File Block Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

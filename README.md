@@ -14,6 +14,7 @@ One pack per baseline profile, one test per setting. Every pack needs Maester 3.
 | CIS Intune for Microsoft Defender Antivirus Benchmark | [cis-defender-intune-l1](cis-defender-intune-l1/README.md) | `JL.CISDEFINT.L1` | CIS Intune for Microsoft Defender Antivirus Benchmark v1.0.0, Level 1 |
 | CIS Microsoft Intune for Edge Benchmark | [cis-edge-intune-l1](cis-edge-intune-l1/README.md) | `JL.CISEDGEINT.L1` | CIS Microsoft Intune for Edge Benchmark v1.0.0, Level 1 |
 | CIS Microsoft Intune for Office Benchmark | [cis-office-intune-l1](cis-office-intune-l1/README.md) | `JL.CISOFFINT.L1` | CIS Microsoft Intune for Office Benchmark v1.1.0, Level 1 |
+| DoD Windows 11 STIG | [dod-win11-intune](dod-win11-intune/README.md) | `JL.DODW11INT` | DoD Windows 11 STIG v2.11 |
 
 ## Install and run
 

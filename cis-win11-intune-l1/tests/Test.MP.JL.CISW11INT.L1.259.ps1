@@ -3,7 +3,7 @@ function Test-JLWifiAllowautoconnecttowifisensehotspots {
         Id           = 'MP.JL.CISW11INT.L1.259',
         Title        = 'Allow Auto Connect To Wi Fi Sense Hotspots is set to Block',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Wi-Fi Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

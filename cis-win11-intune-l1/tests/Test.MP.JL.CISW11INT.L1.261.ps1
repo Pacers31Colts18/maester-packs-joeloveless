@@ -3,7 +3,7 @@ function Test-JLPassportforworkBiometricsFacialfeaturesuseenhancedantispoofing {
         Id           = 'MP.JL.CISW11INT.L1.261',
         Title        = 'Facial Features Use Enhanced Anti Spoofing is set to true',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Windows Hello For Business',
         ResourceType = 'Policy',
         Severity     = 'High',

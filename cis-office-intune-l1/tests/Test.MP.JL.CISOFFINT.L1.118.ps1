@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLOutlookoptionsLMailfo
         Id           = 'MP.JL.CISOFFINT.L1.118',
         Title        = 'Plain Text Options is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Internet Formatting',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLLocalsecurityauthorityAllowcustomsspsaps {
         Id           = 'MP.JL.CISW11INT.L1.042',
         Title        = 'Allow Custom SSPs and APs to be loaded into LSASS is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Security Authority',
         ResourceType = 'Policy',
         Severity     = 'Medium',

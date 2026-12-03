@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev113PolicyMicrosoftEdgeTabservicesenabled {
         Id           = 'MP.JL.CISEDGEINT.L1.077',
         Title        = 'Enable tab organization suggestions is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

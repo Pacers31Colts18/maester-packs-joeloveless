@@ -4,7 +4,7 @@
   "Guid": "5fd8ae0f-7125-479c-8a3d-70240be36075",
   "Name": "CIS Microsoft Intune for Edge Benchmark",
   "Description": "Checks that Intune policies configure the Level 1 recommendations of the CIS Microsoft Intune for Edge Benchmark v1.0.0. One test per setting.",
-  "Version": "0.1.0",
+  "Version": "0.1.1",
   "Publisher": "pacers31colts18",
   "License": "MIT",
   "Homepage": "https://github.com/Pacers31Colts18/maester-packs-joeloveless/tree/main/cis-edge-intune-l1",

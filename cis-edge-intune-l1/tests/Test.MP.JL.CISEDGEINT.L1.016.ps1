@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgePasswordmanagerPasswordmanageren
         Id           = 'MP.JL.CISEDGEINT.L1.016',
         Title        = 'Enable saving passwords to the password manager is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Password manager and protection',
         ResourceType = 'Policy',
         Severity     = 'Medium',

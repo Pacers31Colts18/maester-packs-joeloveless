@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev88PolicyMicrosoftEdgeExtensionsBlockexternalextens
         Id           = 'MP.JL.CISEDGEINT.L1.010',
         Title        = 'Blocks external extensions from being installed is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Extensions',
         ResourceType = 'Policy',
         Severity     = 'Medium',

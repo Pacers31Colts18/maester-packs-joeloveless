@@ -3,7 +3,7 @@ function Test-JLMssecurityguideConfiguresmbv1clientdriver {
         Id           = 'MP.JL.CISW11INT.L1.005',
         Title        = 'Configure SMB v1 client driver is set to Enabled: Disable driver (recommended)',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'MS Security Guide',
         ResourceType = 'Policy',
         Severity     = 'Medium',

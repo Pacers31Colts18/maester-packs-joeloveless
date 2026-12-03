@@ -3,7 +3,7 @@ function Test-JLComAppleProfileremovalpasswordRemovalpassword {
         Id           = 'MP.JL.CISMACINT.L1.089',
         Title        = 'Removal Password is configured',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Profile Removal Password',
         ResourceType = 'Policy',
         Severity     = 'High',

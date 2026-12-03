@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLSecuritysettingsLLoad
         Id           = 'MP.JL.CISOFFINT.L1.092',
         Title        = 'Load Controls in Forms3 is set to Enabled: 4',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

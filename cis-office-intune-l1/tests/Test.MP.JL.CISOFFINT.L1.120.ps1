@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLOutlookoptionsLOtherL
         Id           = 'MP.JL.CISOFFINT.L1.120',
         Title        = 'Do not allow folders in non-default stores to be set as folder home pages is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Advanced',
         ResourceType = 'Policy',
         Severity     = 'Medium',

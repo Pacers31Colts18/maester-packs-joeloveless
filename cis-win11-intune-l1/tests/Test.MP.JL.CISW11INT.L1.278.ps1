@@ -3,7 +3,7 @@ function Test-JLLapsPoliciesPostauthenticationresetdelay {
         Id           = 'MP.JL.CISW11INT.L1.278',
         Title        = 'Post Authentication Reset Delay is set to 1 to 8 hours',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'LAPS',
         ResourceType = 'Policy',
         Severity     = 'High',

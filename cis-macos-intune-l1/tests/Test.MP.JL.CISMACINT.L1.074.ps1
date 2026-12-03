@@ -3,7 +3,7 @@ function Test-JLComAppleApplicationaccessAllowpasswordsharing {
         Id           = 'MP.JL.CISMACINT.L1.074',
         Title        = 'Allow Password Sharing is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',

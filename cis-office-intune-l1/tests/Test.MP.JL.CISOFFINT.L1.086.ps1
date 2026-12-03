@@ -3,7 +3,7 @@ function Test-JLUserOffice16v6PolicyLMicrosoftofficesystemLSecuritysettingsLDisa
         Id           = 'MP.JL.CISOFFINT.L1.086',
         Title        = 'Disable additional security checks on VBA library references that may refer to unsafe locations on the local machine is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

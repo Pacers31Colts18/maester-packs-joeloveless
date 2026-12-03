@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev96PolicyMicrosoftEdgeTyposquattingcheckerTyposquat
         Id           = 'MP.JL.CISEDGEINT.L1.008',
         Title        = 'Configure Edge Website Typo Protection is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Edge Website Typo Protection settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

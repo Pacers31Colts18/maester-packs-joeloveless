@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsInteractivelogonMachineinactivitylim
         Id           = 'MP.JL.CISW11INT.L1.181',
         Title        = 'Interactive Logon Machine Inactivity Limit is set to 1 to 900 seconds',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

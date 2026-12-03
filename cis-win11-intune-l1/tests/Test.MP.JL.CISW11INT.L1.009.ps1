@@ -3,7 +3,7 @@ function Test-JLAdmxMssLegacyPolMssAutoadminlogon {
         Id           = 'MP.JL.CISW11INT.L1.009',
         Title        = 'MSS: (AutoAdminLogon) Enable Automatic Logon (not recommended) is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'MSS (Legacy)',
         ResourceType = 'Policy',
         Severity     = 'Medium',

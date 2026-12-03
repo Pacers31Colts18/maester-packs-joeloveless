@@ -3,7 +3,7 @@ function Test-JLUserrightsReplaceprocessleveltoken {
         Id           = 'MP.JL.CISW11INT.L1.253',
         Title        = 'Replace Process Level Token is set to *S-1-5-19, *S-1-5-20',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'User Rights',
         ResourceType = 'Policy',
         Severity     = 'Medium',

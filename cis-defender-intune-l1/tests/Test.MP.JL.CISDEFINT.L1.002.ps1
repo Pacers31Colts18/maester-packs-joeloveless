@@ -3,7 +3,7 @@ function Test-JLAdmxMicrosoftdefenderantivirusDisableblockatfirstseen {
         Id           = 'MP.JL.CISDEFINT.L1.002',
         Title        = 'Configure the ''Block at First Sight'' feature is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'MAPS',
         ResourceType = 'Policy',
         Severity     = 'Medium',

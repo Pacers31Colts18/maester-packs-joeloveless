@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v6PolicyLMicrosoftofficeoutlookLOutlookoptionsLPrefer
         Id           = 'MP.JL.CISOFFINT.L1.162',
         Title        = 'Junk E-mail protection level is set to Enabled: High',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Form Settings',
         ResourceType = 'Policy',
         Severity     = 'High',

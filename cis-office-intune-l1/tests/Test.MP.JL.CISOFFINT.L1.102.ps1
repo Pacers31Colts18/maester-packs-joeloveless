@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLSmartdocumentswordexc
         Id           = 'MP.JL.CISOFFINT.L1.102',
         Title        = 'Disable Smart Document''s use of manifests is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Smart Documents (Word, Excel)',
         ResourceType = 'Policy',
         Severity     = 'Medium',

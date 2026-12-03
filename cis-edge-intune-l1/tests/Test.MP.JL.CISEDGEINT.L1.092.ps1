@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev111PolicyMicrosoftEdgeSharedarraybufferunrestricte
         Id           = 'MP.JL.CISEDGEINT.L1.092',
         Title        = 'Specifies whether SharedArrayBuffers can be used in a non cross-origin-isolated context is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

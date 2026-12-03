@@ -3,7 +3,7 @@ function Test-JLCredentialprovidersAllowpinlogon {
         Id           = 'MP.JL.CISW11INT.L1.049',
         Title        = 'Turn on convenience PIN sign-in is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Logon',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev80diffPolicyMicrosoftEdgeContentsettingsDefaultins
         Id           = 'MP.JL.CISEDGEINT.L1.003',
         Title        = 'Control use of insecure content exceptions is set to Enabled: Do not allow any site to load blockable mixed content',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Content settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

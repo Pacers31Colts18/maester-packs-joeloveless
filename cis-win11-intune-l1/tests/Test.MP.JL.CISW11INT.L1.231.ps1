@@ -3,7 +3,7 @@ function Test-JLUserrightsCreatepermanentsharedobjects {
         Id           = 'MP.JL.CISW11INT.L1.231',
         Title        = 'Create Permanent Shared Objects is set to (<![CDATA[]]>)',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'User Rights',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLComAppleMcxDontallowfdedisable {
         Id           = 'MP.JL.CISMACINT.L1.039',
         Title        = 'Prevent FileVault From Being Disabled is set to True',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'FileVault Options',
         ResourceType = 'Policy',
         Severity     = 'High',

@@ -3,7 +3,7 @@ function Test-JLRemotedesktopservicesClientconnectionencryptionlevel {
         Id           = 'MP.JL.CISW11INT.L1.090',
         Title        = 'Set client connection encryption level is set to Enabled: High Level',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLWindowslogonDontdisplaynetworkselectionui {
         Id           = 'MP.JL.CISW11INT.L1.044',
         Title        = 'Do not display network selection UI is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Logon',
         ResourceType = 'Policy',
         Severity     = 'Medium',

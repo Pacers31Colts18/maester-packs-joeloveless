@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLMiscellaneous437LCont
         Id           = 'MP.JL.CISOFFINT.L1.078',
         Title        = 'Control Blogging is set to Enabled: All Blogging Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Miscellaneous',
         ResourceType = 'Policy',
         Severity     = 'Medium',

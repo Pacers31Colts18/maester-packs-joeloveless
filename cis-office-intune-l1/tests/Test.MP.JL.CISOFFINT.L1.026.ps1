@@ -3,7 +3,7 @@ function Test-JLUserAccess16v2PolicyLMicrosoftofficeaccessLToolssecurityLModaltr
         Id           = 'MP.JL.CISOFFINT.L1.026',
         Title        = 'Modal Trust Decision Only is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Tools | Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

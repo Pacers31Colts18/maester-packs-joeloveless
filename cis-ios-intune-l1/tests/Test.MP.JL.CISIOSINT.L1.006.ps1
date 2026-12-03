@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationSiriBlockedWhenLocked {
         Id           = 'MP.JL.CISIOSINT.L1.006',
         Title        = 'Block Siri while device is locked is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Built-in Apps',
         ResourceType = 'Policy',
         Severity     = 'Medium',

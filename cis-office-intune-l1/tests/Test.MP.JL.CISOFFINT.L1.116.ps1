@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLMeetingworkspaceLDisa
         Id           = 'MP.JL.CISOFFINT.L1.116',
         Title        = 'Disable user entries to server list is set to Enabled: Publish default, disallow others',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Meeting Workspace',
         ResourceType = 'Policy',
         Severity     = 'Medium',

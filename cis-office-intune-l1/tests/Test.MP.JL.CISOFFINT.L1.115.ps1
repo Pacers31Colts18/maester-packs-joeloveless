@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLFolderhomepagesforout
         Id           = 'MP.JL.CISOFFINT.L1.115',
         Title        = 'Do not allow Home Page URL to be set in folder Properties is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Folder Home Pages for Outlook Special Folders',
         ResourceType = 'Policy',
         Severity     = 'Medium',

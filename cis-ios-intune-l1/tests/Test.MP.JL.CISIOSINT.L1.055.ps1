@@ -3,7 +3,7 @@ function Test-JLDeviceComplianceCheckinThresholdDays {
         Id           = 'MP.JL.CISIOSINT.L1.055',
         Title        = 'Compliance status validity period (days) is at most 7',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Tenant administration',
         Area         = 'Compliance policy settings',
         ResourceType = 'Policy',
         Severity     = 'High',

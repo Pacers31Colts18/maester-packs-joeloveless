@@ -3,7 +3,7 @@ function Test-JLLanmanserverAuthratelimiterdelayinms {
         Id           = 'MP.JL.CISW11INT.L1.165',
         Title        = 'Auth Rate Limiter Delay In Ms is at least 2000',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Lanman Server',
         ResourceType = 'Policy',
         Severity     = 'Medium',

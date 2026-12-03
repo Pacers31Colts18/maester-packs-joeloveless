@@ -3,7 +3,7 @@ function Test-JLAuditAccountlogonlogoffAuditotherlogonlogoffevents {
         Id           = 'MP.JL.CISW11INT.L1.112',
         Title        = 'Audit Other Logon Logoff Events is set to Success+Failure',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Auditing',
         ResourceType = 'Policy',
         Severity     = 'Medium',

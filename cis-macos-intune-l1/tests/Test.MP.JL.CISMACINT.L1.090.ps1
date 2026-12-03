@@ -3,7 +3,7 @@ function Test-JLLockedEnrollment {
         Id           = 'MP.JL.CISMACINT.L1.090',
         Title        = 'Locked enrollment is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Enrollment',
         ResourceType = 'Policy',
         Severity     = 'High',

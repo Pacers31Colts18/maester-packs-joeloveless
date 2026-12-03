@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgeSmartscreenSmartscreenenabled {
         Id           = 'MP.JL.CISEDGEINT.L1.018',
         Title        = 'Configure Microsoft Defender SmartScreen is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'SmartScreen settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

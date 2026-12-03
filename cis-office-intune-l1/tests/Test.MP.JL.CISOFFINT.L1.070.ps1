@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLGloabloptionsLCustomi
         Id           = 'MP.JL.CISOFFINT.L1.070',
         Title        = 'Disable UI extending from documents and templates is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Customize',
         ResourceType = 'Policy',
         Severity     = 'Medium',

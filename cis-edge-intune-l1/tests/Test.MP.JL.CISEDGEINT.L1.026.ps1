@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgeupdates2PolicyMicrosoftEdgeDownloadrestrictionsDown
         Id           = 'MP.JL.CISEDGEINT.L1.026',
         Title        = 'Allow download restrictions is set to Enabled: Block malicious downloads',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

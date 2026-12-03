@@ -3,7 +3,7 @@ function Test-JLUserrightsManagevolume {
         Id           = 'MP.JL.CISW11INT.L1.247',
         Title        = 'Manage Volume is set to *S-1-5-32-544',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'User Rights',
         ResourceType = 'Policy',
         Severity     = 'Medium',

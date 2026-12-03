@@ -3,7 +3,7 @@ function Test-JLWindowslogonEnablemprnotifications {
         Id           = 'MP.JL.CISW11INT.L1.094',
         Title        = 'Configure the transmission of the user''s password in the content of MPR notifications sent by winlogon. is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Windows Logon Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

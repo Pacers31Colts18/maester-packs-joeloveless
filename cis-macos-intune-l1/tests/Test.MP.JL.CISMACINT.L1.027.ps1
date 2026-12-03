@@ -3,7 +3,7 @@ function Test-JLSoftwareupdateAllowstandarduserosupdates {
         Id           = 'MP.JL.CISMACINT.L1.027',
         Title        = 'Allow Standard User OS Updates is set to Allowed',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Software Update Settings',
         ResourceType = 'Policy',
         Severity     = 'High',

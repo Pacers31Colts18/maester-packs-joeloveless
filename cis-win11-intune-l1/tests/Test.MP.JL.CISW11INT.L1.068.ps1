@@ -3,7 +3,7 @@ function Test-JLDesktopappinstallerEnablehashoverride {
         Id           = 'MP.JL.CISW11INT.L1.068',
         Title        = 'Enable App Installer Hash Override is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Desktop App Installer',
         ResourceType = 'Policy',
         Severity     = 'Medium',

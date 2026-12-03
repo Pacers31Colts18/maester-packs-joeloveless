@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev80diffPolicyMicrosoftEdgePersonalizationreportinge
         Id           = 'MP.JL.CISEDGEINT.L1.036',
         Title        = 'Allow personalization of ads, search and news by sending browsing history to Microsoft is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

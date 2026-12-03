@@ -1,5 +1,215 @@
 # Changelog
 
+## cis-defender-intune-l1 0.2.2
+
+- Feature is now the Intune feature (Device configuration, Device compliance, Tenant administration), as on Maester's Intune page, instead of the benchmark name. Pick the benchmark by its Control prefix or tags, not with -Feature.
+
+## cis-edge-intune-l1 0.1.1
+
+- Feature is now the Intune feature (Device configuration, Device compliance, Tenant administration), as on Maester's Intune page, instead of the benchmark name. Pick the benchmark by its Control prefix or tags, not with -Feature.
+
+## cis-ios-intune-l1 0.1.1
+
+- Feature is now the Intune feature (Device configuration, Device compliance, Tenant administration), as on Maester's Intune page, instead of the benchmark name. Pick the benchmark by its Control prefix or tags, not with -Feature.
+
+## cis-macos-intune-l1 0.1.1
+
+- Feature is now the Intune feature (Device configuration, Device compliance, Tenant administration), as on Maester's Intune page, instead of the benchmark name. Pick the benchmark by its Control prefix or tags, not with -Feature.
+
+## cis-office-intune-l1 0.1.1
+
+- Feature is now the Intune feature (Device configuration, Device compliance, Tenant administration), as on Maester's Intune page, instead of the benchmark name. Pick the benchmark by its Control prefix or tags, not with -Feature.
+
+## cis-win11-intune-bl 0.1.1
+
+- Feature is now the Intune feature (Device configuration, Device compliance, Tenant administration), as on Maester's Intune page, instead of the benchmark name. Pick the benchmark by its Control prefix or tags, not with -Feature.
+
+## cis-win11-intune-l1 0.1.4
+
+- Feature is now the Intune feature (Device configuration, Device compliance, Tenant administration), as on Maester's Intune page, instead of the benchmark name. Pick the benchmark by its Control prefix or tags, not with -Feature.
+
+## dod-win11-intune 0.1.0
+
+First version.
+
+- **MP.JL.DODW11INT.001** Require additional authentication at startup: Configure TPM startup PIN is set to Enabled: Require startup PIN with TPM
+- **MP.JL.DODW11INT.002** Configure minimum PIN length for startup: Minimum characters is set to Enabled: 6 or more
+- **MP.JL.DODW11INT.003** Block all consumer Microsoft account user authentication is set to Enabled
+- **MP.JL.DODW11INT.004** Enable Structured Exception Handling Overwrite Protection (SEHOP) is set to Enabled
+- **MP.JL.DODW11INT.005** Configure SMB v1 server is set to Disabled
+- **MP.JL.DODW11INT.006** Configure SMB v1 client driver: Configure MrxSmb10 driver is set to Enabled: Disable driver (recommended)
+- **MP.JL.DODW11INT.007** Device Password Enabled: Device Password History is set to Enabled: 24 or more
+- **MP.JL.DODW11INT.008** Device Password Enabled: Device Password Expiration is set to Enabled: 1 to 180
+- **MP.JL.DODW11INT.009** Minimum Password Age is at least 1 day
+- **MP.JL.DODW11INT.010** Device Password Enabled: Min Device Password Length is set to Enabled: 14 or more
+- **MP.JL.DODW11INT.011** Account Logon Audit Credential Validation includes Failure
+- **MP.JL.DODW11INT.012** Account Logon Audit Credential Validation includes Success
+- **MP.JL.DODW11INT.013** Audit Security Group Management includes Success
+- **MP.JL.DODW11INT.014** Audit User Account Management includes Failure
+- **MP.JL.DODW11INT.015** Audit User Account Management includes Success
+- **MP.JL.DODW11INT.016** Detailed Tracking Audit PNP Activity includes Success
+- **MP.JL.DODW11INT.017** Detailed Tracking Audit Process Creation includes Success
+- **MP.JL.DODW11INT.018** Account Logon Logoff Audit Account Lockout includes Failure
+- **MP.JL.DODW11INT.019** Account Logon Logoff Audit Group Membership includes Success
+- **MP.JL.DODW11INT.020** Account Logon Logoff Audit Logoff includes Success
+- **MP.JL.DODW11INT.021** Account Logon Logoff Audit Logon includes Failure
+- **MP.JL.DODW11INT.022** Account Logon Logoff Audit Logon includes Success
+- **MP.JL.DODW11INT.023** Audit Special Logon includes Success
+- **MP.JL.DODW11INT.024** Audit File Share Access includes Failure
+- **MP.JL.DODW11INT.025** Audit File Share Access includes Success
+- **MP.JL.DODW11INT.026** Object Access Audit Other Object Access Events includes Success
+- **MP.JL.DODW11INT.027** Object Access Audit Other Object Access Events includes Failure
+- **MP.JL.DODW11INT.028** Object Access Audit Removable Storage includes Failure
+- **MP.JL.DODW11INT.029** Object Access Audit Removable Storage includes Success
+- **MP.JL.DODW11INT.030** Audit Changes to Audit Policy includes Success
+- **MP.JL.DODW11INT.031** Audit Authentication Policy Change includes Success
+- **MP.JL.DODW11INT.032** Audit Authorization Policy Change includes Success
+- **MP.JL.DODW11INT.033** Privilege Use Audit Sensitive Privilege Use includes Failure
+- **MP.JL.DODW11INT.034** Privilege Use Audit Sensitive Privilege Use includes Success
+- **MP.JL.DODW11INT.035** System Audit IPsec Driver includes Failure
+- **MP.JL.DODW11INT.036** System Audit Other System Events includes Success
+- **MP.JL.DODW11INT.037** System Audit Other System Events includes Failure
+- **MP.JL.DODW11INT.038** System Audit Security State Change includes Success
+- **MP.JL.DODW11INT.039** Audit Security System Extension includes Success
+- **MP.JL.DODW11INT.040** System Audit System Integrity includes Failure
+- **MP.JL.DODW11INT.041** System Audit System Integrity includes Success
+- **MP.JL.DODW11INT.042** Specify the maximum log file size (KB): Application log maximum size (KB) is set to Enabled: 32,768 or more
+- **MP.JL.DODW11INT.043** Specify the maximum log file size (KB): Security log maximum size (KB) is set to Enabled: 5,120,000 or more
+- **MP.JL.DODW11INT.044** Specify the maximum log file size (KB): System log maximum size (KB) is set to Enabled: 32,768 or more
+- **MP.JL.DODW11INT.045** Policy Change Audit Other Policy Change Events includes Failure
+- **MP.JL.DODW11INT.046** Audit Other Logon Logoff Events includes Success
+- **MP.JL.DODW11INT.047** Audit Other Logon Logoff Events includes Failure
+- **MP.JL.DODW11INT.048** Object Access Audit Detailed File Share includes Failure
+- **MP.JL.DODW11INT.049** Policy Change Audit MPSSVC Rule Level Policy Change includes Success
+- **MP.JL.DODW11INT.050** Policy Change Audit MPSSVC Rule Level Policy Change includes Failure
+- **MP.JL.DODW11INT.051** Object Access Audit Handle Manipulation includes Failure
+- **MP.JL.DODW11INT.052** Detailed Tracking Audit Process Creation includes Failure
+- **MP.JL.DODW11INT.053** Object Access Audit Registry includes Success
+- **MP.JL.DODW11INT.054** Privilege Use Audit Sensitive Privilege Use includes Success (WN11-AU-000587)
+- **MP.JL.DODW11INT.055** Privilege Use Audit Sensitive Privilege Use includes Failure (WN11-AU-000588)
+- **MP.JL.DODW11INT.056** Object Access Audit Registry includes Failure
+- **MP.JL.DODW11INT.057** Prevent enabling lock screen slide show is set to Enabled
+- **MP.JL.DODW11INT.058** MSS: (DisableIPSourceRouting IPv6) IP source routing protection level (protects against packet spoofing): DisableIPSourceRoutingIPv6 is set to Enabled: Highest protection, source routing is completely disabled
+- **MP.JL.DODW11INT.059** MSS: (DisableIPSourceRouting) IP source routing protection level (protects against packet spoofing): DisableIPSourceRouting is set to Enabled: Highest protection, source routing is completely disabled
+- **MP.JL.DODW11INT.060** MSS: (EnableICMPRedirect) Allow ICMP redirects to override OSPF generated routes is set to Disabled
+- **MP.JL.DODW11INT.061** MSS: (NoNameReleaseOnDemand) Allow the computer to ignore NetBIOS name release requests except from WINS servers is set to Enabled
+- **MP.JL.DODW11INT.062** Apply UAC restrictions to local accounts on network logons is set to Enabled
+- **MP.JL.DODW11INT.063** WDigest Authentication (disabling may require KB2871997) is set to Disabled
+- **MP.JL.DODW11INT.064** Enable Insecure Guest Logons is set to Disabled
+- **MP.JL.DODW11INT.065** Prohibit use of Internet Connection Sharing on your DNS domain network is set to Enabled
+- **MP.JL.DODW11INT.066** Hardened UNC Paths: Name, Value is set to Enabled: \\*\SYSVOL and \\*\NETLOGON, RequireMutualAuthentication=1, RequireIntegrity=1
+- **MP.JL.DODW11INT.067** Minimize the number of simultaneous connections to the Internet or a Windows Domain: Minimize Policy Options is set to Enabled: 3 = Prevent Wi-Fi when on Ethernet
+- **MP.JL.DODW11INT.068** Prohibit connection to non-domain networks when connected to domain authenticated network is set to Enabled
+- **MP.JL.DODW11INT.069** Include command line in process creation events is set to Enabled
+- **MP.JL.DODW11INT.070** Remote host allows delegation of non-exportable credentials is set to Enabled
+- **MP.JL.DODW11INT.071** Boot-Start Driver Initialization Policy: Choose the boot-start drivers that can be initialized is set to Enabled: Good only, Good and unknown, or Good, unknown and bad but critical
+- **MP.JL.DODW11INT.072** Configure registry policy processing: Process even if the Group Policy objects have not changed is set to Enabled: True
+- **MP.JL.DODW11INT.073** Turn off downloading of print drivers over HTTP is set to Enabled
+- **MP.JL.DODW11INT.074** Turn off Internet download for Web publishing and online ordering wizards is set to Enabled
+- **MP.JL.DODW11INT.075** Turn off printing over HTTP is set to Enabled
+- **MP.JL.DODW11INT.076** Support device authentication using certificate is set to Enabled
+- **MP.JL.DODW11INT.077** Do not display network selection UI is set to Enabled
+- **MP.JL.DODW11INT.078** Enumerate local users on domain-joined computers is set to Disabled
+- **MP.JL.DODW11INT.079** Require a password when a computer wakes (on battery) is set to Enabled
+- **MP.JL.DODW11INT.080** Require a password when a computer wakes (plugged in) is set to Enabled
+- **MP.JL.DODW11INT.081** Configure Solicited Remote Assistance is set to Disabled
+- **MP.JL.DODW11INT.082** Restrict Unauthenticated RPC clients: RPC Runtime Unauthenticated Client Restriction to Apply is set to Enabled: Authenticated
+- **MP.JL.DODW11INT.083** Allow Microsoft accounts to be optional is set to Enabled
+- **MP.JL.DODW11INT.084** Turn off Inventory Collector is set to Enabled
+- **MP.JL.DODW11INT.085** Disallow Autoplay for non-volume devices is set to Enabled
+- **MP.JL.DODW11INT.086** Set the default behavior for AutoRun: Default AutoRun Behavior is set to Enabled: Do not execute any autorun commands
+- **MP.JL.DODW11INT.087** Turn off Autoplay: Turn off Autoplay on is set to Enabled: All drives
+- **MP.JL.DODW11INT.088** Facial Features Use Enhanced Anti Spoofing is set to true
+- **MP.JL.DODW11INT.089** Enumerate administrator accounts on elevation is set to Disabled
+- **MP.JL.DODW11INT.090** Allow Telemetry is set to Security or Basic
+- **MP.JL.DODW11INT.091** DO Download Mode is set to any mode except HTTP blended with Internet peering
+- **MP.JL.DODW11INT.092** Configure Windows Defender SmartScreen is set to Enabled
+- **MP.JL.DODW11INT.093** Turn off Data Execution Prevention for Explorer is set to Disabled
+- **MP.JL.DODW11INT.094** Turn off heap termination on corruption is set to Disabled
+- **MP.JL.DODW11INT.095** Turn off shell protocol protected mode is set to Disabled
+- **MP.JL.DODW11INT.096** Allow Game DVR is set to Block
+- **MP.JL.DODW11INT.097** Require Security Device is set to true
+- **MP.JL.DODW11INT.098** Minimum PIN Length is at least 6
+- **MP.JL.DODW11INT.099** Do not allow passwords to be saved is set to Enabled
+- **MP.JL.DODW11INT.100** Do not allow drive redirection is set to Enabled
+- **MP.JL.DODW11INT.101** Always prompt for password upon connection is set to Enabled
+- **MP.JL.DODW11INT.102** Require secure RPC communication is set to Enabled
+- **MP.JL.DODW11INT.103** Set client connection encryption level: Encryption Level is set to Enabled: High Level
+- **MP.JL.DODW11INT.104** Prevent downloading of enclosures is set to Enabled
+- **MP.JL.DODW11INT.105** Allow Indexing Encrypted Stores Or Items is set to Block
+- **MP.JL.DODW11INT.106** MSI Allow User Control Over Install is set to Disabled
+- **MP.JL.DODW11INT.107** MSI Always Install With Elevated Privileges is set to Disabled
+- **MP.JL.DODW11INT.108** Prevent Internet Explorer security prompt for Windows Installer scripts is set to Disabled
+- **MP.JL.DODW11INT.109** Sign-in and lock last interactive user automatically after a restart is set to Disabled
+- **MP.JL.DODW11INT.110** Turn on PowerShell Script Block Logging is set to Enabled
+- **MP.JL.DODW11INT.111** Allow Basic authentication (WinRM Client) is set to Disabled
+- **MP.JL.DODW11INT.112** Allow unencrypted traffic (WinRM Client) is set to Disabled
+- **MP.JL.DODW11INT.113** Allow Basic authentication (WinRM Service) is set to Disabled
+- **MP.JL.DODW11INT.114** Allow unencrypted traffic (WinRM Service) is set to Disabled
+- **MP.JL.DODW11INT.115** Disallow WinRM from storing RunAs credentials is set to Enabled
+- **MP.JL.DODW11INT.116** Disallow Digest authentication is set to Enabled
+- **MP.JL.DODW11INT.117** Let Apps Activate With Voice Above Lock is set to Force deny. Windows apps cannot be activated by voice while the screen is locked, and users cannot change it.
+- **MP.JL.DODW11INT.118** Turn on convenience PIN sign-in is set to Disabled
+- **MP.JL.DODW11INT.119** Allow Windows Ink Workspace is set to Disabled or On but not above lock
+- **MP.JL.DODW11INT.120** Allow Windows Spotlight (User): Allow Third Party Suggestions In Windows Spotlight (User) is set to Allow: Block
+- **MP.JL.DODW11INT.121** Disable Internet Explorer 11 as a standalone browser is set to Enabled
+- **MP.JL.DODW11INT.122** Device Enumeration Policy is set to Block all (Most restrictive)
+- **MP.JL.DODW11INT.123** Accounts Enable Guest Account Status is set to Disable
+- **MP.JL.DODW11INT.124** Accounts Limit Local Account Use Of Blank Passwords To Console Logon Only is set to Enabled
+- **MP.JL.DODW11INT.125** Accounts Rename Administrator Account is not set to Administrator
+- **MP.JL.DODW11INT.126** Accounts Rename Guest Account is not set to Guest
+- **MP.JL.DODW11INT.127** Domain Member Digitally Encrypt Or Sign Secure Channel Data Always is set to 1
+- **MP.JL.DODW11INT.128** Interactive Logon Machine Inactivity Limit is set to 1 to 900
+- **MP.JL.DODW11INT.129** Interactive Logon Smart Card Removal Behavior is set to Lock Workstation or Force Logoff
+- **MP.JL.DODW11INT.130** Microsoft Network Client Digitally Sign Communications Always is set to Enable
+- **MP.JL.DODW11INT.131** Microsoft Network Client Send Unencrypted Password To Third Party SMB Servers is set to Disable
+- **MP.JL.DODW11INT.132** Microsoft Network Server Digitally Sign Communications Always is set to Enable
+- **MP.JL.DODW11INT.133** Network Access Do Not Allow Anonymous Enumeration Of SAM Accounts is set to Enabled
+- **MP.JL.DODW11INT.134** Network Access Do Not Allow Anonymous Enumeration Of Sam Accounts And Shares is set to Enabled
+- **MP.JL.DODW11INT.135** Network Access Restrict Anonymous Access To Named Pipes And Shares is set to Enable
+- **MP.JL.DODW11INT.136** Network Security Allow PKU2U Authentication Requests is set to Block
+- **MP.JL.DODW11INT.137** Network Security Do Not Store LAN Manager Hash Value On Next Password Change is set to Enable
+- **MP.JL.DODW11INT.138** Network Security LAN Manager Authentication Level is set to Send LM and NTLMv2 responses only. Refuse LM and NTLM
+- **MP.JL.DODW11INT.139** Network Security Minimum Session Security For NTLMSSP Based Clients is set to Require NTLM and 128-bit encryption
+- **MP.JL.DODW11INT.140** Network Security Minimum Session Security For NTLMSSP Based Servers is set to Require NTLM and 128-bit encryption
+- **MP.JL.DODW11INT.141** Allow Fips Algorithm Policy is set to Allow
+- **MP.JL.DODW11INT.142** User Account Control Use Admin Approval Mode is set to Enable
+- **MP.JL.DODW11INT.143** User Account Control Behavior Of The Elevation Prompt For Administrators is set to Prompt for consent on the secure desktop
+- **MP.JL.DODW11INT.144** User Account Control Behavior Of The Elevation Prompt For Standard Users is set to Automatically deny elevation requests
+- **MP.JL.DODW11INT.145** User Account Control Detect Application Installations And Prompt For Elevation is set to Enable
+- **MP.JL.DODW11INT.146** User Account Control Only Elevate UI Access Applications That Are Installed In Secure Locations is set to Enabled: Application runs with UIAccess integrity only if it resides in secure location.
+- **MP.JL.DODW11INT.147** User Account Control Run All Administrators In Admin Approval Mode is set to Enabled
+- **MP.JL.DODW11INT.148** User Account Control Virtualize File And Registry Write Failures To Per User Locations is set to Enabled
+- **MP.JL.DODW11INT.149** Turn off toast notifications on the lock screen (User) is set to Enabled
+- **MP.JL.DODW11INT.150** Do not preserve zone information in file attachments (User) is set to Disabled
+- **MP.JL.DODW11INT.151** Access Credential Manager As Trusted Caller is set to No One
+- **MP.JL.DODW11INT.152** Access From Network is set to Administrators, Remote Desktop Users
+- **MP.JL.DODW11INT.153** Act As Part Of The Operating System is set to No One
+- **MP.JL.DODW11INT.154** Allow Local Log On is set to Administrators, Users
+- **MP.JL.DODW11INT.155** Backup Files And Directories is set to Administrators
+- **MP.JL.DODW11INT.156** Change System Time is set to Administrators, LOCAL SERVICE
+- **MP.JL.DODW11INT.157** Create Page File is set to Administrators
+- **MP.JL.DODW11INT.158** Create Token is set to No One
+- **MP.JL.DODW11INT.159** Create Global Objects is set to Administrators, LOCAL SERVICE, NETWORK SERVICE, SERVICE
+- **MP.JL.DODW11INT.160** Create Permanent Shared Objects is set to No One
+- **MP.JL.DODW11INT.161** Create Symbolic Links is set to Administrators
+- **MP.JL.DODW11INT.162** Debug Programs is set to Administrators
+- **MP.JL.DODW11INT.163** Deny Access From Network includes Guests
+- **MP.JL.DODW11INT.164** Deny Local Log On includes Guests
+- **MP.JL.DODW11INT.165** Deny Remote Desktop Services Log On includes Guests
+- **MP.JL.DODW11INT.166** Enable Delegation is set to No One
+- **MP.JL.DODW11INT.167** Remote Shutdown is set to Administrators
+- **MP.JL.DODW11INT.168** Impersonate Client is set to SERVICE, NETWORK SERVICE, LOCAL SERVICE, Administrators
+- **MP.JL.DODW11INT.169** Load Unload Device Drivers is set to Administrators
+- **MP.JL.DODW11INT.170** Lock Memory is set to No One
+- **MP.JL.DODW11INT.171** Manage Auditing And Security Log is set to Administrators
+- **MP.JL.DODW11INT.172** Modify Firmware Environment is set to Administrators
+- **MP.JL.DODW11INT.173** Manage Volume is set to Administrators
+- **MP.JL.DODW11INT.174** Profile Single Process is set to Administrators
+- **MP.JL.DODW11INT.175** Restore Files And Directories is set to Administrators
+- **MP.JL.DODW11INT.176** Take Ownership is set to Administrators
+- **MP.JL.DODW11INT.177** Network Access Restrict Clients Allowed To Make Remote Calls To SAM is set to O:BAG:BAD:(A;;RC;;;BA)
+
 ## cis-office-intune-l1 0.1.0
 
 First version.

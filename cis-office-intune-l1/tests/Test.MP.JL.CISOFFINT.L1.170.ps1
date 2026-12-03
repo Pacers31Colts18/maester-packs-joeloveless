@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLSecurityLSecurityform
         Id           = 'MP.JL.CISOFFINT.L1.170',
         Title        = 'Set Outlook object model custom actions execution prompt is set to Enabled: Automatically Deny',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Form Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

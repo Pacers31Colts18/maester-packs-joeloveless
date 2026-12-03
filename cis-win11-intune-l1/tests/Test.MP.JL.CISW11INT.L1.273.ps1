@@ -3,7 +3,7 @@ function Test-JLLapsPoliciesBackupdirectory {
         Id           = 'MP.JL.CISW11INT.L1.273',
         Title        = 'Backup Directory is set to Backup the password to Microsoft Entra ID only',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'LAPS',
         ResourceType = 'Policy',
         Severity     = 'High',

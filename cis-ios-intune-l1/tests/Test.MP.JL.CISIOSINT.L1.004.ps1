@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationAppStoreBlocked {
         Id           = 'MP.JL.CISIOSINT.L1.004',
         Title        = 'Block App Store is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'App Store, Doc Viewing, Gaming',
         ResourceType = 'Policy',
         Severity     = 'Medium',

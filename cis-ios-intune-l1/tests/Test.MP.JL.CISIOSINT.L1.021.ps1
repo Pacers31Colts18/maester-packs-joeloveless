@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationAutoUnlockBlocked {
         Id           = 'MP.JL.CISIOSINT.L1.021',
         Title        = 'Block Apple Watch auto unlock is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Connected Devices',
         ResourceType = 'Policy',
         Severity     = 'Medium',

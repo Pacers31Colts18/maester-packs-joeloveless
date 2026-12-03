@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev110PolicyMicrosoftEdgeContentsettingsDefaultautoma
         Id           = 'MP.JL.CISEDGEINT.L1.005',
         Title        = 'Default automatic downloads setting is set to Enabled: Don''t allow any website to perform automatic downloads',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Content settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

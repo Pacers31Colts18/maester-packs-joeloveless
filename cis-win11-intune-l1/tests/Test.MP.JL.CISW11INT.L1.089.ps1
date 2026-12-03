@@ -3,7 +3,7 @@ function Test-JLAdmxTerminalserverTsUserAuthenticationPolicy {
         Id           = 'MP.JL.CISW11INT.L1.089',
         Title        = 'Require user authentication for remote connections by using Network Level Authentication is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLSoftwareupdateAutomaticactionsDownload {
         Id           = 'MP.JL.CISMACINT.L1.028',
         Title        = 'Download is set to AlwaysOn',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Software Update Settings',
         ResourceType = 'Policy',
         Severity     = 'High',

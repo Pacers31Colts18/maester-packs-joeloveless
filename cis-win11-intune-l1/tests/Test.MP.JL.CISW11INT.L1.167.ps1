@@ -3,7 +3,7 @@ function Test-JLLanmanserverEnablemailslots {
         Id           = 'MP.JL.CISW11INT.L1.167',
         Title        = 'Enable Mailslots is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Lanman Server',
         ResourceType = 'Policy',
         Severity     = 'Medium',

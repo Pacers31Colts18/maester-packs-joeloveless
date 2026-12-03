@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgeInprivatemodeavailabilityInpriva
         Id           = 'MP.JL.CISEDGEINT.L1.050',
         Title        = 'Configure InPrivate mode availability is set to Enabled: InPrivate mode disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

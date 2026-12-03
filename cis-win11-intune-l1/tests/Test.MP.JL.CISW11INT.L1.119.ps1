@@ -3,7 +3,7 @@ function Test-JLAuditObjectaccessAuditdetailedfileshare {
         Id           = 'MP.JL.CISW11INT.L1.119',
         Title        = 'Object Access Audit Detailed File Share is set to Failure or Success and Failure',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Auditing',
         ResourceType = 'Policy',
         Severity     = 'Medium',

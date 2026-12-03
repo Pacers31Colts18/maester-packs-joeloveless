@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev105PolicyMicrosoftEdgeInternetexplorerintegrationa
         Id           = 'MP.JL.CISEDGEINT.L1.096',
         Title        = 'Wait for Internet Explorer mode tabs to completely unload before ending the browser session is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

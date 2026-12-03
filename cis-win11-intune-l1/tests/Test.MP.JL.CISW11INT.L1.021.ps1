@@ -3,7 +3,7 @@ function Test-JLAdmxWcmWcmMinimizeconnections {
         Id           = 'MP.JL.CISW11INT.L1.021',
         Title        = 'Minimize the number of simultaneous connections to the Internet or a Windows Domain is set to Enabled: 3 = Prevent Wi-Fi when on Ethernet',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Windows Connection Manager',
         ResourceType = 'Policy',
         Severity     = 'Medium',

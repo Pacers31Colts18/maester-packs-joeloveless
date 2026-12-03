@@ -3,7 +3,7 @@ function Test-JLConnectivityDisableinternetdownloadforwebpublishingandonlineorde
         Id           = 'MP.JL.CISW11INT.L1.041',
         Title        = 'Turn off Internet download for Web publishing and online ordering wizards is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Internet Communication settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

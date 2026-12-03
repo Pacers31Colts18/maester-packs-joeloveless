@@ -3,7 +3,7 @@ function Test-JLUserExperienceAllowspotlightcollection {
         Id           = 'MP.JL.CISW11INT.L1.136',
         Title        = 'Allow Spotlight Collection (User) is set to 0',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Experience',
         ResourceType = 'Policy',
         Severity     = 'Medium',

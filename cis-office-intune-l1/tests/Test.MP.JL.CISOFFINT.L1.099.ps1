@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLServicesLFaxLDisablef
         Id           = 'MP.JL.CISOFFINT.L1.099',
         Title        = 'Disable Internet Fax feature is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Fax',
         ResourceType = 'Policy',
         Severity     = 'Medium',

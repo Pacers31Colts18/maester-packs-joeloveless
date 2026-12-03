@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLOutlookoptionsLPrefer
         Id           = 'MP.JL.CISOFFINT.L1.124',
         Title        = 'Restrict level of calendar details users can publish is set to Enabled: Disables Full details and Limited details',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Office.com Sharing Service',
         ResourceType = 'Policy',
         Severity     = 'Medium',

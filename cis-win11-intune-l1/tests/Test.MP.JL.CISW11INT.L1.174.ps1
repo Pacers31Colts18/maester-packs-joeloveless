@@ -3,7 +3,7 @@ function Test-JLLanmanworkstationMinsmb2dialect {
         Id           = 'MP.JL.CISW11INT.L1.174',
         Title        = 'Min Smb2 Dialect is set to SMB 3.1.1',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Lanman Workstation',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLWebManagementServiceWMSvc {
         Id           = 'MP.JL.CISW11INT.L1.291',
         Title        = 'Web Management Service (WMSvc) is set to Disabled or Not Installed',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'System Services',
         ResourceType = 'Policy',
         Severity     = 'Info',

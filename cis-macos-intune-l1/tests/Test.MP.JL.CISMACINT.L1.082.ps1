@@ -3,7 +3,7 @@ function Test-JLComAppleMcxWakeOnModemRing {
         Id           = 'MP.JL.CISMACINT.L1.082',
         Title        = 'Wake On Modem Ring is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Energy Saver',
         ResourceType = 'Policy',
         Severity     = 'Medium',

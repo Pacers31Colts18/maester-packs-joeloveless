@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgeSmartscreenPreventsmartscreenpro
         Id           = 'MP.JL.CISEDGEINT.L1.023',
         Title        = 'Prevent bypassing of Microsoft Defender SmartScreen warnings about downloads is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'SmartScreen settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

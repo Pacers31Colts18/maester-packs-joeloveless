@@ -3,7 +3,7 @@ function Test-JLRemotedesktopservicesDonotallowpasswordsaving {
         Id           = 'MP.JL.CISW11INT.L1.084',
         Title        = 'Do not allow passwords to be saved is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Remote Desktop Connection Client',
         ResourceType = 'Policy',
         Severity     = 'Medium',

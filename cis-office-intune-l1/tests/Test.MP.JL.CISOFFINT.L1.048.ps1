@@ -3,7 +3,7 @@ function Test-JLUserExcel16v3PolicyLMicrosoftofficeexcelLExceloptionsLSecurityLT
         Id           = 'MP.JL.CISOFFINT.L1.048',
         Title        = 'Don''t allow Dynamic Data Exchange (DDE) server lookup in Excel is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'External Content',
         ResourceType = 'Policy',
         Severity     = 'Medium',

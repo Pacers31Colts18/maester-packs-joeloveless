@@ -3,7 +3,7 @@ function Test-JLUserOffice16v2PolicyLMicrosoftofficesystemLManagerestrictedpermi
         Id           = 'MP.JL.CISOFFINT.L1.075',
         Title        = 'Never allow users to specify groups when restricting permission for documents is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Manage Restricted Permissions',
         ResourceType = 'Policy',
         Severity     = 'Medium',

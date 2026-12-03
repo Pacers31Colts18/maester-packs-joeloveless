@@ -3,7 +3,7 @@ function Test-JLPasscodeMaximumpasscodeageindays {
         Id           = 'MP.JL.CISMACINT.L1.020',
         Title        = 'Maximum Passcode Age In Days is set to 365 or less, but not 0',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Passcode',
         ResourceType = 'Policy',
         Severity     = 'Medium',

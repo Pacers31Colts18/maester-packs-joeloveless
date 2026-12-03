@@ -3,7 +3,7 @@ function Test-JLAdmxPrinting2Registerspoolerremoterpcendpoint {
         Id           = 'MP.JL.CISW11INT.L1.023',
         Title        = 'Allow Print Spooler to accept client connections is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Printers',
         ResourceType = 'Policy',
         Severity     = 'Medium',

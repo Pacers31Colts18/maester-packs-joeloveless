@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLToolsaccountsLRsssubs
         Id           = 'MP.JL.CISOFFINT.L1.114',
         Title        = 'Turn off RSS feature is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'RSS Feeds',
         ResourceType = 'Policy',
         Severity     = 'Medium',

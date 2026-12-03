@@ -3,7 +3,7 @@ function Test-JLRemotemanagementAllowbasicauthenticationClient {
         Id           = 'MP.JL.CISW11INT.L1.096',
         Title        = 'Allow Basic authentication is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Win RM Client',
         ResourceType = 'Policy',
         Severity     = 'Medium',

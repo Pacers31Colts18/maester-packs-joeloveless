@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev95PolicyMicrosoftEdgeBrowserlegacyextensionpointsb
         Id           = 'MP.JL.CISEDGEINT.L1.067',
         Title        = 'Enable browser legacy extension point blocking is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

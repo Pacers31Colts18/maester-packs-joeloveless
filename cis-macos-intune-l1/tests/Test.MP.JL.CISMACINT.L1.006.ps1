@@ -3,7 +3,7 @@ function Test-JLIntelligencesettingsAllowimageplayground {
         Id           = 'MP.JL.CISMACINT.L1.006',
         Title        = 'Allow Image Playground is set to False',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Intelligence Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

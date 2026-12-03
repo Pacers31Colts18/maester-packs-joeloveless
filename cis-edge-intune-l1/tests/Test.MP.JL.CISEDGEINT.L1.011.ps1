@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev117PolicyMicrosoftEdgeEdgegamesGamermodeenabled {
         Id           = 'MP.JL.CISEDGEINT.L1.011',
         Title        = 'Enable Gamer Mode is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Games settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

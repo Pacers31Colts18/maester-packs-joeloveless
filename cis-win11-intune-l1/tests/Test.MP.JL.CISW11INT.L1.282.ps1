@@ -3,7 +3,7 @@ function Test-JLLxssManagerLxssManager {
         Id           = 'MP.JL.CISW11INT.L1.282',
         Title        = 'LxssManager (LxssManager) is set to Disabled or Not Installed',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'System Services',
         ResourceType = 'Policy',
         Severity     = 'Info',

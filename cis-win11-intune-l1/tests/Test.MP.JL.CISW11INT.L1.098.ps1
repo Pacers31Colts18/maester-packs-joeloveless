@@ -3,7 +3,7 @@ function Test-JLRemotemanagementDisallowdigestauthentication {
         Id           = 'MP.JL.CISW11INT.L1.098',
         Title        = 'Disallow Digest authentication is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Win RM Client',
         ResourceType = 'Policy',
         Severity     = 'Medium',

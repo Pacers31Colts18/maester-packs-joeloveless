@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLSecurityLCryptography
         Id           = 'MP.JL.CISOFFINT.L1.140',
         Title        = 'S/MIME interoperability with external clients is set to Enabled: Handle internally',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Cryptography',
         ResourceType = 'Policy',
         Severity     = 'Medium',

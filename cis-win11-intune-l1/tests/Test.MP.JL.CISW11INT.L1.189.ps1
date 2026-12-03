@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsNetworkaccessDonotallowanonymousenum
         Id           = 'MP.JL.CISW11INT.L1.189',
         Title        = 'Network Access Do Not Allow Anonymous Enumeration Of Sam Accounts And Shares is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

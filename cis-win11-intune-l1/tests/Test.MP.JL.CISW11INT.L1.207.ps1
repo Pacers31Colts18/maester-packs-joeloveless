@@ -3,7 +3,7 @@ function Test-JLApplicationmanagementAllowappstoreautoupdate {
         Id           = 'MP.JL.CISW11INT.L1.207',
         Title        = 'Allow apps from the Microsoft app store to auto update is set to Allowed.',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft App Store',
         ResourceType = 'Policy',
         Severity     = 'Medium',

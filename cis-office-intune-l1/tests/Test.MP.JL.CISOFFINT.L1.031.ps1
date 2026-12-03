@@ -3,7 +3,7 @@ function Test-JLUserExcel16v2PolicyLMicrosoftofficeexcelLExceloptionsLSaveLSavee
         Id           = 'MP.JL.CISOFFINT.L1.031',
         Title        = 'Default file format is set to Enabled: Excel Workbook (*.xlsx)',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Save',
         ResourceType = 'Policy',
         Severity     = 'High',

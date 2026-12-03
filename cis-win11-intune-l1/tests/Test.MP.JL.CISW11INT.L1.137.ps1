@@ -3,7 +3,7 @@ function Test-JLExperienceDisableconsumeraccountstatecontent {
         Id           = 'MP.JL.CISW11INT.L1.137',
         Title        = 'Disable Consumer Account State Content is set to Enabled.',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Experience',
         ResourceType = 'Policy',
         Severity     = 'Medium',

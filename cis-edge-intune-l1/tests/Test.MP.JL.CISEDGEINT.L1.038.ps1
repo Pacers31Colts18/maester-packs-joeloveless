@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev93PolicyMicrosoftEdgeRemotedebuggingallowed {
         Id           = 'MP.JL.CISEDGEINT.L1.038',
         Title        = 'Allow remote debugging is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

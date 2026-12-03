@@ -3,7 +3,7 @@ function Test-JLDefenderSignatureupdateinterval {
         Id           = 'MP.JL.CISDEFINT.L1.048',
         Title        = 'Signature Update Interval is set to 1 to 4',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLAdmxW32timeW32timePolicyEnableNtpclient {
         Id           = 'MP.JL.CISW11INT.L1.056',
         Title        = 'Enable Windows NTP Client is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Time Providers',
         ResourceType = 'Policy',
         Severity     = 'Medium',

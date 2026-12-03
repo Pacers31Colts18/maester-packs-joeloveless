@@ -3,7 +3,7 @@ function Test-JLMssecurityguideApplyuacrestrictionstolocalaccountsonnetworklogon
         Id           = 'MP.JL.CISW11INT.L1.004',
         Title        = 'Apply UAC restrictions to local accounts on network logons is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'MS Security Guide',
         ResourceType = 'Policy',
         Severity     = 'Medium',

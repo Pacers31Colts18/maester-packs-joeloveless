@@ -3,7 +3,7 @@ function Test-JLPrintersConfigurerpcconnectionpolicyRpcconnectionprotocolEnum {
         Id           = 'MP.JL.CISW11INT.L1.025',
         Title        = 'Configure RPC connection settings: Protocol to use for outgoing RPC connections is set to Enabled: RPC over TCP',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Printers',
         ResourceType = 'Policy',
         Severity     = 'Medium',

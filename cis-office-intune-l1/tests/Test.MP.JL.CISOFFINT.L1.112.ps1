@@ -3,7 +3,7 @@ function Test-JLUserOutlk16v2PolicyLMicrosoftofficeoutlookLToolsaccountsLRsssubs
         Id           = 'MP.JL.CISOFFINT.L1.112',
         Title        = 'Download full text of articles as HTML attachments is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'RSS Feeds',
         ResourceType = 'Policy',
         Severity     = 'Medium',

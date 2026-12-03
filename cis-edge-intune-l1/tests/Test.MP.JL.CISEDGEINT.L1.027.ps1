@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgeMediaroutercastallowallips {
         Id           = 'MP.JL.CISEDGEINT.L1.027',
         Title        = 'Allow Google Cast to connect to Cast devices on all IP addresses is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

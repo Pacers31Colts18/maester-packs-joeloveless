@@ -3,7 +3,7 @@ function Test-JLPasscodeMinimumlength {
         Id           = 'MP.JL.CISMACINT.L1.021',
         Title        = 'Minimum Passcode Length is at least 15',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Passcode',
         ResourceType = 'Policy',
         Severity     = 'Medium',

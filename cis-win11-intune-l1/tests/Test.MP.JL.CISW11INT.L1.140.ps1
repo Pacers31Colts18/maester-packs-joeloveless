@@ -3,7 +3,7 @@ function Test-JLFirewallMdmstoreDomainprofileDefaultinboundaction {
         Id           = 'MP.JL.CISW11INT.L1.140',
         Title        = 'Enable Domain Network Firewall: Default Inbound Action for Domain Profile is set to True: Block',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Firewall',
         ResourceType = 'Policy',
         Severity     = 'High',

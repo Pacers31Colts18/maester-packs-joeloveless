@@ -3,7 +3,7 @@ function Test-JLPrintersConfigurerpctcpportRpctcpport {
         Id           = 'MP.JL.CISW11INT.L1.029',
         Title        = 'Configure RPC over TCP port: RPC over TCP port is set to Enabled: 0',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Printers',
         ResourceType = 'Policy',
         Severity     = 'Medium',

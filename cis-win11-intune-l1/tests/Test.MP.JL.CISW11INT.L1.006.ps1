@@ -3,7 +3,7 @@ function Test-JLMssecurityguideConfiguresmbv1server {
         Id           = 'MP.JL.CISW11INT.L1.006',
         Title        = 'Configure SMB v1 server is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'MS Security Guide',
         ResourceType = 'Policy',
         Severity     = 'Medium',

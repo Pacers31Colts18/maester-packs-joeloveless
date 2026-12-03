@@ -3,7 +3,7 @@ function Test-JLSoftwareupdateRapidsecurityresponseEnable {
         Id           = 'MP.JL.CISMACINT.L1.031',
         Title        = 'Enable is set to True',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Software Update Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

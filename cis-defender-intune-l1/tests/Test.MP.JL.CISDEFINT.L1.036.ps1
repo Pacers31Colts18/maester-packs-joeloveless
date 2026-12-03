@@ -3,7 +3,7 @@ function Test-JLDefenderConfigurationEnablefilehashcomputation {
         Id           = 'MP.JL.CISDEFINT.L1.036',
         Title        = 'Enable File Hash Computation is set to Enable',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev104PolicyMicrosoftEdgeBrowsercodeintegritysettingB
         Id           = 'MP.JL.CISEDGEINT.L1.049',
         Title        = 'Configure browser process code integrity guard setting is set to Enabled: Enable code integrity guard enforcement in the browser process',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

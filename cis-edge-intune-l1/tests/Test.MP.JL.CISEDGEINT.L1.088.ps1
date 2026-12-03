@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgeRelaunchnotificationperiodRelaun
         Id           = 'MP.JL.CISEDGEINT.L1.088',
         Title        = 'Set the time period for update notifications is set to Enabled: 86400000',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

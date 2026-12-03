@@ -3,7 +3,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockuntrustedunsignedprocess
         Id           = 'MP.JL.CISDEFINT.L1.028',
         Title        = 'ASR: Block untrusted and unsigned processes that run from USB is set to Block',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'High',

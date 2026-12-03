@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationPasscodeMinutesOfInactivityBeforeSc
         Id           = 'MP.JL.CISIOSINT.L1.042',
         Title        = 'Maximum minutes of inactivity until screen locks is at most 2',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Password',
         ResourceType = 'Policy',
         Severity     = 'High',

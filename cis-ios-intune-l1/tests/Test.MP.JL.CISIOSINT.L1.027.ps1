@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationEnterpriseAppBlockTrust {
         Id           = 'MP.JL.CISIOSINT.L1.027',
         Title        = 'Block trusting new enterprise app authors is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'General',
         ResourceType = 'Policy',
         Severity     = 'Medium',

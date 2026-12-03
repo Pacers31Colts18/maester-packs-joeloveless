@@ -30,6 +30,13 @@ function Test-JlIntuneSetting {
         values separated by '|'; for exists, empty.
     .PARAMETER ChildOperator
         How each child setting is compared with its ChildExpected, in the same position: eq when left out.
+    .PARAMETER InvestigateExpected
+        One SettingDefinitionId only: regular expressions (case-insensitive) for values the requirement asks for only
+        in some cases, such as domain groups that only domain-joined devices have. When the test passes but a pattern
+        matches none of the values of the passing policies, the result is Investigate instead of Passed. A failing
+        test still fails.
+    .PARAMETER InvestigateReason
+        With InvestigateExpected: why a missing value needs a look rather than a fail, shown with the result.
     #>
     [CmdletBinding()]
     [OutputType([bool])]
@@ -46,7 +53,9 @@ function Test-JlIntuneSetting {
         [ValidateSet('eq', 'ne', 'gt', 'ge', 'lt', 'le', 'in', 'notIn', 'contains', 'match', 'exists')] [string[]] $ChildOperator = @(),
         [string] $PolicyNameFilter,
         [bool] $IncludeUnassigned = $false,
-        [bool] $AllowConflicts = $false
+        [bool] $AllowConflicts = $false,
+        [string[]] $InvestigateExpected = @(),
+        [string] $InvestigateReason
     )
 
     $SettingDefinitionId = @($SettingDefinitionId | Where-Object { $_ })
@@ -62,6 +71,9 @@ function Test-JlIntuneSetting {
     if (-not $ChildOperator.Count) { $ChildOperator = @($ChildSettingDefinitionId | ForEach-Object { 'eq' }) }
     if ($ChildSettingDefinitionId.Count -and $Source -ne 'settingsCatalog') { throw 'Child settings are for the settingsCatalog source.' }
     if ($several -and $ChildSettingDefinitionId.Count) { throw 'Child settings go with one SettingDefinitionId.' }
+    $InvestigateExpected = @($InvestigateExpected | Where-Object { $_ })
+    if ($InvestigateExpected.Count -and $several) { throw 'InvestigateExpected goes with one SettingDefinitionId.' }
+    if ($InvestigateExpected.Count -and -not $InvestigateReason) { throw 'InvestigateExpected needs -InvestigateReason.' }
     $tenantWide = $Source -eq 'tenantSetting'
     $nameFilter = if ($tenantWide) { '' } else { Resolve-JlIntunePolicyNameFilter -PolicyNameFilter $PolicyNameFilter }
     $scope = if ($IncludeUnassigned -or $tenantWide) { '' } else { 'assigned ' }
@@ -102,6 +114,13 @@ function Test-JlIntuneSetting {
     }
     $result = @($checks | Where-Object { -not $_.Pass }).Count -eq 0
 
+    # Values asked for only in some cases: a pattern no passing policy's values match makes a pass Investigate.
+    $missing = @()
+    if ($result -and $InvestigateExpected.Count) {
+        $values = @($checks[0].Rows | Where-Object { ($IncludeUnassigned -or $_.Assigned) -and $_.Meets } | ForEach-Object { $_.Values } | ForEach-Object { "$_" })
+        $missing = @($InvestigateExpected | Where-Object { $pattern = $_; -not @($values | Where-Object { $_ -match $pattern }).Count })
+    }
+
     $md = [System.Text.StringBuilder]::new()
     $null = $md.Append("**Checks:** $(@($checks | ForEach-Object { "``$($_.Target)`` $(Format-JlIntuneExpected -Operator $Operator -Expected $_.Expected)" }) -join ', ')")
     for ($i = 0; $i -lt $ChildSettingDefinitionId.Count; $i++) {
@@ -128,7 +147,10 @@ function Test-JlIntuneSetting {
             foreach ($row in $check.Rows) { $null = $md.AppendLine("| $(ConvertTo-JlIntuneCell -Text $row.Name) | $($row.Value) | $(ConvertTo-JlIntuneCell -Text $row.Targets) | $($row.MeetsCell) |") }
         }
         $null = $md.AppendLine()
-        if ($result) { $null = $md.Append('**Result:** Well done. The setting is configured as required.') }
+        if ($result -and $missing.Count) {
+            $names = @($missing | ForEach-Object { '`' + $_ + '`' }) -join ', '
+            $null = $md.Append("**Result:** Investigate. The setting meets the requirement, but no passing policy sets $names. $($InvestigateReason.Trim())")
+        } elseif ($result) { $null = $md.Append('**Result:** Well done. The setting is configured as required.') }
         elseif ($check.Passing -eq 0) { $null = $md.Append("**Result:** No ${scope}policy configures the setting as required.") }
         else { $null = $md.Append("**Result:** $($check.Conflicts) ${scope}policy/policies set a conflicting value.") }
     } else {
@@ -150,6 +172,7 @@ function Test-JlIntuneSetting {
         }
     }
 
-    Add-MtTestResultDetail -Result $md.ToString()
+    if ($missing.Count) { Add-MtTestResultDetail -Result $md.ToString() -Investigate }
+    else { Add-MtTestResultDetail -Result $md.ToString() }
     $result
 }

@@ -3,7 +3,7 @@ function Test-JLRemoteprocedurecallRpcendpointmapperclientauthentication {
         Id           = 'MP.JL.CISW11INT.L1.054',
         Title        = 'Enable RPC Endpoint Mapper Client Authentication is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Remote Procedure Call',
         ResourceType = 'Policy',
         Severity     = 'Medium',

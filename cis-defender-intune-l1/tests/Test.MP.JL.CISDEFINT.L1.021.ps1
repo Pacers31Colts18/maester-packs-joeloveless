@@ -3,7 +3,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockjavascriptorvbscriptfrom
         Id           = 'MP.JL.CISDEFINT.L1.021',
         Title        = 'ASR: Block JavaScript or VBScript from launching downloaded executable content is set to Block',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'High',

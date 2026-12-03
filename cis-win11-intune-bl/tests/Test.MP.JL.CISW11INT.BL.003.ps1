@@ -3,7 +3,7 @@ function Test-JLBitlockerAllowstandarduserencryption {
         Id           = 'MP.JL.CISW11INT.BL.003',
         Title        = 'Allow Warning For Other Disk Encryption: Allow Standard User Encryption is set to Disabled: Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (BL)',
+        Feature      = 'Device configuration',
         Area         = 'BitLocker',
         ResourceType = 'Policy',
         Severity     = 'Medium',

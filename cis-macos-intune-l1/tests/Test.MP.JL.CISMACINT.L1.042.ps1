@@ -3,7 +3,7 @@ function Test-JLComAppleSecurityFirewallEnablefirewall {
         Id           = 'MP.JL.CISMACINT.L1.042',
         Title        = 'Enable Firewall is set to True',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Firewall',
         ResourceType = 'Policy',
         Severity     = 'High',

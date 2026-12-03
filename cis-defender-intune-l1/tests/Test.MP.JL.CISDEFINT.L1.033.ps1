@@ -3,7 +3,7 @@ function Test-JLDefenderCloudextendedtimeout {
         Id           = 'MP.JL.CISDEFINT.L1.033',
         Title        = 'Cloud Extended Timeout is at least 1',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

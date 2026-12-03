@@ -3,7 +3,7 @@ function Test-JLAdmxEventlogChannelLogmaxsize3ChannelLogmaxsize {
         Id           = 'MP.JL.CISW11INT.L1.075',
         Title        = 'Specify the maximum log file size (KB): Maximum Log Size (KB) is set to Enabled: 32,768 or more',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Setup',
         ResourceType = 'Policy',
         Severity     = 'Medium',

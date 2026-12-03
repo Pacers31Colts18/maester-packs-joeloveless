@@ -3,7 +3,7 @@ function Test-JLOffice16v2PolicyLMicrosoftofficemachineLUpdatesLEnableautomaticu
         Id           = 'MP.JL.CISOFFINT.L1.017',
         Title        = 'Enable Automatic Updates is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Updates',
         ResourceType = 'Policy',
         Severity     = 'High',

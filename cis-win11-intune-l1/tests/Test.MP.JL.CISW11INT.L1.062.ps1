@@ -3,7 +3,7 @@ function Test-JLAutoplaySetdefaultautorunbehavior {
         Id           = 'MP.JL.CISW11INT.L1.062',
         Title        = 'Set the default behavior for AutoRun is set to Enabled: Do not execute any autorun commands',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Auto Play Policies',
         ResourceType = 'Policy',
         Severity     = 'Medium',

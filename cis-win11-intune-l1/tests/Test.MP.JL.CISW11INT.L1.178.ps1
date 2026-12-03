@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsAccountsRenameadministratoraccount {
         Id           = 'MP.JL.CISW11INT.L1.178',
         Title        = 'Accounts Rename Administrator Account is not Administrator',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

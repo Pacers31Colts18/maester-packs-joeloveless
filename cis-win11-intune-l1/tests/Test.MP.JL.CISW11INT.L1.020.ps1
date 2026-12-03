@@ -3,7 +3,7 @@ function Test-JLConnectivityHardeneduncpaths {
         Id           = 'MP.JL.CISW11INT.L1.020',
         Title        = 'Hardened UNC Paths is set to Enabled: \\*\NETLOGON and \\*\SYSVOL with RequireIntegrity=1,RequireMutualAuthentication=1,RequirePrivacy=1',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Network Provider',
         ResourceType = 'Policy',
         Severity     = 'Medium',

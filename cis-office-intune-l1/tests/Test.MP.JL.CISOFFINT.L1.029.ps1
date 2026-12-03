@@ -3,7 +3,7 @@ function Test-JLUserExcel16v2PolicyLMicrosoftofficeexcelLExceloptionsLAdvancedLW
         Id           = 'MP.JL.CISOFFINT.L1.029',
         Title        = 'Load Pictures from Web pages not created in Excel is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'General',
         ResourceType = 'Policy',
         Severity     = 'Medium',

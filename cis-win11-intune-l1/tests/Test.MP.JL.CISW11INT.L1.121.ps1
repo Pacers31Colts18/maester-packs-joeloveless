@@ -3,7 +3,7 @@ function Test-JLAuditObjectaccessAuditremovablestorage {
         Id           = 'MP.JL.CISW11INT.L1.121',
         Title        = 'Object Access Audit Removable Storage is set to Success+ Failure',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Auditing',
         ResourceType = 'Policy',
         Severity     = 'Medium',

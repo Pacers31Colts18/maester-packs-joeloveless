@@ -3,7 +3,7 @@ function Test-JLComAppleMcxFilevault2Defer {
         Id           = 'MP.JL.CISMACINT.L1.033',
         Title        = 'Defer is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Apple MacOS 26 Tahoe Intune Benchark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'FileVault',
         ResourceType = 'Policy',
         Severity     = 'High',

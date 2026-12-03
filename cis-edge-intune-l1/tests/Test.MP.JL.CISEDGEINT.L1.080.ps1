@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev86PolicyMicrosoftEdgeInsecureformswarningsenabled 
         Id           = 'MP.JL.CISEDGEINT.L1.080',
         Title        = 'Enable warnings for insecure forms is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

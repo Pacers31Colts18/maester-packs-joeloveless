@@ -3,7 +3,7 @@ function Test-JLUserOffice16v14PolicyLMicrosoftofficesystemLSecuritysettingsLEnc
         Id           = 'MP.JL.CISOFFINT.L1.089',
         Title        = 'Encryption mode for Information Rights Management (IRM) is set to Enabled: Cipher Block Chaining (CBC)',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

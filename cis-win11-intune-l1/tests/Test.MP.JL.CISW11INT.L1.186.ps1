@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsMicrosoftnetworkclientSendunencrypte
         Id           = 'MP.JL.CISW11INT.L1.186',
         Title        = 'Microsoft Network Client Send Unencrypted Password To Third Party SMB Servers is set to Disable',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

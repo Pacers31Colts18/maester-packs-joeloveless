@@ -3,7 +3,7 @@ function Test-JLUpdateAllowautoupdate {
         Id           = 'MP.JL.CISW11INT.L1.267',
         Title        = 'Allow Auto Update is not set to Turn off automatic updates',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Windows Update For Business',
         ResourceType = 'Policy',
         Severity     = 'Medium',

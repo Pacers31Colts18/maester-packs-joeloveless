@@ -3,7 +3,7 @@ function Test-JLAdmxMicrosoftdefenderantivirusSpynetLocalsettingoverridespynetre
         Id           = 'MP.JL.CISDEFINT.L1.001',
         Title        = 'Configure local setting override for reporting to Microsoft MAPS is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'MAPS',
         ResourceType = 'Policy',
         Severity     = 'Medium',

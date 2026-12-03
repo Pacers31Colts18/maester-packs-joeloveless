@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsNetworksecurityAllowlocalsystemtouse
         Id           = 'MP.JL.CISW11INT.L1.192',
         Title        = 'Network Security Allow Local System To Use Computer Identity For NTLM is set to Allow',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

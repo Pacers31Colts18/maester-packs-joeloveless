@@ -3,7 +3,7 @@ function Test-JLUserExcel16v8PolicyLMicrosoftofficeexcelLExceloptionsLSecurityLT
         Id           = 'MP.JL.CISOFFINT.L1.038',
         Title        = 'Block Excel XLL Add-ins that come from an untrusted source is set to Enabled: Blocked',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Trust Center',
         ResourceType = 'Policy',
         Severity     = 'Medium',

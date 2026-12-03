@@ -3,7 +3,7 @@ function Test-JLWindowssandboxAllownetworking {
         Id           = 'MP.JL.CISW11INT.L1.266',
         Title        = 'Allow Networking is set to Not allowed.',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Windows Sandbox',
         ResourceType = 'Policy',
         Severity     = 'Medium',

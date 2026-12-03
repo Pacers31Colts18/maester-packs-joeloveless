@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationScreenCaptureBlocked {
         Id           = 'MP.JL.CISIOSINT.L1.025',
         Title        = 'Block screenshots and screen recording is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'General',
         ResourceType = 'Policy',
         Severity     = 'Medium',

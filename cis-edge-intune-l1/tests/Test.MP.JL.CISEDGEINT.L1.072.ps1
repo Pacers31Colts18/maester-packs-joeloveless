@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgePolicyMicrosoftEdgeBrowseraddprofileenabled {
         Id           = 'MP.JL.CISEDGEINT.L1.072',
         Title        = 'Enable profile creation from the Identity flyout menu or the Settings page is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

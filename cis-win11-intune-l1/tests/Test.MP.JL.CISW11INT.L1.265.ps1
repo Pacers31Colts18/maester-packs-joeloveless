@@ -3,7 +3,7 @@ function Test-JLWindowssandboxAllowclipboardredirection {
         Id           = 'MP.JL.CISW11INT.L1.265',
         Title        = 'Allow Clipboard Redirection is set to Not allowed.',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Windows Sandbox',
         ResourceType = 'Policy',
         Severity     = 'Medium',

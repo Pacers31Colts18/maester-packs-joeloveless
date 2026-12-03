@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev133PolicyMicrosoftEdgeAllowwebauthnwithbrokentlsce
         Id           = 'MP.JL.CISEDGEINT.L1.041',
         Title        = 'Allow Web Authentication requests on sites with broken TLS certificates is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Microsoft Edge',
         ResourceType = 'Policy',
         Severity     = 'Medium',

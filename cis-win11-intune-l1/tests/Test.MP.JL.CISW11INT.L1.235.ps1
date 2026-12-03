@@ -3,7 +3,7 @@ function Test-JLUserrightsDenyaccessfromnetwork {
         Id           = 'MP.JL.CISW11INT.L1.235',
         Title        = 'Deny Access From Network includes *S-1-5-32-546, *S-1-5-113',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'User Rights',
         ResourceType = 'Policy',
         Severity     = 'Medium',

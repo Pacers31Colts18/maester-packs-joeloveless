@@ -3,7 +3,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockrebootingmachineinsafemo
         Id           = 'MP.JL.CISDEFINT.L1.027',
         Title        = 'ASR: Block rebooting machine in Safe Mode is set to Block',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'High',

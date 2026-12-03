@@ -3,7 +3,7 @@ function Test-JLMicrosoftEdgev103PolicyMicrosoftEdgeIdentityGuidedswitchenabled 
         Id           = 'MP.JL.CISEDGEINT.L1.014',
         Title        = 'Guided Switch Enabled is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Edge Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Identity and sign-in',
         ResourceType = 'Policy',
         Severity     = 'Medium',

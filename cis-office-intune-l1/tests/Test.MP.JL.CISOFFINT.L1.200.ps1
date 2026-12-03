@@ -3,7 +3,7 @@ function Test-JLUserWord16v2PolicyLMicrosoftofficewordLWordoptionsLDisplayLHidde
         Id           = 'MP.JL.CISOFFINT.L1.200',
         Title        = 'Hidden text is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Display',
         ResourceType = 'Policy',
         Severity     = 'Medium',

@@ -3,7 +3,7 @@ function Test-JLAdmxWindowsexplorerEnablesmartscreen {
         Id           = 'MP.JL.CISW11INT.L1.078',
         Title        = 'Configure Windows Defender SmartScreen is set to Enabled: Warn and prevent bypass',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'File Explorer',
         ResourceType = 'Policy',
         Severity     = 'Medium',

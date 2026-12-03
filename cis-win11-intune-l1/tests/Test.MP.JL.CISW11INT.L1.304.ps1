@@ -3,7 +3,7 @@ function Test-JLWindows10CompliancePolicyActiveFirewallRequired {
         Id           = 'MP.JL.CISW11INT.L1.304',
         Title        = 'Firewall is set to Require',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device compliance',
         Area         = 'Device Compliance - System Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

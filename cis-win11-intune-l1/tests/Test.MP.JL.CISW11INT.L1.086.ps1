@@ -3,7 +3,7 @@ function Test-JLRemotedesktopservicesPromptforpassworduponconnection {
         Id           = 'MP.JL.CISW11INT.L1.086',
         Title        = 'Always prompt for password upon connection is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Security',
         ResourceType = 'Policy',
         Severity     = 'Medium',

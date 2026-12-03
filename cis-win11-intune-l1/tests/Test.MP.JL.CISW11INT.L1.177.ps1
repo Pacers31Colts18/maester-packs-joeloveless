@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsAccountsLimitlocalaccountuseofblankp
         Id           = 'MP.JL.CISW11INT.L1.177',
         Title        = 'Accounts Limit Local Account Use Of Blank Passwords To Console Logon Only is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',

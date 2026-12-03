@@ -3,7 +3,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockpersistencethroughwmieve
         Id           = 'MP.JL.CISDEFINT.L1.025',
         Title        = 'ASR: Block persistence through WMI event subscription is set to Block',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'High',

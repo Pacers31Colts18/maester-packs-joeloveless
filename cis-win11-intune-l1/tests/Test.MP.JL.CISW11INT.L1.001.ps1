@@ -3,7 +3,7 @@ function Test-JLAbovelockAllowcortanaabovelock {
         Id           = 'MP.JL.CISW11INT.L1.001',
         Title        = 'Allow Cortana Above Lock is set to Block',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Above Lock',
         ResourceType = 'Policy',
         Severity     = 'Medium',

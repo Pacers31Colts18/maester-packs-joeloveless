@@ -3,7 +3,7 @@ function Test-JLIosGeneralDeviceConfigurationDeviceBlockEraseContentAndSettings 
         Id           = 'MP.JL.CISIOSINT.L1.029',
         Title        = 'Block users from erasing all content and settings on device is set to Yes',
         Product      = 'Intune',
-        Feature      = 'CIS Apple iOS 26 and iPadOS 26 Intune Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'General',
         ResourceType = 'Policy',
         Severity     = 'High',

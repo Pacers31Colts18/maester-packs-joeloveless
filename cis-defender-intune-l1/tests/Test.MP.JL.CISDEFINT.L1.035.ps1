@@ -3,7 +3,7 @@ function Test-JLDefenderConfigurationReportingEnabledynamicsignaturedroppedevent
         Id           = 'MP.JL.CISDEFINT.L1.035',
         Title        = 'Enable Dynamic Signature Dropped Event Reporting is set to Dynamic Security intelligence update events will be reported',
         Product      = 'Intune',
-        Feature      = 'CIS Intune for Microsoft Defender Antivirus Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',

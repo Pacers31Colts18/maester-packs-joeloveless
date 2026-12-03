@@ -3,7 +3,7 @@ function Test-JLUserExcel16v2PolicyLMicrosoftofficeexcelLExceloptionsLAdvancedLA
         Id           = 'MP.JL.CISOFFINT.L1.028',
         Title        = 'Ask to update automatic links is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Advanced',
         ResourceType = 'Policy',
         Severity     = 'Medium',

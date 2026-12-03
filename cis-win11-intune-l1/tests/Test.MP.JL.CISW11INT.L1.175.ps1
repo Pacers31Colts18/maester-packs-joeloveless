@@ -3,7 +3,7 @@ function Test-JLLanmanworkstationRequireencryption {
         Id           = 'MP.JL.CISW11INT.L1.175',
         Title        = 'Require Encryption is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Lanman Workstation',
         ResourceType = 'Policy',
         Severity     = 'Medium',

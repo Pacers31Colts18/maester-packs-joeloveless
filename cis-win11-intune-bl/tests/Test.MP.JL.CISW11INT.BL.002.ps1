@@ -3,7 +3,7 @@ function Test-JLBitlockerAllowwarningforotherdiskencryption {
         Id           = 'MP.JL.CISW11INT.BL.002',
         Title        = 'Allow Warning For Other Disk Encryption is set to Disabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (BL)',
+        Feature      = 'Device configuration',
         Area         = 'BitLocker',
         ResourceType = 'Policy',
         Severity     = 'Medium',

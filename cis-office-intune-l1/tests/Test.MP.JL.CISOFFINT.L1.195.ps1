@@ -3,7 +3,7 @@ function Test-JLUserPub16v3PolicyLMicrosoftofficepublisherLSecurityLTrustcenterL
         Id           = 'MP.JL.CISOFFINT.L1.195',
         Title        = 'Publisher: Block macros from running in Office files from the internet is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Office Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Trust Center',
         ResourceType = 'Policy',
         Severity     = 'High',

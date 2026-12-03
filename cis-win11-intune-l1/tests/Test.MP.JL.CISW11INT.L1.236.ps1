@@ -3,7 +3,7 @@ function Test-JLUserrightsDenylocallogon {
         Id           = 'MP.JL.CISW11INT.L1.236',
         Title        = 'Deny Local Log On includes *S-1-5-32-546',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'User Rights',
         ResourceType = 'Policy',
         Severity     = 'Medium',

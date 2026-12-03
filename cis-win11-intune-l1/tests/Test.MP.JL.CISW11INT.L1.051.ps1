@@ -3,7 +3,7 @@ function Test-JLPowerRequirepasswordwhencomputerwakespluggedin {
         Id           = 'MP.JL.CISW11INT.L1.051',
         Title        = 'Require a password when a computer wakes (plugged in) is set to Enabled',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Sleep Settings',
         ResourceType = 'Policy',
         Severity     = 'Medium',

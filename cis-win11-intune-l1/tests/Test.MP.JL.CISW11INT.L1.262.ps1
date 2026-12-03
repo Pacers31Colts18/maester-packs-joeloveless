@@ -3,7 +3,7 @@ function Test-JLPassportforworkTenantidPoliciesPincomplexityMinimumpinlength {
         Id           = 'MP.JL.CISW11INT.L1.262',
         Title        = 'Minimum PIN Length is set to 6',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Windows Hello For Business',
         ResourceType = 'Policy',
         Severity     = 'High',

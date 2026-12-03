@@ -3,7 +3,7 @@ function Test-JLLocalpoliciessecurityoptionsUseraccountcontrolBehavioroftheeleva
         Id           = 'MP.JL.CISW11INT.L1.199',
         Title        = 'User Account Control Behavior Of The Elevation Prompt For Standard Users is set to Automatically deny elevation requests',
         Product      = 'Intune',
-        Feature      = 'CIS Microsoft Intune for Windows 11 Benchmark (L1)',
+        Feature      = 'Device configuration',
         Area         = 'Local Policies Security Options',
         ResourceType = 'Policy',
         Severity     = 'Medium',
