@@ -89,6 +89,25 @@ Describe 'JlIntune helpers' {
             Test-JlIntuneValue -Actual $Actual -Operator $Operator -Expected $Expected | Should -Be $Result
         }
 
+        It 'treats a well-known account as the same whether it is a name or a SID: <Operator> <Expected> against <Actual>' -ForEach @(
+            @{ Actual = @('*S-1-5-32-544'); Operator = 'eq'; Expected = 'BUILTIN\Administrators'; Result = $true }
+            @{ Actual = @('BUILTIN\Administrators'); Operator = 'eq'; Expected = '*S-1-5-32-544'; Result = $true }
+            @{ Actual = @('S-1-5-32-544'); Operator = 'eq'; Expected = 'BUILTIN\Administrators'; Result = $true }
+            @{ Actual = @('*S-1-5-32-545'); Operator = 'eq'; Expected = 'BUILTIN\Administrators'; Result = $false }
+            @{ Actual = @('*S-1-5-32-555', '*S-1-5-32-544'); Operator = 'in'; Expected = @('BUILTIN\Remote Desktop Users', 'BUILTIN\Administrators'); Result = $true }
+            @{ Actual = @('*S-1-5-32-555', '*S-1-5-32-546'); Operator = 'in'; Expected = @('BUILTIN\Remote Desktop Users', 'BUILTIN\Administrators'); Result = $false }
+            @{ Actual = @('*S-1-5-113', '*S-1-5-32-544'); Operator = 'contains'; Expected = @('BUILTIN\Administrators', 'NT AUTHORITY\Local account'); Result = $true }
+            @{ Actual = @('Local account'); Operator = 'contains'; Expected = @('NT AUTHORITY\Local account'); Result = $true }
+            @{ Actual = @('*S-1-5-113'); Operator = 'contains'; Expected = @('BUILTIN\Administrators', 'NT AUTHORITY\Local account'); Result = $false }
+            @{ Actual = @('*S-1-5-32-546'); Operator = 'notIn'; Expected = @('BUILTIN\Administrators'); Result = $true }
+            @{ Actual = @('*S-1-5-32-544'); Operator = 'notIn'; Expected = @('BUILTIN\Administrators'); Result = $false }
+            @{ Actual = @('*S-1-5-32-544'); Operator = 'ne'; Expected = 'BUILTIN\Administrators'; Result = $false }
+            @{ Actual = @('*S-1-5-21-1-2-3-512'); Operator = 'eq'; Expected = '*S-1-5-21-1-2-3-512'; Result = $true }
+            @{ Actual = @('*S-1-5-21-1-2-3-512'); Operator = 'eq'; Expected = '*S-1-5-21-1-2-3-513'; Result = $false }
+        ) {
+            Test-JlIntuneValue -Actual $Actual -Operator $Operator -Expected $Expected | Should -Be $Result
+        }
+
         It 'throws on a non-numeric expected value for a numeric operator' {
             { Test-JlIntuneValue -Actual @('1') -Operator gt -Expected 'abc' } | Should -Throw '*numeric*'
         }

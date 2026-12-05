@@ -15,6 +15,7 @@ One pack per baseline profile, one test per setting. Every pack needs Maester 3.
 | CIS Microsoft Intune for Edge Benchmark | [cis-edge-intune-l1](cis-edge-intune-l1/README.md) | `JL.CISEDGEINT.L1` | CIS Microsoft Intune for Edge Benchmark v1.0.0, Level 1 |
 | CIS Microsoft Intune for Office Benchmark | [cis-office-intune-l1](cis-office-intune-l1/README.md) | `JL.CISOFFINT.L1` | CIS Microsoft Intune for Office Benchmark v1.1.0, Level 1 |
 | DoD Windows 11 STIG | [dod-win11-intune](dod-win11-intune/README.md) | `JL.DODW11INT` | DoD Windows 11 STIG v2.11 |
+| ASD Blueprint for Secure Cloud - Windows Hardening | [asd-win11-intune](asd-win11-intune/README.md) | `JL.ASDW11INT` | ASD Blueprint for Secure Cloud - Windows Hardening v1.3.6 |
 
 ## Install and run
 

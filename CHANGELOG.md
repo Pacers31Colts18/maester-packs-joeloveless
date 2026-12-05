@@ -1,5 +1,346 @@
 # Changelog
 
+## asd-win11-intune 0.1.0
+
+First version.
+
+- **MP.JL.ASDW11INT.001** Configure Attack Surface Reduction rules is set to Enabled: the 16 ASD rules in Block mode
+- **MP.JL.ASDW11INT.002** Interactive Logon Number Of Previous Logons To Cache is set to 1
+- **MP.JL.ASDW11INT.003** Network Access Do Not Allow Storage Of Passwords And Credentials For Network Authentication is set to 1
+- **MP.JL.ASDW11INT.004** WDigest Authentication (disabling may require KB2871997) is set to Disabled
+- **MP.JL.ASDW11INT.005** Enable Virtualization Based Security is set to enable virtualization based security.
+- **MP.JL.ASDW11INT.006** Require Platform Security Features is set to Turns on VBS with Secure Boot and direct memory access (DMA). DMA requires hardware support.
+- **MP.JL.ASDW11INT.007** Hypervisor Enforced Code Integrity is set to (Enabled with UEFI lock) Turns on Hypervisor-Protected Code Integrity with UEFI lock.
+- **MP.JL.ASDW11INT.008** Require UEFI Memory Attributes Table is set to Require UEFI Memory Attributes Table
+- **MP.JL.ASDW11INT.009** Credential Guard is set to (Enabled with UEFI lock) Turns on Credential Guard with UEFI lock.
+- **MP.JL.ASDW11INT.010** Configure System Guard Launch is set to Unmanaged Enables Secure Launch if supported by hardware
+- **MP.JL.ASDW11INT.011** Turn On Virtualization Based Security: Kernel-mode Hardware-enforced Stack Protection is set to Enabled in enforcement mode
+- **MP.JL.ASDW11INT.012** Allow Custom SSPs and APs to be loaded into LSASS is set to Disabled
+- **MP.JL.ASDW11INT.013** Configure Lsa Protected Process is set to Enabled with UEFI lock. LSA will run as protected process and this configuration is UEFI locked.
+- **MP.JL.ASDW11INT.014** Configure allowed applications is set to Enabled: <organisation defined>
+- **MP.JL.ASDW11INT.015** Enable Controlled Folder Access is set to Enabled
+- **MP.JL.ASDW11INT.016** Configure protected folders is set to Enabled: <organisation defined>
+- **MP.JL.ASDW11INT.017** Do not display network selection UI is set to Enabled
+- **MP.JL.ASDW11INT.018** Enumerate local users on domain-joined computers is set to Disabled
+- **MP.JL.ASDW11INT.019** Do not display the password reveal button is set to Enabled
+- **MP.JL.ASDW11INT.020** Enumerate administrator accounts on elevation is set to Disabled
+- **MP.JL.ASDW11INT.021** Require trusted path for credential entry is set to Enabled
+- **MP.JL.ASDW11INT.022** Disable or enable software Secure Attention Sequence is set to Disabled
+- **MP.JL.ASDW11INT.023** Configure the transmission of the user's password in the content of MPR notifications sent by winlogon. is set to Disabled
+- **MP.JL.ASDW11INT.024** Sign-in and lock last interactive user automatically after a restart is set to Disabled
+- **MP.JL.ASDW11INT.025** Interactive Logon Do Not Require CTRLALTDEL is set to Disabled
+- **MP.JL.ASDW11INT.026** Boot-Start Driver Initialization Policy: Choose the boot-start drivers that can be initialized is set to Enabled: Good, unknown and bad but critical
+- **MP.JL.ASDW11INT.027** User Account Control Use Admin Approval Mode is set to Enable
+- **MP.JL.ASDW11INT.028** User Account Control Behavior Of The Elevation Prompt For Administrators is set to Prompt for credentials on the secure desktop
+- **MP.JL.ASDW11INT.029** User Account Control Behavior Of The Elevation Prompt For Standard Users is set to Automatically deny elevation requests
+- **MP.JL.ASDW11INT.030** User Account Control Detect Application Installations And Prompt For Elevation is set to Enable
+- **MP.JL.ASDW11INT.031** User Account Control Only Elevate UI Access Applications That Are Installed In Secure Locations is set to Enabled: Application runs with UIAccess integrity only if it resides in secure location.
+- **MP.JL.ASDW11INT.032** User Account Control Run All Administrators In Admin Approval Mode is set to Enabled
+- **MP.JL.ASDW11INT.033** User Account Control Virtualize File And Registry Write Failures To Per User Locations is set to Enabled
+- **MP.JL.ASDW11INT.034** Use a common set of exploit protection settings is set to Enabled: <organisation defined>
+- **MP.JL.ASDW11INT.035** Disallow Exploit Protection Override is set to (Enable) Local users cannot make changes in the exploit protection settings area.
+- **MP.JL.ASDW11INT.036** Turn off Data Execution Prevention for Explorer is set to Disabled
+- **MP.JL.ASDW11INT.037** Enable Structured Exception Handling Overwrite Protection (SEHOP) is set to Enabled
+- **MP.JL.ASDW11INT.038** Accounts Enable Administrator Account Status is set to Enable
+- **MP.JL.ASDW11INT.039** Backup Directory is set to Backup the password to Microsoft Entra ID or Active Directory
+- **MP.JL.ASDW11INT.040** Enable password encryption is set to Enabled
+- **MP.JL.ASDW11INT.041** Name of administrator account to manage is set to Disabled
+- **MP.JL.ASDW11INT.042** Password Complexity is set to Large letters + small letters
+- **MP.JL.ASDW11INT.043** Password Length is at least 30
+- **MP.JL.ASDW11INT.044** Password Age Days is at most 365
+- **MP.JL.ASDW11INT.045** Apply UAC restrictions to local accounts on network logons is set to Enabled
+- **MP.JL.ASDW11INT.046** Expiration is set to 365
+- **MP.JL.ASDW11INT.047** Minimum PIN Length is at least 6
+- **MP.JL.ASDW11INT.048** Facial Features Use Enhanced Anti Spoofing is set to true
+- **MP.JL.ASDW11INT.049** Require Security Device is set to true
+- **MP.JL.ASDW11INT.050** Restrict use of TPM 1.2 is set to Enabled
+- **MP.JL.ASDW11INT.051** Allow Use of Biometrics is set to True
+- **MP.JL.ASDW11INT.052** Use Windows Hello For Business (Device) is set to true
+- **MP.JL.ASDW11INT.053** Allow Auto Update is set to Auto install and restart at a specified time. The IT specifies the installation day and time. If no day and time are specified, the default is 3 AM daily. Automatic installation happens at this time and device restart happens after a 15-minute countdown. If the user is logged in when Windows is ready to restart, the user can interrupt the 15-minute countdown to delay the restart.
+- **MP.JL.ASDW11INT.054** Scheduled Install Day is set to Every day
+- **MP.JL.ASDW11INT.055** Configure Automatic Updates: Scheduled install time is set to <organisation defined>
+- **MP.JL.ASDW11INT.056** Allow MU Update Service is set to Allowed. Accepts updates received through Microsoft Update.
+- **MP.JL.ASDW11INT.057** Block "Pause Updates" ability is set to Block
+- **MP.JL.ASDW11INT.058** Set Disable UXWU Access is set to Disabled
+- **MP.JL.ASDW11INT.059** Specify intranet Microsoft update service location is set to Enabled: <server:port>
+- **MP.JL.ASDW11INT.060** Measured Boot is set to Used on workstations that support it
+- **MP.JL.ASDW11INT.061** Secure Boot is set to Enabled in the UEFI
+- **MP.JL.ASDW11INT.062** Account Lockout Policy sets AccountLockoutDuration to 0
+- **MP.JL.ASDW11INT.063** Account Lockout Policy sets AccountLockoutThreshold to 5
+- **MP.JL.ASDW11INT.064** Allow Administrator Lockout is set to 1
+- **MP.JL.ASDW11INT.065** Account Lockout Policy sets ResetAccountLockoutCounterAfter to 15
+- **MP.JL.ASDW11INT.066** Enable Insecure Guest Logons is set to Disabled
+- **MP.JL.ASDW11INT.067** Network Access Allow Anonymous SID Or Name Translation is set to Disable
+- **MP.JL.ASDW11INT.068** Network Access Do Not Allow Anonymous Enumeration Of SAM Accounts is set to Enabled
+- **MP.JL.ASDW11INT.069** Network Access Do Not Allow Anonymous Enumeration Of Sam Accounts And Shares is set to Enabled
+- **MP.JL.ASDW11INT.070** Network Access Let Everyone Permissions Apply To Anonymous Users is set to 0
+- **MP.JL.ASDW11INT.071** Network Access Restrict Anonymous Access To Named Pipes And Shares is set to Enable
+- **MP.JL.ASDW11INT.072** Network Security Allow Local System NULL Session Fallback is set to 0
+- **MP.JL.ASDW11INT.073** PUA Protection is set to PUA Protection on. Detected items are blocked. They will show in history along with other threats.
+- **MP.JL.ASDW11INT.074** Configure local administrator merge behavior for lists is set to Disabled
+- **MP.JL.ASDW11INT.075** Hide Exclusions From Local Admins is set to If you enable this setting, local admins will no longer be able to see the exclusion list in Windows Security App or via PowerShell.
+- **MP.JL.ASDW11INT.076** Turn off Microsoft Defender Antivirus is set to Disabled
+- **MP.JL.ASDW11INT.077** Turn off routine remediation is set to Disabled
+- **MP.JL.ASDW11INT.078** Configure local setting override for reporting to Microsoft MAPS is set to Disabled
+- **MP.JL.ASDW11INT.079** Configure the 'Block at First Sight' feature is set to Enabled
+- **MP.JL.ASDW11INT.080** Join Microsoft MAPS: Join Microsoft MAPS is set to Enabled: Advanced MAPS
+- **MP.JL.ASDW11INT.081** Submit Samples Consent is set to Send all samples automatically.
+- **MP.JL.ASDW11INT.082** Cloud Extended Timeout is set to 50
+- **MP.JL.ASDW11INT.083** Enable file hash computation feature is set to Enabled
+- **MP.JL.ASDW11INT.084** Cloud Block Level is set to High or High Plus
+- **MP.JL.ASDW11INT.085** Configure removal of items from Quarantine folder is set to Disabled
+- **MP.JL.ASDW11INT.086** Monitor file and program activity on your computer is set to Enabled
+- **MP.JL.ASDW11INT.087** Scan all downloaded files and attachments is set to Enabled
+- **MP.JL.ASDW11INT.088** Turn off real-time protection is set to Disabled
+- **MP.JL.ASDW11INT.089** Turn on behavior monitoring is set to Enabled
+- **MP.JL.ASDW11INT.090** Turn on process scanning whenever real-time protection is enabled is set to Enabled
+- **MP.JL.ASDW11INT.091** Allow Script Scanning is set to Allowed.
+- **MP.JL.ASDW11INT.092** Allow users to pause scan is set to Disabled
+- **MP.JL.ASDW11INT.093** Check For Signatures Before Running Scan is set to Enabled
+- **MP.JL.ASDW11INT.094** Scan archive files is set to Enabled
+- **MP.JL.ASDW11INT.095** Scan packed executables is set to Enabled
+- **MP.JL.ASDW11INT.096** Scan removable drives is set to Enabled
+- **MP.JL.ASDW11INT.097** Turn on e-mail scanning is set to Enabled
+- **MP.JL.ASDW11INT.098** Turn on heuristics is set to Enabled
+- **MP.JL.ASDW11INT.099** Do not preserve zone information in file attachments (User) is set to Disabled
+- **MP.JL.ASDW11INT.100** Hide mechanisms to remove zone information (User) is set to Enabled
+- **MP.JL.ASDW11INT.101** Include command line in process creation events is set to Enabled
+- **MP.JL.ASDW11INT.102** Configure Windows NTP Client is set to Enabled: NtpServer <organisation defined>
+- **MP.JL.ASDW11INT.103** Specify the maximum log file size (KB): Maximum Log Size (KB) is set to Enabled: 65536
+- **MP.JL.ASDW11INT.104** Specify the maximum log file size (KB): Maximum Log Size (KB) is set to Enabled: 2097152
+- **MP.JL.ASDW11INT.105** Specify the maximum log file size (KB): Maximum Log Size (KB) is set to Enabled: 65536
+- **MP.JL.ASDW11INT.106** Manage Auditing And Security Log is set to BUILTIN\Administrators
+- **MP.JL.ASDW11INT.107** Account Management Audit Computer Account Management is set to Success+ Failure
+- **MP.JL.ASDW11INT.108** Account Management Audit Other Account Management Events is set to Success+ Failure
+- **MP.JL.ASDW11INT.109** Audit Security Group Management is set to Success+Failure
+- **MP.JL.ASDW11INT.110** Audit User Account Management is set to Success+Failure
+- **MP.JL.ASDW11INT.111** Detailed Tracking Audit Process Creation is set to Success
+- **MP.JL.ASDW11INT.112** Detailed Tracking Audit Process Termination is set to Success
+- **MP.JL.ASDW11INT.113** Account Logon Logoff Audit Account Lockout is set to Failure
+- **MP.JL.ASDW11INT.114** Account Logon Logoff Audit Group Membership is set to Success
+- **MP.JL.ASDW11INT.115** Account Logon Logoff Audit Logoff is set to Success
+- **MP.JL.ASDW11INT.116** Account Logon Logoff Audit Logon is set to Success+ Failure
+- **MP.JL.ASDW11INT.117** Audit Other Logon Logoff Events is set to Success+Failure
+- **MP.JL.ASDW11INT.118** Audit Special Logon is set to Success+Failure
+- **MP.JL.ASDW11INT.119** Audit File Share Access is set to Success+Failure
+- **MP.JL.ASDW11INT.120** Object Access Audit File System is set to Success+ Failure
+- **MP.JL.ASDW11INT.121** Object Access Audit Kernel Object is set to Success+ Failure
+- **MP.JL.ASDW11INT.122** Object Access Audit Other Object Access Events is set to Success+ Failure
+- **MP.JL.ASDW11INT.123** Object Access Audit Registry is set to Success+ Failure
+- **MP.JL.ASDW11INT.124** Audit Changes to Audit Policy is set to Success+Failure
+- **MP.JL.ASDW11INT.125** Policy Change Audit Other Policy Change Events is set to Success+ Failure
+- **MP.JL.ASDW11INT.126** System Audit System Integrity is set to Success+ Failure
+- **MP.JL.ASDW11INT.127** Audit Force Audit Policy Subcategory Settings To Override Audit Policy Category Settings is set to 1
+- **MP.JL.ASDW11INT.128** Change System Time is set to BUILTIN\Administrators, NT AUTHORITY\LOCAL SERVICE
+- **MP.JL.ASDW11INT.129** Disallow Autoplay for non-volume devices is set to Enabled
+- **MP.JL.ASDW11INT.130** Set the default behavior for AutoRun: Default AutoRun Behavior is set to Enabled: Do not execute any autorun commands
+- **MP.JL.ASDW11INT.131** Turn off Autoplay: Turn off Autoplay on is set to Enabled: All drives
+- **MP.JL.ASDW11INT.132** Prohibit use of Internet Connection Sharing on your DNS domain network is set to Enabled
+- **MP.JL.ASDW11INT.133** Prohibit connection to non-domain networks when connected to domain authenticated network is set to Enabled
+- **MP.JL.ASDW11INT.134** Minimize the number of simultaneous connections to the Internet or a Windows Domain: Minimize Policy Options is set to Enabled: 3 = Prevent Wi-Fi when on Ethernet
+- **MP.JL.ASDW11INT.135** Accounts Enable Guest Account Status is set to Disable
+- **MP.JL.ASDW11INT.136** Remove CD Burning features (User) is set to Enabled
+- **MP.JL.ASDW11INT.137** Prevent access to the command prompt (User): Disable the command prompt script processing also? (User) is set to Enabled: Yes
+- **MP.JL.ASDW11INT.138** Prevent installation of devices that match any of these device IDs: Also apply to matching devices that are already installed., Prevented device IDs is set to Enabled: True, PCI\CC_0C0010, PCI\CC_0C0A
+- **MP.JL.ASDW11INT.139** Prevent installation of devices using drivers that match these device setup classes: Also apply to matching devices that are already installed., Prevented Classes is set to Enabled: True, {d48179be-ec20-11d1-b6b8-00c04fa372a7}
+- **MP.JL.ASDW11INT.140** Device Enumeration Policy is set to Block all (Most restrictive)
+- **MP.JL.ASDW11INT.141** Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later): Select the encryption method for operating system drives, Select the encryption method for fixed data drives, Select the encryption method for removable data drives is set to Enabled: XTS-AES 128-bit (default), XTS-AES 128-bit (default), XTS-AES 128-bit
+- **MP.JL.ASDW11INT.142** Disable new DMA devices when this computer is locked is set to Enabled
+- **MP.JL.ASDW11INT.143** Prevent memory overwrite on restart is set to Disabled
+- **MP.JL.ASDW11INT.144** Choose how BitLocker-protected fixed drives can be recovered: Configure user storage of BitLocker recovery information, FDVRecoveryKeyUsageDropDown_Name, Allow data recovery agent, Omit recovery options from the BitLocker setup wizard, Save BitLocker recovery information to AD DS for fixed data drives, Do not enable BitLocker until recovery information is stored to AD DS for fixed data drives, Configure storage of BitLocker recovery information to AD DS is set to Enabled: Allow 48-digit recovery password, Allow 256-bit recovery key, True, True, True, True, Backup recovery passwords and key packages
+- **MP.JL.ASDW11INT.145** Configure use of passwords for fixed data drives is set to Enabled: require password, require complexity, minimum length 15
+- **MP.JL.ASDW11INT.146** Deny write access to fixed drives not protected by BitLocker is set to Enabled
+- **MP.JL.ASDW11INT.147** Enforce drive encryption type on fixed data drives: Select the encryption type is set to Enabled: Full encryption
+- **MP.JL.ASDW11INT.148** Allow devices compliant with InstantGo or HSTI to opt out of pre-boot PIN is set to Disabled
+- **MP.JL.ASDW11INT.149** Allow enhanced PINs for startup is set to Enabled
+- **MP.JL.ASDW11INT.150** Allow network unlock at startup is set to Enabled
+- **MP.JL.ASDW11INT.151** Allow Secure Boot for integrity validation is set to Enabled
+- **MP.JL.ASDW11INT.152** Choose how BitLocker-protected operating system drives can be recovered: Allow data recovery agent, Configure user storage of BitLocker recovery information, OSRecoveryKeyUsageDropDown_Name, Omit recovery options from the BitLocker setup wizard, Save BitLocker recovery information to AD DS for operating system drives, Do not enable BitLocker until recovery information is stored to AD DS for operating system drives, Configure storage of BitLocker recovery information to AD DS is set to Enabled: True, Allow 48-digit recovery password, Allow 256-bit recovery key, True, True, True, Store recovery passwords and key packages
+- **MP.JL.ASDW11INT.153** Configure minimum PIN length for startup: Minimum characters is set to Enabled: 15
+- **MP.JL.ASDW11INT.154** Configure use of passwords for operating system drives is set to Enabled: require complexity, minimum length 15
+- **MP.JL.ASDW11INT.155** Disallow standard users from changing the PIN or password is set to Disabled
+- **MP.JL.ASDW11INT.156** Enforce drive encryption type on operating system drives: Select the encryption type is set to Enabled: Full encryption
+- **MP.JL.ASDW11INT.157** Require additional authentication at startup: Configure TPM startup key, Configure TPM startup PIN, Configure TPM startup key and PIN, Configure TPM startup is set to Enabled: Allow startup key with TPM, Allow startup PIN with TPM, Allow startup key and PIN with TPM, Do not allow TPM
+- **MP.JL.ASDW11INT.158** Reset platform validation data after BitLocker recovery is set to Enabled
+- **MP.JL.ASDW11INT.159** Choose how BitLocker-protected removable drives can be recovered is set to Enabled
+- **MP.JL.ASDW11INT.160** Configure use of passwords for removable data drives is set to Enabled: require password, require complexity, minimum length 15
+- **MP.JL.ASDW11INT.161** Control use of BitLocker on removable drives: Allow users to apply BitLocker protection on removable data drives is set to Enabled: True
+- **MP.JL.ASDW11INT.162** Deny write access to removable drives not protected by BitLocker is set to Enabled
+- **MP.JL.ASDW11INT.163** Enforce drive encryption type on removable data drives: Select the encryption type is set to Enabled: Full encryption
+- **MP.JL.ASDW11INT.164** Interactive Logon Machine Account Lockout Threshold is set to 10
+- **MP.JL.ASDW11INT.165** All Removable Storage classes: Deny all access is set to Enabled
+- **MP.JL.ASDW11INT.166** CD and DVD: Deny execute access is set to Enabled
+- **MP.JL.ASDW11INT.167** CD and DVD: Deny read access is set to Disabled
+- **MP.JL.ASDW11INT.168** CD and DVD: Deny write access is set to Enabled
+- **MP.JL.ASDW11INT.169** Removable Disks: Deny execute access is set to Enabled
+- **MP.JL.ASDW11INT.170** Removable Disks: Deny read access is set to Disabled
+- **MP.JL.ASDW11INT.171** Removable Disk Deny Write Access is set to Enabled
+- **MP.JL.ASDW11INT.172** Tape Drives: Deny execute access is set to Enabled
+- **MP.JL.ASDW11INT.173** Tape Drives: Deny read access is set to Disabled
+- **MP.JL.ASDW11INT.174** Tape Drives: Deny write access is set to Enabled
+- **MP.JL.ASDW11INT.175** WPD Devices: Deny read access is set to Disabled
+- **MP.JL.ASDW11INT.176** WPD Devices: Deny write access is set to Enabled
+- **MP.JL.ASDW11INT.177** Prevent users from sharing files within their profile. (User) is set to Enabled
+- **MP.JL.ASDW11INT.178** Hardened UNC Paths: Name, Value is set to Enabled: RequireMutualAuthentication=1,RequireIntegrity=1, \\*\NETLOGON, \\*\SYSVOL
+- **MP.JL.ASDW11INT.179** Configure registry policy processing: Do not apply during periodic background processing, Process even if the Group Policy objects have not changed is set to Enabled: False, True
+- **MP.JL.ASDW11INT.180** Configure security policy processing: Do not apply during periodic background processing, Process even if the Group Policy objects have not changed is set to Enabled: False, True
+- **MP.JL.ASDW11INT.181** Configure Windows Defender SmartScreen: Pick one of the following settings is set to Enabled: Warn and prevent bypass
+- **MP.JL.ASDW11INT.182** Prevent Override For Files In Shell is set to Enabled
+- **MP.JL.ASDW11INT.183** MSI Allow User Control Over Install is set to Disabled
+- **MP.JL.ASDW11INT.184** MSI Always Install With Elevated Privileges is set to Disabled
+- **MP.JL.ASDW11INT.185** MSI Always Install With Elevated Privileges (User) is set to Disabled
+- **MP.JL.ASDW11INT.186** Do not process the legacy run list is set to Enabled
+- **MP.JL.ASDW11INT.187** Do not process the run once list is set to Enabled
+- **MP.JL.ASDW11INT.188** Run these programs at user logon is set to Disabled
+- **MP.JL.ASDW11INT.189** Allow Microsoft accounts to be optional is set to Enabled
+- **MP.JL.ASDW11INT.190** Block all consumer Microsoft account user authentication is set to Enabled
+- **MP.JL.ASDW11INT.191** Disable One Drive File Sync is set to Sync disabled.
+- **MP.JL.ASDW11INT.192** MSS: (DisableIPSourceRouting IPv6) IP source routing protection level (protects against packet spoofing): DisableIPSourceRoutingIPv6 is set to Enabled: Highest protection, source routing is completely disabled
+- **MP.JL.ASDW11INT.193** MSS: (DisableIPSourceRouting) IP source routing protection level (protects against packet spoofing): DisableIPSourceRouting is set to Enabled: Highest protection, source routing is completely disabled
+- **MP.JL.ASDW11INT.194** MSS: (EnableICMPRedirect) Allow ICMP redirects to override OSPF generated routes is set to Disabled
+- **MP.JL.ASDW11INT.195** NetBIOS over TCP/IP is set to Disabled on every network interface
+- **MP.JL.ASDW11INT.196** Network security: Configure encryption types allowed for Kerberos is set to AES128_HMAC_SHA1, AES256_HMAC_SHA1
+- **MP.JL.ASDW11INT.197** Network Security LAN Manager Authentication Level is set to Send LM and NTLMv2 responses only. Refuse LM and NTLM
+- **MP.JL.ASDW11INT.198** Network Security Minimum Session Security For NTLMSSP Based Clients is set to Require NTLM and 128-bit encryption
+- **MP.JL.ASDW11INT.199** Network Security Minimum Session Security For NTLMSSP Based Servers is set to Require NTLM and 128-bit encryption
+- **MP.JL.ASDW11INT.200** Network Security Do Not Store LAN Manager Hash Value On Next Password Change is set to Enable
+- **MP.JL.ASDW11INT.201** Turn off picture password sign-in is set to Enabled
+- **MP.JL.ASDW11INT.202** Turn on convenience PIN sign-in is set to Disabled
+- **MP.JL.ASDW11INT.203** Maximum Password Age is set to 0
+- **MP.JL.ASDW11INT.204** Minimum Password Length is at least 15
+- **MP.JL.ASDW11INT.205** Relax Minimum Password Length Limits is set to Enabled
+- **MP.JL.ASDW11INT.206** Password Complexity is set to 0
+- **MP.JL.ASDW11INT.207** Clear Text Password is set to 0
+- **MP.JL.ASDW11INT.208** Accounts Limit Local Account Use Of Blank Passwords To Console Logon Only is set to Enabled
+- **MP.JL.ASDW11INT.209** Allow standby states (S1-S3) when sleeping (on battery) is set to Disabled
+- **MP.JL.ASDW11INT.210** Allow standby states (S1-S3) when sleeping (plugged in) is set to Disabled
+- **MP.JL.ASDW11INT.211** Require a password when a computer wakes (on battery) is set to Enabled
+- **MP.JL.ASDW11INT.212** Require a password when a computer wakes (plugged in) is set to Enabled
+- **MP.JL.ASDW11INT.213** Specify the system hibernate timeout (on battery): System Hibernate Timeout (seconds) is set to Enabled: 0
+- **MP.JL.ASDW11INT.214** Specify the system hibernate timeout (plugged in): System Hibernate Timeout (seconds) is set to Enabled: 0
+- **MP.JL.ASDW11INT.215** Specify the system sleep timeout (on battery): System Sleep Timeout (seconds) is set to Enabled: 0
+- **MP.JL.ASDW11INT.216** Specify the system sleep timeout (plugged in): System Sleep Timeout (seconds) is set to Enabled: 0
+- **MP.JL.ASDW11INT.217** Unattended Sleep Timeout On Battery is set to 0
+- **MP.JL.ASDW11INT.218** Unattended Sleep Timeout Plugged In is set to 0
+- **MP.JL.ASDW11INT.219** Turn Off Hybrid Sleep On Battery is set to Enabled (hybrid sleep turned off)
+- **MP.JL.ASDW11INT.220** Turn Off Hybrid Sleep Plugged In is set to Enabled (hybrid sleep turned off)
+- **MP.JL.ASDW11INT.221** Show hibernate in the power options menu is set to Disabled
+- **MP.JL.ASDW11INT.222** Show sleep in the power options menu is set to Disabled
+- **MP.JL.ASDW11INT.223** Turn on Module Logging: Module Names is set to Enabled: *
+- **MP.JL.ASDW11INT.224** Turn on PowerShell Script Block Logging is set to Enabled
+- **MP.JL.ASDW11INT.225** Turn on PowerShell Transcription is set to Enabled: Transcript output directory <organisation defined>
+- **MP.JL.ASDW11INT.226** Turn on Script Execution: Execution Policy is set to Enabled: Allow only signed scripts
+- **MP.JL.ASDW11INT.227** Configure RPC packet level privacy setting for incoming connections is set to Enabled
+- **MP.JL.ASDW11INT.228** Configure Redirection Guard: Redirection Guard Options is set to Enabled: Redirection Guard Enabled
+- **MP.JL.ASDW11INT.229** Configure RPC connection settings: Protocol to use for outgoing RPC connections, Use authentication for outgoing RPC connections is set to Enabled: RPC over TCP, Default
+- **MP.JL.ASDW11INT.230** Configure RPC listener settings: Protocols to allow for incoming RPC connections, Authentication protocol to use for incoming RPC connections is set to Enabled: RPC over TCP, Negotiate
+- **MP.JL.ASDW11INT.231** Configure RPC over TCP port: RPC over TCP port is set to Enabled: 0
+- **MP.JL.ASDW11INT.232** Limits print driver installation to Administrators is set to Enabled
+- **MP.JL.ASDW11INT.233** Manage Print Driver signature validation: Select the driver signature mechanism for this computer is set to Enabled: Allow all validly signed drivers
+- **MP.JL.ASDW11INT.234** Manage processing of Queue-specific files: Manage processing of Queue-Specific files is set to Enabled: Limit Queue-specific files to Color profiles
+- **MP.JL.ASDW11INT.235** Turn off downloading of print drivers over HTTP is set to Enabled
+- **MP.JL.ASDW11INT.236** Prevent access to registry editing tools (User): Disable regedit from running silently? (User) is set to Enabled: Yes
+- **MP.JL.ASDW11INT.237** Configure Offer Remote Assistance is set to Disabled
+- **MP.JL.ASDW11INT.238** Configure Solicited Remote Assistance is set to Disabled
+- **MP.JL.ASDW11INT.239** Encryption Oracle Remediation: Protection Level is set to Enabled: Force Updated Clients
+- **MP.JL.ASDW11INT.240** Remote host allows delegation of non-exportable credentials is set to Enabled
+- **MP.JL.ASDW11INT.241** Configure server authentication for client: Authentication setting is set to Enabled: Do not connect if authentication fails
+- **MP.JL.ASDW11INT.242** Do not allow passwords to be saved is set to Enabled
+- **MP.JL.ASDW11INT.243** Allow users to connect remotely by using Remote Desktop Services is set to Enabled
+- **MP.JL.ASDW11INT.244** Do not allow Clipboard redirection is set to Enabled
+- **MP.JL.ASDW11INT.245** Do not allow drive redirection is set to Enabled
+- **MP.JL.ASDW11INT.246** Always prompt for password upon connection is set to Enabled
+- **MP.JL.ASDW11INT.247** Require secure RPC communication is set to Enabled
+- **MP.JL.ASDW11INT.248** Require use of specific security layer for remote (RDP) connections: Security Layer is set to Enabled: SSL
+- **MP.JL.ASDW11INT.249** Require user authentication for remote connections by using Network Level Authentication is set to Enabled
+- **MP.JL.ASDW11INT.250** Set client connection encryption level: Encryption Level is set to Enabled: High Level
+- **MP.JL.ASDW11INT.251** Allow log on through Remote Desktop Services is set to Remote Desktop Users
+- **MP.JL.ASDW11INT.252** Deny Remote Desktop Services Log On includes BUILTIN\Administrators, NT AUTHORITY\Local account
+- **MP.JL.ASDW11INT.253** Restrict Unauthenticated RPC clients: RPC Runtime Unauthenticated Client Restriction to Apply is set to Enabled: Authenticated
+- **MP.JL.ASDW11INT.254** Turn off Inventory Collector is set to Enabled
+- **MP.JL.ASDW11INT.255** Allow Telemetry is set to Security
+- **MP.JL.ASDW11INT.256** Configure Corporate Windows Error Reporting is set to Enabled: server and port <organisation defined>, Connect using SSL
+- **MP.JL.ASDW11INT.257** SafeModeBlockNonAdmins is set to REG_DWORD 1
+- **MP.JL.ASDW11INT.258** Domain Member Digitally Encrypt Or Sign Secure Channel Data Always is set to 1
+- **MP.JL.ASDW11INT.259** Domain Member Digitally Encrypt Secure Channel Data When Possible is set to 1
+- **MP.JL.ASDW11INT.260** Domain Member Digitally Sign Secure Channel Data When Possible is set to 1
+- **MP.JL.ASDW11INT.261** Domain Member Require Strong Session Key is set to 1
+- **MP.JL.ASDW11INT.262** Turn off multicast name resolution is set to Enabled
+- **MP.JL.ASDW11INT.263** Allow Auto Connect To Wi Fi Sense Hotspots is set to Block
+- **MP.JL.ASDW11INT.264** Allow Windows Consumer Features is set to Block
+- **MP.JL.ASDW11INT.265** Turn off heap termination on corruption is set to Disabled
+- **MP.JL.ASDW11INT.266** Turn off shell protocol protected mode is set to Disabled
+- **MP.JL.ASDW11INT.267** Prevent downloading of enclosures is set to Enabled
+- **MP.JL.ASDW11INT.268** Allow Indexing Encrypted Stores Or Items is set to Block
+- **MP.JL.ASDW11INT.269** Allow Game DVR is set to Block
+- **MP.JL.ASDW11INT.270** Domain Member Disable Machine Account Password Changes is set to 0
+- **MP.JL.ASDW11INT.271** Domain Member Maximum Machine Account Password Age is set to 30
+- **MP.JL.ASDW11INT.272** Network Security Allow PKU2U Authentication Requests is set to Block (on-premises AD) or Allow (hybrid and Microsoft Entra ID)
+- **MP.JL.ASDW11INT.273** Network Security LDAP Client Signing Requirements is set to 1
+- **MP.JL.ASDW11INT.274** System Objects Strengthen Default Permissions Of Internal System Objects is set to 1
+- **MP.JL.ASDW11INT.275** Configure SMB v1 client driver: Configure MrxSmb10 driver is set to Enabled: Disable driver (recommended)
+- **MP.JL.ASDW11INT.276** Configure SMB v1 server is set to Disabled
+- **MP.JL.ASDW11INT.277** Microsoft Network Client Digitally Sign Communications Always is set to Enable
+- **MP.JL.ASDW11INT.278** Microsoft Network Client Send Unencrypted Password To Third Party SMB Servers is set to Disable
+- **MP.JL.ASDW11INT.279** Microsoft Network Server Digitally Sign Communications Always is set to Enable
+- **MP.JL.ASDW11INT.280** Prevent enabling lock screen camera is set to Enabled
+- **MP.JL.ASDW11INT.281** Prevent enabling lock screen slide show is set to Enabled
+- **MP.JL.ASDW11INT.282** Turn off app notifications on the lock screen is set to Enabled
+- **MP.JL.ASDW11INT.283** Let Apps Activate With Voice Above Lock is set to Force deny. Windows apps cannot be activated by voice while the screen is locked, and users cannot change it.
+- **MP.JL.ASDW11INT.284** Allow Windows Ink Workspace is set to ink workspace is enabled (feature is turned on), but the user cannot access it above the lock screen.
+- **MP.JL.ASDW11INT.285** Interactive Logon Machine Inactivity Limit is set to 900 seconds or fewer, but not 0
+- **MP.JL.ASDW11INT.286** Enable screen saver (User) is set to Enabled
+- **MP.JL.ASDW11INT.287** Password protect the screen saver (User) is set to Enabled
+- **MP.JL.ASDW11INT.288** Screen saver timeout (User): Seconds: (User) is set to Enabled: 900 or fewer, but not 0
+- **MP.JL.ASDW11INT.289** Turn off toast notifications on the lock screen (User) is set to Enabled
+- **MP.JL.ASDW11INT.290** Allow Third Party Suggestions In Windows Spotlight (User) is set to Block
+- **MP.JL.ASDW11INT.291** Do not allow Sound Recorder to run is set to Enabled
+- **MP.JL.ASDW11INT.292** Backup Files And Directories is set to BUILTIN\Administrators
+- **MP.JL.ASDW11INT.293** Restore Files And Directories is set to BUILTIN\Administrators
+- **MP.JL.ASDW11INT.294** System Cryptography Force Strong Key Protection is set to 2
+- **MP.JL.ASDW11INT.295** Allow Fips Algorithm Policy is set to Allow
+- **MP.JL.ASDW11INT.296** Access Credential Manager As Trusted Caller is set to No one (blank)
+- **MP.JL.ASDW11INT.297** Access From Network is set to BUILTIN\Remote Desktop Users
+- **MP.JL.ASDW11INT.298** Act As Part Of The Operating System is set to No one (blank)
+- **MP.JL.ASDW11INT.299** Allow Local Log On is set to BUILTIN\Users
+- **MP.JL.ASDW11INT.300** Create Page File is set to BUILTIN\Administrators
+- **MP.JL.ASDW11INT.301** Create Token is set to No one (blank)
+- **MP.JL.ASDW11INT.302** Create Global Objects is set to NT AUTHORITY\SERVICE, NT AUTHORITY\NETWORK SERVICE, NT AUTHORITY\LOCAL SERVICE, BUILTIN\Administrators
+- **MP.JL.ASDW11INT.303** Create Permanent Shared Objects is set to No one (blank)
+- **MP.JL.ASDW11INT.304** Debug Programs is set to BUILTIN\Administrators
+- **MP.JL.ASDW11INT.305** Deny Access From Network includes BUILTIN\Administrators, NT AUTHORITY\Local account
+- **MP.JL.ASDW11INT.306** Deny Log On As Batch Job includes BUILTIN\Administrators
+- **MP.JL.ASDW11INT.307** Deny Local Log On includes BUILTIN\Administrators
+- **MP.JL.ASDW11INT.308** Deny Log On As Service includes BUILTIN\Administrators
+- **MP.JL.ASDW11INT.309** Enable Delegation is set to No one (blank)
+- **MP.JL.ASDW11INT.310** Remote Shutdown is set to BUILTIN\Administrators
+- **MP.JL.ASDW11INT.311** Impersonate Client is set to NT AUTHORITY\SERVICE, NT AUTHORITY\NETWORK SERVICE, NT AUTHORITY\LOCAL SERVICE, BUILTIN\Administrators
+- **MP.JL.ASDW11INT.312** Load Unload Device Drivers is set to BUILTIN\Administrators
+- **MP.JL.ASDW11INT.313** Lock Memory is set to No one (blank)
+- **MP.JL.ASDW11INT.314** Modify Firmware Environment is set to BUILTIN\Administrators
+- **MP.JL.ASDW11INT.315** Manage Volume is set to BUILTIN\Administrators
+- **MP.JL.ASDW11INT.316** Profile Single Process is set to BUILTIN\Administrators
+- **MP.JL.ASDW11INT.317** Take Ownership is set to BUILTIN\Administrators
+- **MP.JL.ASDW11INT.318** hosts file entry 255.255.255.255 wpad is set to Present
+- **MP.JL.ASDW11INT.319** Turn Off Copilot in Windows (User) is set to Disable Copilot
+- **MP.JL.ASDW11INT.320** Allow Basic authentication is set to Disabled
+- **MP.JL.ASDW11INT.321** Allow unencrypted traffic is set to Disabled
+- **MP.JL.ASDW11INT.322** Disallow Digest authentication is set to Enabled
+- **MP.JL.ASDW11INT.323** Allow Basic authentication is set to Disabled
+- **MP.JL.ASDW11INT.324** Allow unencrypted traffic is set to Disabled
+- **MP.JL.ASDW11INT.325** Disallow WinRM from storing RunAs credentials is set to Enabled
+- **MP.JL.ASDW11INT.326** Allow Remote Shell Access is set to Disabled
+- **MP.JL.ASDW11INT.327** Do Not Use Web Results is set to Not allowed. Queries won't be performed on the web and web results won't be displayed when a user performs a query in Search.
+- **MP.JL.ASDW11INT.328** HideFileExt is set to REG_DWORD 0
+- **MP.JL.ASDW11INT.329** Remove Security tab (User) is set to Enabled
+- **MP.JL.ASDW11INT.330** Allow Location is set to Force Location Off. All Location Privacy settings are toggled off and grayed out. Users cannot change the settings, and no apps are allowed access to the Location service, including Cortana and Search.
+- **MP.JL.ASDW11INT.331** Turn off location scripting is set to Enabled
+- **MP.JL.ASDW11INT.332** Turn off Windows Location Provider is set to Enabled
+- **MP.JL.ASDW11INT.333** Turn off access to the Store is set to Enabled
+- **MP.JL.ASDW11INT.334** Turn off the Store application is set to Enabled
+- **MP.JL.ASDW11INT.335** Determine if interactive users can generate Resultant Set of Policy data (User) is set to Enabled
+- **MP.JL.ASDW11INT.336** Network Access Restrict Clients Allowed To Make Remote Calls To SAM is set to O:BAG:BAD:(A;;RC;;;BA)
+
 ## cis-defender-intune-l1 0.2.2
 
 - Feature is now the Intune feature (Device configuration, Device compliance, Tenant administration), as on Maester's Intune page, instead of the benchmark name. Pick the benchmark by its Control prefix or tags, not with -Feature.

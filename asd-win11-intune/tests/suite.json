@@ -1,0 +1,14 @@
+{
+  "Id": "JL.ASDW11INT",
+  "Name": "ASD Blueprint for Secure Cloud - Windows Hardening",
+  "Source": "Custom",
+  "Tags": [
+    "ASD-Windows"
+  ],
+  "RequiresMaester": "3.0",
+  "Frameworks": [
+    {
+      "Key": "asd-win11int"
+    }
+  ]
+}
