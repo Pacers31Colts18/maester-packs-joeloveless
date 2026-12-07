@@ -1,0 +1,39 @@
+{
+  "$schema": "https://maester.dev/schemas/maester-pack-1.0.json",
+  "Id": "pacers31colts18.ncsc-win11-intune",
+  "Guid": "d2b8b72a-e120-48e4-a7df-0be28a337b00",
+  "Name": "NCSC Device Security Guidance - Windows",
+  "Description": "Checks that Intune policies configure the recommendations of the NCSC Device Security Guidance - Windows 11 v2.1. One test per setting.",
+  "Version": "0.1.0",
+  "Publisher": "pacers31colts18",
+  "License": "MIT",
+  "Homepage": "https://github.com/Pacers31Colts18/maester-packs-joeloveless/tree/main/ncsc-win11-intune",
+  "Support": "https://github.com/Pacers31Colts18/maester-packs-joeloveless/issues",
+  "RequiresMaester": ">=3.0",
+  "Code": "JL.NCSCW11INT",
+  "Suites": [
+    "tests"
+  ],
+  "Helpers": [
+    "helpers"
+  ],
+  "Guide": "maester-pack.guide.json",
+  "Banner": "assets/banner.png",
+  "Uses": {
+    "Services": [
+      "Graph"
+    ],
+    "GraphScopes": [
+      "DeviceManagementConfiguration.Read.All",
+      "GroupMember.Read.All"
+    ],
+    "TenantWrites": [],
+    "Network": [],
+    "Modules": []
+  },
+  "Categories": [
+    "Intune",
+    "Devices",
+    "Windows"
+  ]
+}
