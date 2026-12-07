@@ -1,5 +1,245 @@
 # Changelog
 
+## ncsc-win11-intune 0.1.0
+
+First version.
+
+- **MP.JL.NCSCW11INT.001** Uppercase Letters is set to Allowed
+- **MP.JL.NCSCW11INT.002** Lowercase Letters is set to Allowed
+- **MP.JL.NCSCW11INT.003** Special Characters is set to Allows the use of special characters in PIN.
+- **MP.JL.NCSCW11INT.004** Credential Guard is set to (Enabled without lock) Turns on Credential Guard without UEFI lock.
+- **MP.JL.NCSCW11INT.005** Configuration settings format is set to Use built-in controls
+- **MP.JL.NCSCW11INT.006** Configuration settings format: Enable App Control for Business policy to trust Windows components and Store apps is set to Use built-in controls: Enforce
+- **MP.JL.NCSCW11INT.007** Configuration settings format: Select additional rules for trusting apps is set to Use built-in controls: Trust apps from managed installers
+- **MP.JL.NCSCW11INT.008** Block Adobe Reader from creating child processes is set to Block
+- **MP.JL.NCSCW11INT.009** Block execution of potentially obfuscated scripts is set to Block
+- **MP.JL.NCSCW11INT.010** Block Win32 API calls from Office macros is set to Block
+- **MP.JL.NCSCW11INT.011** Block credential stealing from the Windows local security authority subsystem is set to Block
+- **MP.JL.NCSCW11INT.012** Block executable files from running unless they meet a prevalence, age, or trusted list criterion is set to Block
+- **MP.JL.NCSCW11INT.013** Block JavaScript or VBScript from launching downloaded executable content is set to Block
+- **MP.JL.NCSCW11INT.014** Block Office communication application from creating child processes is set to Block
+- **MP.JL.NCSCW11INT.015** Block all Office applications from creating child processes is set to Block
+- **MP.JL.NCSCW11INT.016** Block untrusted and unsigned processes that run from USB is set to Block
+- **MP.JL.NCSCW11INT.017** Block process creations originating from PSExec and WMI commands is set to Block
+- **MP.JL.NCSCW11INT.018** Block persistence through WMI event subscription is set to Block
+- **MP.JL.NCSCW11INT.019** Block Office applications from creating executable content is set to Block
+- **MP.JL.NCSCW11INT.020** Block Office applications from injecting code into other processes is set to Block
+- **MP.JL.NCSCW11INT.021** Use advanced protection against ransomware is set to Block
+- **MP.JL.NCSCW11INT.022** Block executable content from email client and webmail is set to Block
+- **MP.JL.NCSCW11INT.023** Block abuse of exploited vulnerable signed drivers (Device) is set to Block
+- **MP.JL.NCSCW11INT.024** Enable Controlled Folder Access is set to Enabled
+- **MP.JL.NCSCW11INT.025** Require Device Encryption is set to Enabled
+- **MP.JL.NCSCW11INT.026** Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later) is set to Enabled
+- **MP.JL.NCSCW11INT.027** Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later): Select the encryption method for fixed data drives is set to Enabled: XTS-AES 128-bit (default)
+- **MP.JL.NCSCW11INT.028** Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later): Select the encryption method for operating system drives is set to Enabled: XTS-AES 128-bit (default)
+- **MP.JL.NCSCW11INT.029** Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later): Select the encryption method for removable data drives is set to Enabled: AES-CBC 128-bit  (default)
+- **MP.JL.NCSCW11INT.030** Allow Warning For Other Disk Encryption is set to Disabled
+- **MP.JL.NCSCW11INT.031** Allow Warning For Other Disk Encryption: Allow Standard User Encryption is set to Disabled: Enabled
+- **MP.JL.NCSCW11INT.032** Configure Recovery Password Rotation is set to Refresh on for both Entra ID-joined and hybrid-joined devices
+- **MP.JL.NCSCW11INT.033** Require additional authentication at startup is set to Enabled
+- **MP.JL.NCSCW11INT.034** Require additional authentication at startup: Allow BitLocker without a compatible TPM (requires a password or a startup key on a USB flash drive) is set to Enabled: TRUE
+- **MP.JL.NCSCW11INT.035** Require additional authentication at startup: Configure TPM startup key and PIN is set to Enabled: Do not allow startup key and PIN with TPM
+- **MP.JL.NCSCW11INT.036** Require additional authentication at startup: Configure TPM startup key is set to Enabled: Do not allow startup key with TPM
+- **MP.JL.NCSCW11INT.037** Require additional authentication at startup: Configure TPM startup PIN is set to Enabled: Allow startup PIN with TPM
+- **MP.JL.NCSCW11INT.038** Require additional authentication at startup: Configure TPM startup is set to Enabled: Allow TPM
+- **MP.JL.NCSCW11INT.039** Configure minimum PIN length for startup is set to Enabled
+- **MP.JL.NCSCW11INT.040** Configure minimum PIN length for startup: Minimum characters is set to Enabled: 6
+- **MP.JL.NCSCW11INT.041** Choose how BitLocker-protected operating system drives can be recovered is set to Enabled
+- **MP.JL.NCSCW11INT.042** Choose how BitLocker-protected operating system drives can be recovered: OSRecoveryKeyUsageDropDown_Name is set to Enabled: Allow 256-bit recovery key
+- **MP.JL.NCSCW11INT.043** Choose how BitLocker-protected operating system drives can be recovered: Configure user storage of BitLocker recovery information is set to Enabled: Require 48-digit recovery password
+- **MP.JL.NCSCW11INT.044** Choose how BitLocker-protected operating system drives can be recovered: Allow data recovery agent is set to Enabled: TRUE
+- **MP.JL.NCSCW11INT.045** Choose how BitLocker-protected operating system drives can be recovered: Configure storage of BitLocker recovery information to AD DS is set to Enabled: Store recovery passwords and key packages
+- **MP.JL.NCSCW11INT.046** Choose how BitLocker-protected operating system drives can be recovered: Do not enable BitLocker until recovery information is stored to AD DS for operating system drives is set to Enabled: TRUE
+- **MP.JL.NCSCW11INT.047** Choose how BitLocker-protected operating system drives can be recovered: Omit recovery options from the BitLocker setup wizard is set to Enabled: TRUE
+- **MP.JL.NCSCW11INT.048** Choose how BitLocker-protected operating system drives can be recovered: Save BitLocker recovery information to AD DS for operating system drives is set to Enabled: TRUE
+- **MP.JL.NCSCW11INT.049** Deny write access to removable drives not protected by BitLocker is set to Enabled
+- **MP.JL.NCSCW11INT.050** Deny write access to removable drives not protected by BitLocker: Do not allow write access to devices configured in another organization is set to Enabled: TRUE
+- **MP.JL.NCSCW11INT.051** Enforce drive encryption type on operating system drives is set to Enabled
+- **MP.JL.NCSCW11INT.052** Enforce drive encryption type on operating system drives: Select the encryption type is set to Enabled: Allow user to choose (default)
+- **MP.JL.NCSCW11INT.053** Deny write access to fixed drives not protected by BitLocker is set to Enabled
+- **MP.JL.NCSCW11INT.054** Disable Local Admin Merge is set to Disable Local Admin Merge
+- **MP.JL.NCSCW11INT.055** Enable Network Protection is set to Enabled (block mode)
+- **MP.JL.NCSCW11INT.056** Allow Archive Scanning is set to Allowed. Scans the archive files.
+- **MP.JL.NCSCW11INT.057** Allow Behavior Monitoring is set to Allowed. Turns on real-time behavior monitoring.
+- **MP.JL.NCSCW11INT.058** Allow Cloud Protection is set to Allowed. Turns on Cloud Protection.
+- **MP.JL.NCSCW11INT.059** Allow Email Scanning is set to Allowed. Turns on email scanning.
+- **MP.JL.NCSCW11INT.060** Allow scanning of all downloaded files and attachments is set to Allowed.
+- **MP.JL.NCSCW11INT.061** [Deprecated] Allow Intrusion Prevention System is set to Allowed.
+- **MP.JL.NCSCW11INT.062** Allow On Access Protection is set to Allowed.
+- **MP.JL.NCSCW11INT.063** Allow Realtime Monitoring is set to Allowed. Turns on and runs the real-time monitoring service.
+- **MP.JL.NCSCW11INT.064** Allow Scanning Network Files is set to Allowed. Scans network files.
+- **MP.JL.NCSCW11INT.065** Allow Script Scanning is set to Allowed.
+- **MP.JL.NCSCW11INT.066** Check For Signatures Before Running Scan is set to Enabled
+- **MP.JL.NCSCW11INT.067** Cloud Block Level is set to High
+- **MP.JL.NCSCW11INT.068** Cloud Extended Timeout is set to 50
+- **MP.JL.NCSCW11INT.069** Days To Retain Cleaned Malware is set to 0
+- **MP.JL.NCSCW11INT.070** PUA Protection is set to PUA Protection on. Detected items are blocked. They will show in history along with other threats.
+- **MP.JL.NCSCW11INT.071** Scan Parameter is set to Full scan
+- **MP.JL.NCSCW11INT.072** Schedule Quick Scan Time is set to 1080
+- **MP.JL.NCSCW11INT.073** Schedule Scan Day is set to Saturday
+- **MP.JL.NCSCW11INT.074** Schedule Scan Time is set to 1080
+- **MP.JL.NCSCW11INT.075** Signature Update Interval is set to 1
+- **MP.JL.NCSCW11INT.076** Submit Samples Consent is set to Send safe samples automatically.
+- **MP.JL.NCSCW11INT.077** Remediation action for Low severity threats is set to Quarantine. Moves files to quarantine.
+- **MP.JL.NCSCW11INT.078** Remediation action for Moderate severity threats is set to Quarantine. Moves files to quarantine.
+- **MP.JL.NCSCW11INT.079** Remediation action for High severity threats is set to Quarantine. Moves files to quarantine.
+- **MP.JL.NCSCW11INT.080** Remediation action for Severe threats is set to Quarantine. Moves files to quarantine.
+- **MP.JL.NCSCW11INT.081** Turn on definition retirement is set to Enabled
+- **MP.JL.NCSCW11INT.082** Turn on protocol recognition is set to Enabled
+- **MP.JL.NCSCW11INT.083** Allow Smart Screen is set to Allow
+- **MP.JL.NCSCW11INT.084** Prevent Smart Screen Prompt Override is set to Enabled
+- **MP.JL.NCSCW11INT.085** Avg CPU Load Factor is set to 50
+- **MP.JL.NCSCW11INT.086** Excluded Paths is set to %ProgramFiles%\Microsoft\, %ProgramFiles%\Windows Defender Advanced Threat Protection\, %ProgramFiles%\Windows Defender\, %ProgramFiles(x86)%\Windows Defender\, %windir%\Security\Database\*.chk, %windir%\Security\Database\\.edb, windir%\Security\Database\*.jrs, %windir%\Security\Database\*.log, %windir%\Security\Database\*.sdb, %windir%\Security\Database\*.xml, %windir%\Security\Database\*.csv, %windir%\Security\Database\*.cmtx, %windir%\SoftwareDistribution\Datastore\Datastore.edb, %windir%\SoftwareDistribution\Datastore\Logs\edb*.jrs, %windir%\SoftwareDistribution\Datastore\\\\Logs\edb.chk, %windir%\SoftwareDistribution\Datastore\Logs\tmp.edb, %windir%\SoftwareDistribution\Datastore\Logs\res*.log, %windir%\SoftwareDistribution\Datastore\Logs\res*.jrs, %ProgramFiles(x86)%\Microsoft Intune Management Extension\Content\, %windir%\IMECache\
+- **MP.JL.NCSCW11INT.087** Excluded Processes is set to %windir%\System32\ApplicationFrameHost.exe, %windir%\System32\SearchIndexer.exe, %ProgramFiles%\Windows Defender\MSASCuiL.exe, %ProgramFiles%\Windows Defender\MSASCui.exe, %ProgramFiles%\Windows Defender\MpCmdRun.exe, %ProgramFiles%\Windows Defender\MsMpEng.exe, %ProgramFiles%\Windows Defender\NisSrv.exe, %windir%\System32\wlanext.exe, %windir%\System32\Lsalso.exe, %windir%\System32\AppVClient.exe
+- **MP.JL.NCSCW11INT.088** Configure System Guard Launch is set to Unmanaged Enables Secure Launch if supported by hardware
+- **MP.JL.NCSCW11INT.089** Enable Virtualization Based Security is set to enable virtualization based security.
+- **MP.JL.NCSCW11INT.090** Require Platform Security Features is set to Turns on VBS with Secure Boot and direct memory access (DMA). DMA requires hardware support.
+- **MP.JL.NCSCW11INT.091** Notify Malicious is set to Enabled
+- **MP.JL.NCSCW11INT.092** Disable Family UI is set to (Enable) The users cannot see the display of the family options area in Windows Defender Security Center.
+- **MP.JL.NCSCW11INT.093** Allow installation of devices that match any of these device instance IDs is set to Enabled
+- **MP.JL.NCSCW11INT.094** Prevent installation of devices using drivers that match these device setup classes is set to Enabled
+- **MP.JL.NCSCW11INT.095** Prevent installation of devices using drivers that match these device setup classes: Prevented Classes is set to Enabled: {d48179be-ec20-11d1-b6b8-00c04fa372a7}, {7ebefbc0-3200-11d2-b4c2-00a0C9697d07}, {c06ff265-ae09-48f0-812c-16753d7cba83}, {6bdd1fc1-810f-11d0-bec7-08002be2092f}
+- **MP.JL.NCSCW11INT.096** Prevent installation of devices using drivers that match these device setup classes: Also apply to matching devices that are already installed. is set to Enabled: TRUE
+- **MP.JL.NCSCW11INT.097** Prevent installation of devices that match any of these device IDs is set to Enabled
+- **MP.JL.NCSCW11INT.098** Prevent installation of devices that match any of these device IDs: Prevented device IDs is set to Enabled: PCI\CC_0C0A
+- **MP.JL.NCSCW11INT.099** Prevent installation of devices that match any of these device IDs: Also apply to matching devices that are already installed. is set to Enabled: TRUE
+- **MP.JL.NCSCW11INT.100** Device Enumeration Policy is set to Block all (Most restrictive)
+- **MP.JL.NCSCW11INT.101** WPD Devices: Deny write access is set to Disabled
+- **MP.JL.NCSCW11INT.102** Allow Advertising is set to Block
+- **MP.JL.NCSCW11INT.103** Allow Prompted Proximal Connections is set to Block
+- **MP.JL.NCSCW11INT.104** Allow Discoverable Mode is set to Block
+- **MP.JL.NCSCW11INT.105** Allow Prepairing is set to Block
+- **MP.JL.NCSCW11INT.106** Allow Full Scan Removable Drive Scanning is set to Allowed. Scans removable drives.
+- **MP.JL.NCSCW11INT.107** Allow Bluetooth is set to Disallow Bluetooth. The radio in the Bluetooth control panel will be grayed out and the user will not be able to turn Bluetooth on.
+- **MP.JL.NCSCW11INT.108** WPD Devices: Deny read access is set to Disabled
+- **MP.JL.NCSCW11INT.109** Allow Direct Memory Access is set to Block
+- **MP.JL.NCSCW11INT.110** Allow download restrictions is set to Enabled
+- **MP.JL.NCSCW11INT.111** Allow download restrictions: Download restrictions (Device) is set to Enabled: Block dangerous downloads
+- **MP.JL.NCSCW11INT.112** Ask where to save downloaded files is set to Enabled
+- **MP.JL.NCSCW11INT.113** Configure Internet Explorer integration is set to Disabled
+- **MP.JL.NCSCW11INT.114** Control where developer tools can be used is set to Enabled
+- **MP.JL.NCSCW11INT.115** Control where developer tools can be used: Control where developer tools can be used (Device) is set to Enabled: Don't allow using the developer tools
+- **MP.JL.NCSCW11INT.116** Configure Microsoft Defender SmartScreen is set to Enabled
+- **MP.JL.NCSCW11INT.117** Configure Microsoft Defender SmartScreen to block potentially unwanted apps is set to Enabled
+- **MP.JL.NCSCW11INT.118** Allow Toasts is set to Block
+- **MP.JL.NCSCW11INT.119** Apply UAC restrictions to local accounts on network logons is set to Enabled
+- **MP.JL.NCSCW11INT.120** Configure SMB v1 client driver is set to Enabled
+- **MP.JL.NCSCW11INT.121** Configure SMB v1 client driver: Configure MrxSmb10 driver is set to Enabled: Disable driver (recommended)
+- **MP.JL.NCSCW11INT.122** Configure SMB v1 server is set to Disabled
+- **MP.JL.NCSCW11INT.123** Enable Structured Exception Handling Overwrite Protection (SEHOP) is set to Enabled
+- **MP.JL.NCSCW11INT.124** WDigest Authentication (disabling may require KB2871997) is set to Disabled
+- **MP.JL.NCSCW11INT.125** MSS: (DisableIPSourceRouting IPv6) IP source routing protection level (protects against packet spoofing) is set to Enabled
+- **MP.JL.NCSCW11INT.126** MSS: (DisableIPSourceRouting IPv6) IP source routing protection level (protects against packet spoofing): DisableIPSourceRoutingIPv6 is set to Enabled: Highest protection, source routing is completely disabled
+- **MP.JL.NCSCW11INT.127** MSS: (DisableIPSourceRouting) IP source routing protection level (protects against packet spoofing) is set to Enabled
+- **MP.JL.NCSCW11INT.128** MSS: (DisableIPSourceRouting) IP source routing protection level (protects against packet spoofing): DisableIPSourceRouting is set to Enabled: Highest protection, source routing is completely disabled
+- **MP.JL.NCSCW11INT.129** MSS: (EnableICMPRedirect) Allow ICMP redirects to override OSPF generated routes is set to Disabled
+- **MP.JL.NCSCW11INT.130** MSS: (NoNameReleaseOnDemand) Allow the computer to ignore NetBIOS name release requests except from WINS servers is set to Enabled
+- **MP.JL.NCSCW11INT.131** Prohibit installation and configuration of Network Bridge on your DNS domain network is set to Disabled
+- **MP.JL.NCSCW11INT.132** Hardened UNC Paths is set to Enabled
+- **MP.JL.NCSCW11INT.133** Hardened UNC Paths: Name is set to Enabled: \\*\NETLOGON, \\*\SYSVOL
+- **MP.JL.NCSCW11INT.134** Hardened UNC Paths: Value is set to Enabled: RequireMutualAuthentication=1, RequireIntegrity=1
+- **MP.JL.NCSCW11INT.135** Prohibit connection to non-domain networks when connected to domain authenticated network is set to Enabled
+- **MP.JL.NCSCW11INT.136** Remote host allows delegation of non-exportable credentials is set to Enabled
+- **MP.JL.NCSCW11INT.137** Boot-Start Driver Initialization Policy is set to Enabled
+- **MP.JL.NCSCW11INT.138** Boot-Start Driver Initialization Policy: Choose the boot-start drivers that can be initialized is set to Enabled: Good, unknown and bad but critical
+- **MP.JL.NCSCW11INT.139** Turn off downloading of print drivers over HTTP is set to Enabled
+- **MP.JL.NCSCW11INT.140** Turn off Internet download for Web publishing and online ordering wizards is set to Enabled
+- **MP.JL.NCSCW11INT.141** Allow standby states (S1-S3) when sleeping (on battery) is set to Disabled
+- **MP.JL.NCSCW11INT.142** Allow standby states (S1-S3) when sleeping (plugged in) is set to Disabled
+- **MP.JL.NCSCW11INT.143** Configure Solicited Remote Assistance is set to Disabled
+- **MP.JL.NCSCW11INT.144** Restrict Unauthenticated RPC clients is set to Enabled
+- **MP.JL.NCSCW11INT.145** Restrict Unauthenticated RPC clients: RPC Runtime Unauthenticated Client Restriction to Apply is set to Enabled: Authenticated
+- **MP.JL.NCSCW11INT.146** Allow Microsoft accounts to be optional is set to Enabled
+- **MP.JL.NCSCW11INT.147** Disallow Autoplay for non-volume devices is set to Enabled
+- **MP.JL.NCSCW11INT.148** Set the default behavior for AutoRun is set to Enabled
+- **MP.JL.NCSCW11INT.149** Set the default behavior for AutoRun: Default AutoRun Behavior is set to Enabled: Do not execute any autorun commands
+- **MP.JL.NCSCW11INT.150** Turn off Autoplay is set to Enabled
+- **MP.JL.NCSCW11INT.151** Turn off Autoplay: Turn off Autoplay on is set to Enabled: All drives
+- **MP.JL.NCSCW11INT.152** Specify the maximum log file size (KB) is set to Enabled
+- **MP.JL.NCSCW11INT.153** Specify the maximum log file size (KB): Maximum Log Size (KB) is set to Enabled: 196608
+- **MP.JL.NCSCW11INT.154** Turn off Data Execution Prevention for Explorer is set to Disabled
+- **MP.JL.NCSCW11INT.155** Turn off heap termination on corruption is set to Disabled
+- **MP.JL.NCSCW11INT.156** Do not allow passwords to be saved is set to Enabled
+- **MP.JL.NCSCW11INT.157** Do not allow drive redirection is set to Enabled
+- **MP.JL.NCSCW11INT.158** Always prompt for password upon connection is set to Enabled
+- **MP.JL.NCSCW11INT.159** Require secure RPC communication is set to Enabled
+- **MP.JL.NCSCW11INT.160** Require user authentication for remote connections by using Network Level Authentication is set to Enabled
+- **MP.JL.NCSCW11INT.161** Set client connection encryption level is set to Enabled
+- **MP.JL.NCSCW11INT.162** Set client connection encryption level: Encryption Level is set to Enabled: High Level
+- **MP.JL.NCSCW11INT.163** Disable Windows Error Reporting is set to Enabled
+- **MP.JL.NCSCW11INT.164** Turn on PowerShell Script Block Logging is set to Enabled
+- **MP.JL.NCSCW11INT.165** Turn on PowerShell Script Block Logging: Log script block invocation start / stop events is set to Enabled: TRUE
+- **MP.JL.NCSCW11INT.166** Allow Basic authentication is set to Disabled
+- **MP.JL.NCSCW11INT.167** Allow unencrypted traffic is set to Disabled
+- **MP.JL.NCSCW11INT.168** Disallow Digest authentication is set to Enabled
+- **MP.JL.NCSCW11INT.169** Allow Basic authentication is set to Disabled
+- **MP.JL.NCSCW11INT.170** Allow unencrypted traffic is set to Disabled
+- **MP.JL.NCSCW11INT.171** Disallow WinRM from storing RunAs credentials is set to Enabled
+- **MP.JL.NCSCW11INT.172** MDM Wins Over GP is set to The MDM policy is used and the GP policy is blocked.
+- **MP.JL.NCSCW11INT.173** Allow Manual MDM Unenrollment is set to Block
+- **MP.JL.NCSCW11INT.174** Allow Advanced Gaming Services is set to Block
+- **MP.JL.NCSCW11INT.175** Enable Insecure Guest Logons is set to Disabled
+- **MP.JL.NCSCW11INT.176** Accounts Block Microsoft Accounts is set to Enabled (users can't add Microsoft accounts).
+- **MP.JL.NCSCW11INT.177** Accounts Limit Local Account Use Of Blank Passwords To Console Logon Only is set to Enabled
+- **MP.JL.NCSCW11INT.178** Interactive Logon Machine Inactivity Limit is set to 900
+- **MP.JL.NCSCW11INT.179** Interactive Logon Smart Card Removal Behavior is set to Lock Workstation
+- **MP.JL.NCSCW11INT.180** Microsoft Network Client Digitally Sign Communications Always is set to Enable
+- **MP.JL.NCSCW11INT.181** Microsoft Network Server Digitally Sign Communications If Client Agrees is set to Enable
+- **MP.JL.NCSCW11INT.182** Network Access Do Not Allow Anonymous Enumeration Of Sam Accounts And Shares is set to Enabled
+- **MP.JL.NCSCW11INT.183** Network Access Restrict Anonymous Access To Named Pipes And Shares is set to Enable
+- **MP.JL.NCSCW11INT.184** Network Security Do Not Store LAN Manager Hash Value On Next Password Change is set to Enable
+- **MP.JL.NCSCW11INT.185** Network Security LAN Manager Authentication Level is set to Send LM and NTLMv2 responses only. Refuse LM and NTLM
+- **MP.JL.NCSCW11INT.186** Network Security Minimum Session Security For NTLMSSP Based Clients is set to Require NTLM and 128-bit encryption
+- **MP.JL.NCSCW11INT.187** Network Security Minimum Session Security For NTLMSSP Based Servers is set to Require NTLM and 128-bit encryption
+- **MP.JL.NCSCW11INT.188** User Account Control Behavior Of The Elevation Prompt For Administrators is set to Prompt for credentials on the secure desktop
+- **MP.JL.NCSCW11INT.189** User Account Control Behavior Of The Elevation Prompt For Standard Users is set to Automatically deny elevation requests
+- **MP.JL.NCSCW11INT.190** User Account Control Detect Application Installations And Prompt For Elevation is set to Enable
+- **MP.JL.NCSCW11INT.191** User Account Control Only Elevate UI Access Applications That Are Installed In Secure Locations is set to Enabled: Application runs with UIAccess integrity only if it resides in secure location.
+- **MP.JL.NCSCW11INT.192** User Account Control Run All Administrators In Admin Approval Mode is set to Enabled
+- **MP.JL.NCSCW11INT.193** User Account Control Use Admin Approval Mode is set to Enable
+- **MP.JL.NCSCW11INT.194** User Account Control Virtualize File And Registry Write Failures To Per User Locations is set to Enabled
+- **MP.JL.NCSCW11INT.195** Allow Developer Unlock is set to Explicit deny.
+- **MP.JL.NCSCW11INT.196** Allow Game DVR is set to Block
+- **MP.JL.NCSCW11INT.197** MSI Allow User Control Over Install is set to Disabled
+- **MP.JL.NCSCW11INT.198** MSI Always Install With Elevated Privileges is set to Disabled
+- **MP.JL.NCSCW11INT.199** Require Private Store Only is set to Only Private store is enabled.
+- **MP.JL.NCSCW11INT.200** Enterprise IP Ranges Are Authoritative is set to Enable
+- **MP.JL.NCSCW11INT.201** Enterprise Proxy Servers Are Authoritative is set to Enable
+- **MP.JL.NCSCW11INT.202** Let Apps Activate With Voice Above Lock is set to Force deny. Windows apps cannot be activated by voice while the screen is locked, and users cannot change it.
+- **MP.JL.NCSCW11INT.203** Allow Add Provisioning Package is set to Block
+- **MP.JL.NCSCW11INT.204** Allow Remove Provisioning Package is set to Block
+- **MP.JL.NCSCW11INT.205** Allow Telemetry is set to Basic
+- **MP.JL.NCSCW11INT.206** Configure Xbox Accessory Management Service Startup Mode is set to Disabled
+- **MP.JL.NCSCW11INT.207** Configure Xbox Live Auth Manager Service Startup Mode is set to Disabled
+- **MP.JL.NCSCW11INT.208** Configure Xbox Live Game Save Service Startup Mode is set to Disabled
+- **MP.JL.NCSCW11INT.209** Configure Xbox Live Networking Service Startup Mode is set to Disabled
+- **MP.JL.NCSCW11INT.210** Allow Auto Connect To Wi Fi Sense Hotspots is set to Block
+- **MP.JL.NCSCW11INT.211** Allow Internet Sharing is set to Block
+- **MP.JL.NCSCW11INT.212** Allow Use of Biometrics is set to TRUE
+- **MP.JL.NCSCW11INT.213** Enable Pin Recovery is set to TRUE
+- **MP.JL.NCSCW11INT.214** Expiration is set to 0
+- **MP.JL.NCSCW11INT.215** Minimum PIN Length is set to 6
+- **MP.JL.NCSCW11INT.216** PIN History is set to 0
+- **MP.JL.NCSCW11INT.217** Require Security Device is set to TRUE
+- **MP.JL.NCSCW11INT.218** Use Windows Hello For Business (Device) is set to TRUE
+- **MP.JL.NCSCW11INT.219** Facial Features Use Enhanced Anti Spoofing is set to TRUE
+- **MP.JL.NCSCW11INT.220** Disable App Browser UI is set to (Disable) The users can see the display of the app and browser protection area in Windows Defender Security Center.
+- **MP.JL.NCSCW11INT.221** Disable Health UI is set to (Disable) The users can see the display of the device performance and health area in Windows Defender Security Center.
+- **MP.JL.NCSCW11INT.222** Disable Network UI is set to (Disable) The users can see the display of the firewall and network protection area in Windows Defender Security Center.
+- **MP.JL.NCSCW11INT.223** Disable Virus UI is set to (Disable) The users can see the display of the virus and threat protection area in Windows Defender Security Center.
+- **MP.JL.NCSCW11INT.224** Disable Account Protection UI is set to (Disable) The users can see the display of the Account protection area in Windows Defender Security Center.
+- **MP.JL.NCSCW11INT.225** Disable Clear Tpm Button is set to (Enabled) The security processor troubleshooting page will not show a button to initiate the process to clear the security processor (TPM)
+- **MP.JL.NCSCW11INT.226** Disable Device Security UI is set to (Disable) The users can see the display of the Device security area in Windows Defender Security Center.
+- **MP.JL.NCSCW11INT.227** Hide Windows Security Notification Area Control is set to Disabled
+- **MP.JL.NCSCW11INT.228** Hide Ransomware Data Recovery is set to (Disable or not configured) The Ransomware data recovery area will be visible.
+- **MP.JL.NCSCW11INT.229** Disable Tpm Firmware Update Warning is set to (Disable or Not configured) A warning will be displayed if the firmware of the security processor (TPM) should be updated for TPMs that have a vulnerability.
+- **MP.JL.NCSCW11INT.230** Configuration Protection (Device) (Preview) is set to Tamper Protection (On)
+- **MP.JL.NCSCW11INT.231** changeUefiSettingsPermission is set to none
+- **MP.JL.NCSCW11INT.232** bootFromBuiltInNetworkAdapters is set to notConfigured
+- **MP.JL.NCSCW11INT.233** Enable Smart Screen In Shell is set to Enabled
+- **MP.JL.NCSCW11INT.234** Prevent Override For Files In Shell is set to Enabled
+- **MP.JL.NCSCW11INT.235** Network Access Restrict Clients Allowed To Make Remote Calls To SAM is set to O:BAG:BAD:(A;;RC;;;BA)
+
 ## asd-win11-intune 0.1.0
 
 First version.

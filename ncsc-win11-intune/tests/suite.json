@@ -1,0 +1,14 @@
+{
+  "Id": "JL.NCSCW11INT",
+  "Name": "NCSC Device Security Guidance - Windows",
+  "Source": "Custom",
+  "Tags": [
+    "NCSC-Windows"
+  ],
+  "RequiresMaester": "3.0",
+  "Frameworks": [
+    {
+      "Key": "ncsc-win11int"
+    }
+  ]
+}
