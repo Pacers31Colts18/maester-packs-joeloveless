@@ -1,0 +1,14 @@
+{
+  "Id": "JL.MSFTW11INT",
+  "Name": "Microsoft Security Baseline for Windows 10 and later - 26H2",
+  "Source": "Custom",
+  "Tags": [
+    "MSFT-Windows"
+  ],
+  "RequiresMaester": "3.0",
+  "Frameworks": [
+    {
+      "Key": "msft-win11int"
+    }
+  ]
+}
