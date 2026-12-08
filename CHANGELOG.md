@@ -1,5 +1,494 @@
 # Changelog
 
+## msft-win11-intune 0.1.0
+
+First version.
+
+- **MP.JL.MSFTW11INT.001** Prevent enabling lock screen camera is set to Enabled
+- **MP.JL.MSFTW11INT.002** Prevent enabling lock screen slide show is set to Enabled
+- **MP.JL.MSFTW11INT.003** Apply UAC restrictions to local accounts on network logons is set to Enabled
+- **MP.JL.MSFTW11INT.004** Configure SMB v1 client driver is set to Enabled
+- **MP.JL.MSFTW11INT.005** Configure SMB v1 client driver: Configure MrxSmb10 driver is set to Enabled: Disable driver (recommended)
+- **MP.JL.MSFTW11INT.006** Configure SMB v1 server is set to Disabled
+- **MP.JL.MSFTW11INT.007** Enable Structured Exception Handling Overwrite Protection (SEHOP) is set to Enabled
+- **MP.JL.MSFTW11INT.008** MSS: (DisableIPSourceRouting IPv6) IP source routing protection level (protects against packet spoofing) is set to Enabled
+- **MP.JL.MSFTW11INT.009** MSS: (DisableIPSourceRouting IPv6) IP source routing protection level (protects against packet spoofing): DisableIPSourceRoutingIPv6 is set to Enabled: Highest protection, source routing is completely disabled
+- **MP.JL.MSFTW11INT.010** MSS: (DisableIPSourceRouting) IP source routing protection level (protects against packet spoofing) is set to Enabled
+- **MP.JL.MSFTW11INT.011** MSS: (DisableIPSourceRouting) IP source routing protection level (protects against packet spoofing): DisableIPSourceRouting is set to Enabled: Highest protection, source routing is completely disabled
+- **MP.JL.MSFTW11INT.012** MSS: (EnableICMPRedirect) Allow ICMP redirects to override OSPF generated routes is set to Disabled
+- **MP.JL.MSFTW11INT.013** MSS: (NoNameReleaseOnDemand) Allow the computer to ignore NetBIOS name release requests except from WINS servers is set to Enabled
+- **MP.JL.MSFTW11INT.014** Turn off multicast name resolution is set to Enabled
+- **MP.JL.MSFTW11INT.015** Prohibit use of Internet Connection Sharing on your DNS domain network is set to Enabled
+- **MP.JL.MSFTW11INT.016** Hardened UNC Paths is set to Enabled
+- **MP.JL.MSFTW11INT.017** Hardened UNC Paths: Value is set to Enabled: RequireMutualAuthentication=1,RequireIntegrity=1
+- **MP.JL.MSFTW11INT.018** Hardened UNC Paths: Name is set to Enabled: \\*\SYSVOL, \\*\NETLOGON
+- **MP.JL.MSFTW11INT.019** Prohibit connection to non-domain networks when connected to domain authenticated network is set to Enabled
+- **MP.JL.MSFTW11INT.020** Configure Redirection Guard is set to Enabled
+- **MP.JL.MSFTW11INT.021** Configure Redirection Guard: Redirection Guard Options is set to Enabled: Redirection Guard Enabled
+- **MP.JL.MSFTW11INT.022** Configure RPC connection settings is set to Enabled
+- **MP.JL.MSFTW11INT.023** Configure RPC connection settings: Use authentication for outgoing RPC connections is set to Enabled: Default
+- **MP.JL.MSFTW11INT.024** Configure RPC connection settings: Protocol to use for outgoing RPC connections is set to Enabled: RPC over TCP
+- **MP.JL.MSFTW11INT.025** Configure RPC listener settings is set to Enabled
+- **MP.JL.MSFTW11INT.026** Configure RPC listener settings: Protocols to allow for incoming RPC connections is set to Enabled: RPC over TCP
+- **MP.JL.MSFTW11INT.027** Configure RPC listener settings: Authentication protocol to use for incoming RPC connections is set to Enabled: Negotiate
+- **MP.JL.MSFTW11INT.028** Configure RPC over TCP port is set to Enabled
+- **MP.JL.MSFTW11INT.029** Configure RPC over TCP port: RPC over TCP port is set to Enabled: 0
+- **MP.JL.MSFTW11INT.030** Limits print driver installation to Administrators is set to Enabled
+- **MP.JL.MSFTW11INT.031** Manage processing of Queue-specific files is set to Enabled
+- **MP.JL.MSFTW11INT.032** Manage processing of Queue-specific files: Manage processing of Queue-Specific files is set to Enabled: Limit Queue-specific files to Color profiles
+- **MP.JL.MSFTW11INT.033** Turn off toast notifications on the lock screen (User) is set to Enabled
+- **MP.JL.MSFTW11INT.034** Include command line in process creation events is set to Enabled
+- **MP.JL.MSFTW11INT.035** Encryption Oracle Remediation is set to Enabled
+- **MP.JL.MSFTW11INT.036** Encryption Oracle Remediation: Protection Level is set to Enabled: Force Updated Clients
+- **MP.JL.MSFTW11INT.037** Remote host allows delegation of non-exportable credentials is set to Enabled
+- **MP.JL.MSFTW11INT.038** Prevent installation of devices using drivers that match these device setup classes is set to Enabled
+- **MP.JL.MSFTW11INT.039** Prevent installation of devices using drivers that match these device setup classes: Prevented Classes is set to Enabled: {d48179be-ec20-11d1-b6b8-00c04fa372a7}
+- **MP.JL.MSFTW11INT.040** Prevent installation of devices using drivers that match these device setup classes: Also apply to matching devices that are already installed. is set to Enabled: True
+- **MP.JL.MSFTW11INT.041** Boot-Start Driver Initialization Policy is set to Enabled
+- **MP.JL.MSFTW11INT.042** Boot-Start Driver Initialization Policy: Choose the boot-start drivers that can be initialized is set to Enabled: Good, unknown and bad but critical
+- **MP.JL.MSFTW11INT.043** Configure registry policy processing is set to Enabled
+- **MP.JL.MSFTW11INT.044** Configure registry policy processing: Do not apply during periodic background processing is set to Enabled: False
+- **MP.JL.MSFTW11INT.045** Configure registry policy processing: Process even if the Group Policy objects have not changed is set to Enabled: True
+- **MP.JL.MSFTW11INT.046** Turn off downloading of print drivers over HTTP is set to Enabled
+- **MP.JL.MSFTW11INT.047** Turn off Internet download for Web publishing and online ordering wizards is set to Enabled
+- **MP.JL.MSFTW11INT.048** Allow Custom SSPs and APs to be loaded into LSASS is set to Disabled
+- **MP.JL.MSFTW11INT.049** Allow standby states (S1-S3) when sleeping (on battery) is set to Disabled
+- **MP.JL.MSFTW11INT.050** Allow standby states (S1-S3) when sleeping (plugged in) is set to Disabled
+- **MP.JL.MSFTW11INT.051** Require a password when a computer wakes (on battery) is set to Enabled
+- **MP.JL.MSFTW11INT.052** Require a password when a computer wakes (plugged in) is set to Enabled
+- **MP.JL.MSFTW11INT.053** Configure Solicited Remote Assistance is set to Disabled
+- **MP.JL.MSFTW11INT.054** Restrict Unauthenticated RPC clients is set to Enabled
+- **MP.JL.MSFTW11INT.055** Restrict Unauthenticated RPC clients: RPC Runtime Unauthenticated Client Restriction to Apply is set to Enabled: Authenticated
+- **MP.JL.MSFTW11INT.056** Allow Microsoft accounts to be optional is set to Enabled
+- **MP.JL.MSFTW11INT.057** Disallow Autoplay for non-volume devices is set to Enabled
+- **MP.JL.MSFTW11INT.058** Set the default behavior for AutoRun is set to Enabled
+- **MP.JL.MSFTW11INT.059** Set the default behavior for AutoRun: Default AutoRun Behavior is set to Enabled: Do not execute any autorun commands
+- **MP.JL.MSFTW11INT.060** Turn off Autoplay is set to Enabled
+- **MP.JL.MSFTW11INT.061** Turn off Autoplay: Turn off Autoplay on is set to Enabled: All drives
+- **MP.JL.MSFTW11INT.062** Deny write access to fixed drives not protected by BitLocker is set to Disabled
+- **MP.JL.MSFTW11INT.063** Deny write access to removable drives not protected by BitLocker is set to Enabled
+- **MP.JL.MSFTW11INT.064** Deny write access to removable drives not protected by BitLocker: Do not allow write access to devices configured in another organization is set to Enabled: False
+- **MP.JL.MSFTW11INT.065** Enumerate administrator accounts on elevation is set to Disabled
+- **MP.JL.MSFTW11INT.066** Specify the maximum log file size (KB) is set to Enabled
+- **MP.JL.MSFTW11INT.067** Specify the maximum log file size (KB): Maximum Log Size (KB) is set to Enabled: 32768
+- **MP.JL.MSFTW11INT.068** Specify the maximum log file size (KB) is set to Enabled
+- **MP.JL.MSFTW11INT.069** Specify the maximum log file size (KB): Maximum Log Size (KB) is set to Enabled: 196608
+- **MP.JL.MSFTW11INT.070** Specify the maximum log file size (KB) is set to Enabled
+- **MP.JL.MSFTW11INT.071** Specify the maximum log file size (KB): Maximum Log Size (KB) is set to Enabled: 32768
+- **MP.JL.MSFTW11INT.072** Configure Windows Defender SmartScreen is set to Enabled
+- **MP.JL.MSFTW11INT.073** Configure Windows Defender SmartScreen: Pick one of the following settings is set to Enabled: Warn and prevent bypass
+- **MP.JL.MSFTW11INT.074** Turn off Data Execution Prevention for Explorer is set to Disabled
+- **MP.JL.MSFTW11INT.075** Turn off heap termination on corruption is set to Disabled
+- **MP.JL.MSFTW11INT.076** Allow software to run or install even if the signature is invalid is set to Disabled
+- **MP.JL.MSFTW11INT.077** Check for server certificate revocation is set to Enabled
+- **MP.JL.MSFTW11INT.078** Check for signatures on downloaded programs is set to Enabled
+- **MP.JL.MSFTW11INT.079** Do not allow ActiveX controls to run in Protected Mode when Enhanced Protected Mode is enabled is set to Enabled
+- **MP.JL.MSFTW11INT.080** Turn off encryption support is set to Enabled
+- **MP.JL.MSFTW11INT.081** Turn off encryption support: Secure Protocol combinations is set to Enabled: Use TLS 1.2 and TLS 1.3
+- **MP.JL.MSFTW11INT.082** Turn on 64-bit tab processes when running in Enhanced Protected Mode on 64-bit versions of Windows is set to Enabled
+- **MP.JL.MSFTW11INT.083** Turn on Enhanced Protected Mode is set to Enabled
+- **MP.JL.MSFTW11INT.084** Access data sources across domains is set to Enabled
+- **MP.JL.MSFTW11INT.085** Access data sources across domains: Access data sources across domains is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.086** Allow cut, copy or paste operations from the clipboard via script is set to Enabled
+- **MP.JL.MSFTW11INT.087** Allow cut, copy or paste operations from the clipboard via script: Allow paste operations via script is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.088** Allow drag and drop or copy and paste files is set to Enabled
+- **MP.JL.MSFTW11INT.089** Allow drag and drop or copy and paste files: Allow drag and drop or copy and paste files is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.090** Allow loading of XAML files is set to Enabled
+- **MP.JL.MSFTW11INT.091** Allow loading of XAML files: XAML Files is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.092** Allow only approved domains to use ActiveX controls without prompt is set to Enabled
+- **MP.JL.MSFTW11INT.093** Allow only approved domains to use ActiveX controls without prompt: Only allow approved domains to use ActiveX controls without prompt is set to Enabled: Enable
+- **MP.JL.MSFTW11INT.094** Allow only approved domains to use the TDC ActiveX control is set to Enabled
+- **MP.JL.MSFTW11INT.095** Allow only approved domains to use the TDC ActiveX control: Only allow approved domains to use the TDC ActiveX control is set to Enabled: Enable
+- **MP.JL.MSFTW11INT.096** Allow script-initiated windows without size or position constraints is set to Enabled
+- **MP.JL.MSFTW11INT.097** Allow script-initiated windows without size or position constraints: Allow script-initiated windows without size or position constraints is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.098** Allow scripting of Internet Explorer WebBrowser controls is set to Enabled
+- **MP.JL.MSFTW11INT.099** Allow scripting of Internet Explorer WebBrowser controls: Internet Explorer web browser control is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.100** Allow scriptlets is set to Enabled
+- **MP.JL.MSFTW11INT.101** Allow scriptlets: Scriptlets is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.102** Allow updates to status bar via script is set to Enabled
+- **MP.JL.MSFTW11INT.103** Allow updates to status bar via script: Status bar updates via script is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.104** Allow VBScript to run in Internet Explorer is set to Enabled
+- **MP.JL.MSFTW11INT.105** Allow VBScript to run in Internet Explorer: Allow VBScript to run in Internet Explorer is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.106** Automatic prompting for file downloads is set to Enabled
+- **MP.JL.MSFTW11INT.107** Automatic prompting for file downloads: Automatic prompting for file downloads is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.108** Don't run antimalware programs against ActiveX controls is set to Enabled
+- **MP.JL.MSFTW11INT.109** Don't run antimalware programs against ActiveX controls: Don't run antimalware programs against ActiveX controls is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.110** Download signed ActiveX controls is set to Enabled
+- **MP.JL.MSFTW11INT.111** Download signed ActiveX controls: Download signed ActiveX controls is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.112** Download unsigned ActiveX controls is set to Enabled
+- **MP.JL.MSFTW11INT.113** Download unsigned ActiveX controls: Download unsigned ActiveX controls is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.114** Enable dragging of content from different domains across windows is set to Enabled
+- **MP.JL.MSFTW11INT.115** Enable dragging of content from different domains across windows: Enable dragging of content from different domains across windows is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.116** Enable dragging of content from different domains within a window is set to Enabled
+- **MP.JL.MSFTW11INT.117** Enable dragging of content from different domains within a window: Enable dragging of content from different domains within a window is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.118** Include local path when user is uploading files to a server is set to Enabled
+- **MP.JL.MSFTW11INT.119** Include local path when user is uploading files to a server: Include local directory path when uploading files to a server is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.120** Initialize and script ActiveX controls not marked as safe is set to Enabled
+- **MP.JL.MSFTW11INT.121** Initialize and script ActiveX controls not marked as safe: Initialize and script ActiveX controls not marked as safe is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.122** Java permissions is set to Enabled
+- **MP.JL.MSFTW11INT.123** Java permissions: Java permissions is set to Enabled: Disable Java
+- **MP.JL.MSFTW11INT.124** Launching applications and files in an IFRAME is set to Enabled
+- **MP.JL.MSFTW11INT.125** Launching applications and files in an IFRAME: Launching applications and files in an IFRAME is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.126** Logon options is set to Enabled
+- **MP.JL.MSFTW11INT.127** Logon options: Logon options is set to Enabled: Prompt for user name and password
+- **MP.JL.MSFTW11INT.128** Navigate windows and frames across different domains is set to Enabled
+- **MP.JL.MSFTW11INT.129** Navigate windows and frames across different domains: Navigate windows and frames across different domains is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.130** Run .NET Framework-reliant components not signed with Authenticode is set to Enabled
+- **MP.JL.MSFTW11INT.131** Run .NET Framework-reliant components not signed with Authenticode: Run .NET Framework-reliant components not signed with Authenticode is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.132** Run .NET Framework-reliant components signed with Authenticode is set to Enabled
+- **MP.JL.MSFTW11INT.133** Run .NET Framework-reliant components signed with Authenticode: Run .NET Framework-reliant components signed with Authenticode is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.134** Show security warning for potentially unsafe files is set to Enabled
+- **MP.JL.MSFTW11INT.135** Show security warning for potentially unsafe files: Launching programs and unsafe files is set to Enabled: Prompt
+- **MP.JL.MSFTW11INT.136** Turn on Cross-Site Scripting Filter is set to Enabled
+- **MP.JL.MSFTW11INT.137** Turn on Cross-Site Scripting Filter: Turn on Cross-Site Scripting (XSS) Filter is set to Enabled: Enable
+- **MP.JL.MSFTW11INT.138** Turn on Protected Mode is set to Enabled
+- **MP.JL.MSFTW11INT.139** Turn on Protected Mode: Protected Mode is set to Enabled: Enable
+- **MP.JL.MSFTW11INT.140** Turn on SmartScreen Filter scan is set to Enabled
+- **MP.JL.MSFTW11INT.141** Turn on SmartScreen Filter scan: Use SmartScreen Filter is set to Enabled: Enable
+- **MP.JL.MSFTW11INT.142** Use Pop-up Blocker is set to Enabled
+- **MP.JL.MSFTW11INT.143** Use Pop-up Blocker: Use Pop-up Blocker is set to Enabled: Enable
+- **MP.JL.MSFTW11INT.144** Userdata persistence is set to Enabled
+- **MP.JL.MSFTW11INT.145** Userdata persistence: Userdata persistence is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.146** Web sites in less privileged Web content zones can navigate into this zone is set to Enabled
+- **MP.JL.MSFTW11INT.147** Web sites in less privileged Web content zones can navigate into this zone: Web sites in less privileged Web content zones can navigate into this zone is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.148** Don't run antimalware programs against ActiveX controls is set to Enabled
+- **MP.JL.MSFTW11INT.149** Don't run antimalware programs against ActiveX controls: Don't run antimalware programs against ActiveX controls is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.150** Initialize and script ActiveX controls not marked as safe is set to Enabled
+- **MP.JL.MSFTW11INT.151** Initialize and script ActiveX controls not marked as safe: Initialize and script ActiveX controls not marked as safe is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.152** Java permissions is set to Enabled
+- **MP.JL.MSFTW11INT.153** Java permissions: Java permissions is set to Enabled: High safety
+- **MP.JL.MSFTW11INT.154** Don't run antimalware programs against ActiveX controls is set to Enabled
+- **MP.JL.MSFTW11INT.155** Don't run antimalware programs against ActiveX controls: Don't run antimalware programs against ActiveX controls is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.156** Java permissions is set to Enabled
+- **MP.JL.MSFTW11INT.157** Java permissions: Java permissions is set to Enabled: Disable Java
+- **MP.JL.MSFTW11INT.158** Turn on SmartScreen Filter scan is set to Enabled
+- **MP.JL.MSFTW11INT.159** Turn on SmartScreen Filter scan: Use SmartScreen Filter is set to Enabled: Enable
+- **MP.JL.MSFTW11INT.160** Java permissions is set to Enabled
+- **MP.JL.MSFTW11INT.161** Java permissions: Java permissions is set to Enabled: Disable Java
+- **MP.JL.MSFTW11INT.162** Java permissions is set to Enabled
+- **MP.JL.MSFTW11INT.163** Java permissions: Java permissions is set to Enabled: Disable Java
+- **MP.JL.MSFTW11INT.164** Java permissions is set to Enabled
+- **MP.JL.MSFTW11INT.165** Java permissions: Java permissions is set to Enabled: Disable Java
+- **MP.JL.MSFTW11INT.166** Turn on SmartScreen Filter scan is set to Enabled
+- **MP.JL.MSFTW11INT.167** Turn on SmartScreen Filter scan: Use SmartScreen Filter is set to Enabled: Enable
+- **MP.JL.MSFTW11INT.168** Java permissions is set to Enabled
+- **MP.JL.MSFTW11INT.169** Java permissions: Java permissions is set to Enabled: Disable Java
+- **MP.JL.MSFTW11INT.170** Access data sources across domains is set to Enabled
+- **MP.JL.MSFTW11INT.171** Access data sources across domains: Access data sources across domains is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.172** Allow active scripting is set to Enabled
+- **MP.JL.MSFTW11INT.173** Allow active scripting: Allow active scripting is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.174** Allow binary and script behaviors is set to Enabled
+- **MP.JL.MSFTW11INT.175** Allow binary and script behaviors: Allow Binary and Script Behaviors is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.176** Allow cut, copy or paste operations from the clipboard via script is set to Enabled
+- **MP.JL.MSFTW11INT.177** Allow cut, copy or paste operations from the clipboard via script: Allow paste operations via script is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.178** Allow drag and drop or copy and paste files is set to Enabled
+- **MP.JL.MSFTW11INT.179** Allow drag and drop or copy and paste files: Allow drag and drop or copy and paste files is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.180** Allow file downloads is set to Enabled
+- **MP.JL.MSFTW11INT.181** Allow file downloads: Allow file downloads is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.182** Allow loading of XAML files is set to Enabled
+- **MP.JL.MSFTW11INT.183** Allow loading of XAML files: XAML Files is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.184** Allow META REFRESH is set to Enabled
+- **MP.JL.MSFTW11INT.185** Allow META REFRESH: Allow META REFRESH is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.186** Allow only approved domains to use ActiveX controls without prompt is set to Enabled
+- **MP.JL.MSFTW11INT.187** Allow only approved domains to use ActiveX controls without prompt: Only allow approved domains to use ActiveX controls without prompt is set to Enabled: Enable
+- **MP.JL.MSFTW11INT.188** Allow only approved domains to use the TDC ActiveX control is set to Enabled
+- **MP.JL.MSFTW11INT.189** Allow only approved domains to use the TDC ActiveX control: Only allow approved domains to use the TDC ActiveX control is set to Enabled: Enable
+- **MP.JL.MSFTW11INT.190** Allow script-initiated windows without size or position constraints is set to Enabled
+- **MP.JL.MSFTW11INT.191** Allow script-initiated windows without size or position constraints: Allow script-initiated windows without size or position constraints is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.192** Allow scripting of Internet Explorer WebBrowser controls is set to Enabled
+- **MP.JL.MSFTW11INT.193** Allow scripting of Internet Explorer WebBrowser controls: Internet Explorer web browser control is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.194** Allow scriptlets is set to Enabled
+- **MP.JL.MSFTW11INT.195** Allow scriptlets: Scriptlets is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.196** Allow updates to status bar via script is set to Enabled
+- **MP.JL.MSFTW11INT.197** Allow updates to status bar via script: Status bar updates via script is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.198** Allow VBScript to run in Internet Explorer is set to Enabled
+- **MP.JL.MSFTW11INT.199** Allow VBScript to run in Internet Explorer: Allow VBScript to run in Internet Explorer is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.200** Automatic prompting for file downloads is set to Enabled
+- **MP.JL.MSFTW11INT.201** Automatic prompting for file downloads: Automatic prompting for file downloads is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.202** Don't run antimalware programs against ActiveX controls is set to Enabled
+- **MP.JL.MSFTW11INT.203** Don't run antimalware programs against ActiveX controls: Don't run antimalware programs against ActiveX controls is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.204** Download signed ActiveX controls is set to Enabled
+- **MP.JL.MSFTW11INT.205** Download signed ActiveX controls: Download signed ActiveX controls is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.206** Download unsigned ActiveX controls is set to Enabled
+- **MP.JL.MSFTW11INT.207** Download unsigned ActiveX controls: Download unsigned ActiveX controls is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.208** Enable dragging of content from different domains across windows is set to Enabled
+- **MP.JL.MSFTW11INT.209** Enable dragging of content from different domains across windows: Enable dragging of content from different domains across windows is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.210** Enable dragging of content from different domains within a window is set to Enabled
+- **MP.JL.MSFTW11INT.211** Enable dragging of content from different domains within a window: Enable dragging of content from different domains within a window is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.212** Include local path when user is uploading files to a server is set to Enabled
+- **MP.JL.MSFTW11INT.213** Include local path when user is uploading files to a server: Include local directory path when uploading files to a server is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.214** Initialize and script ActiveX controls not marked as safe is set to Enabled
+- **MP.JL.MSFTW11INT.215** Initialize and script ActiveX controls not marked as safe: Initialize and script ActiveX controls not marked as safe is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.216** Java permissions is set to Enabled
+- **MP.JL.MSFTW11INT.217** Java permissions: Java permissions is set to Enabled: Disable Java
+- **MP.JL.MSFTW11INT.218** Launching applications and files in an IFRAME is set to Enabled
+- **MP.JL.MSFTW11INT.219** Launching applications and files in an IFRAME: Launching applications and files in an IFRAME is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.220** Logon options is set to Enabled
+- **MP.JL.MSFTW11INT.221** Logon options: Logon options is set to Enabled: Anonymous logon
+- **MP.JL.MSFTW11INT.222** Navigate windows and frames across different domains is set to Enabled
+- **MP.JL.MSFTW11INT.223** Navigate windows and frames across different domains: Navigate windows and frames across different domains is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.224** Run .NET Framework-reliant components not signed with Authenticode is set to Enabled
+- **MP.JL.MSFTW11INT.225** Run .NET Framework-reliant components not signed with Authenticode: Run .NET Framework-reliant components not signed with Authenticode is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.226** Run .NET Framework-reliant components signed with Authenticode is set to Enabled
+- **MP.JL.MSFTW11INT.227** Run .NET Framework-reliant components signed with Authenticode: Run .NET Framework-reliant components signed with Authenticode is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.228** Run ActiveX controls and plugins is set to Enabled
+- **MP.JL.MSFTW11INT.229** Run ActiveX controls and plugins: Run ActiveX controls and plugins is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.230** Script ActiveX controls marked safe for scripting is set to Enabled
+- **MP.JL.MSFTW11INT.231** Script ActiveX controls marked safe for scripting: Script ActiveX controls marked safe for scripting is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.232** Scripting of Java applets is set to Enabled
+- **MP.JL.MSFTW11INT.233** Scripting of Java applets: Scripting of Java applets is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.234** Show security warning for potentially unsafe files is set to Enabled
+- **MP.JL.MSFTW11INT.235** Show security warning for potentially unsafe files: Launching programs and unsafe files is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.236** Turn on Cross-Site Scripting Filter is set to Enabled
+- **MP.JL.MSFTW11INT.237** Turn on Cross-Site Scripting Filter: Turn on Cross-Site Scripting (XSS) Filter is set to Enabled: Enable
+- **MP.JL.MSFTW11INT.238** Turn on Protected Mode is set to Enabled
+- **MP.JL.MSFTW11INT.239** Turn on Protected Mode: Protected Mode is set to Enabled: Enable
+- **MP.JL.MSFTW11INT.240** Turn on SmartScreen Filter scan is set to Enabled
+- **MP.JL.MSFTW11INT.241** Turn on SmartScreen Filter scan: Use SmartScreen Filter is set to Enabled: Enable
+- **MP.JL.MSFTW11INT.242** Use Pop-up Blocker is set to Enabled
+- **MP.JL.MSFTW11INT.243** Use Pop-up Blocker: Use Pop-up Blocker is set to Enabled: Enable
+- **MP.JL.MSFTW11INT.244** Userdata persistence is set to Enabled
+- **MP.JL.MSFTW11INT.245** Userdata persistence: Userdata persistence is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.246** Web sites in less privileged Web content zones can navigate into this zone is set to Enabled
+- **MP.JL.MSFTW11INT.247** Web sites in less privileged Web content zones can navigate into this zone: Web sites in less privileged Web content zones can navigate into this zone is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.248** Don't run antimalware programs against ActiveX controls is set to Enabled
+- **MP.JL.MSFTW11INT.249** Don't run antimalware programs against ActiveX controls: Don't run antimalware programs against ActiveX controls is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.250** Initialize and script ActiveX controls not marked as safe is set to Enabled
+- **MP.JL.MSFTW11INT.251** Initialize and script ActiveX controls not marked as safe: Initialize and script ActiveX controls not marked as safe is set to Enabled: Disable
+- **MP.JL.MSFTW11INT.252** Java permissions is set to Enabled
+- **MP.JL.MSFTW11INT.253** Java permissions: Java permissions is set to Enabled: High safety
+- **MP.JL.MSFTW11INT.254** Intranet Sites: Include all network paths (UNCs) is set to Disabled
+- **MP.JL.MSFTW11INT.255** Turn on certificate address mismatch warning is set to Enabled
+- **MP.JL.MSFTW11INT.256** Prevent ignoring certificate errors is set to Enabled
+- **MP.JL.MSFTW11INT.257** Remove "Run this time" button for outdated ActiveX controls in Internet Explorer is set to Enabled
+- **MP.JL.MSFTW11INT.258** Turn off blocking of outdated ActiveX controls for Internet Explorer is set to Disabled
+- **MP.JL.MSFTW11INT.259** Internet Explorer Processes is set to Enabled
+- **MP.JL.MSFTW11INT.260** Internet Explorer Processes is set to Enabled
+- **MP.JL.MSFTW11INT.261** Internet Explorer Processes is set to Enabled
+- **MP.JL.MSFTW11INT.262** Internet Explorer Processes is set to Enabled
+- **MP.JL.MSFTW11INT.263** Internet Explorer Processes is set to Enabled
+- **MP.JL.MSFTW11INT.264** Internet Explorer Processes is set to Enabled
+- **MP.JL.MSFTW11INT.265** Internet Explorer Processes is set to Enabled
+- **MP.JL.MSFTW11INT.266** Internet Explorer Processes is set to Enabled
+- **MP.JL.MSFTW11INT.267** Allow fallback to SSL 3.0 (Internet Explorer) is set to Enabled
+- **MP.JL.MSFTW11INT.268** Allow fallback to SSL 3.0 (Internet Explorer): Allow insecure fallback for is set to Enabled: No Sites
+- **MP.JL.MSFTW11INT.269** Prevent bypassing SmartScreen Filter warnings is set to Enabled
+- **MP.JL.MSFTW11INT.270** Prevent bypassing SmartScreen Filter warnings about files that are not commonly downloaded from the Internet is set to Enabled
+- **MP.JL.MSFTW11INT.271** Prevent managing SmartScreen Filter is set to Enabled
+- **MP.JL.MSFTW11INT.272** Prevent managing SmartScreen Filter: Select SmartScreen Filter mode is set to Enabled: On
+- **MP.JL.MSFTW11INT.273** Prevent per-user installation of ActiveX controls is set to Enabled
+- **MP.JL.MSFTW11INT.274** Security Zones: Do not allow users to add/delete sites is set to Enabled
+- **MP.JL.MSFTW11INT.275** Security Zones: Do not allow users to change policies is set to Enabled
+- **MP.JL.MSFTW11INT.276** Security Zones: Use only machine settings is set to Enabled
+- **MP.JL.MSFTW11INT.277** Specify use of ActiveX Installer Service for installation of ActiveX controls is set to Enabled
+- **MP.JL.MSFTW11INT.278** Turn off Crash Detection is set to Enabled
+- **MP.JL.MSFTW11INT.279** Turn off the Security Settings Check feature is set to Disabled
+- **MP.JL.MSFTW11INT.280** Turn on the auto-complete feature for user names and passwords on forms (User) is set to Disabled
+- **MP.JL.MSFTW11INT.281** Disable Internet Explorer 11 Launch Via COM Automation is set to Enabled
+- **MP.JL.MSFTW11INT.282** Configure the 'Block at First Sight' feature is set to Enabled
+- **MP.JL.MSFTW11INT.283** Turn on process scanning whenever real-time protection is enabled is set to Enabled
+- **MP.JL.MSFTW11INT.284** Turn off routine remediation is set to Disabled
+- **MP.JL.MSFTW11INT.285** Do not allow passwords to be saved is set to Enabled
+- **MP.JL.MSFTW11INT.286** Do not allow drive redirection is set to Enabled
+- **MP.JL.MSFTW11INT.287** Always prompt for password upon connection is set to Enabled
+- **MP.JL.MSFTW11INT.288** Require secure RPC communication is set to Enabled
+- **MP.JL.MSFTW11INT.289** Set client connection encryption level is set to Enabled
+- **MP.JL.MSFTW11INT.290** Set client connection encryption level: Encryption Level is set to Enabled: High Level
+- **MP.JL.MSFTW11INT.291** Prevent downloading of enclosures is set to Enabled
+- **MP.JL.MSFTW11INT.292** Configure the transmission of the user's password in the content of MPR notifications sent by winlogon. is set to Disabled
+- **MP.JL.MSFTW11INT.293** Sign-in and lock last interactive user automatically after a restart is set to Disabled
+- **MP.JL.MSFTW11INT.294** Turn on PowerShell Script Block Logging is set to Enabled
+- **MP.JL.MSFTW11INT.295** Turn on PowerShell Script Block Logging: Log script block invocation start / stop events is set to Enabled: False
+- **MP.JL.MSFTW11INT.296** Allow Basic authentication is set to Disabled
+- **MP.JL.MSFTW11INT.297** Allow unencrypted traffic is set to Disabled
+- **MP.JL.MSFTW11INT.298** Disallow Digest authentication is set to Enabled
+- **MP.JL.MSFTW11INT.299** Allow Basic authentication is set to Disabled
+- **MP.JL.MSFTW11INT.300** Allow unencrypted traffic is set to Disabled
+- **MP.JL.MSFTW11INT.301** Disallow WinRM from storing RunAs credentials is set to Enabled
+- **MP.JL.MSFTW11INT.302** Account Logon Audit Credential Validation is set to Success+ Failure
+- **MP.JL.MSFTW11INT.303** Account Logon Logoff Audit Account Lockout is set to Failure
+- **MP.JL.MSFTW11INT.304** Account Logon Logoff Audit Group Membership is set to Success
+- **MP.JL.MSFTW11INT.305** Account Logon Logoff Audit Logon is set to Success+ Failure
+- **MP.JL.MSFTW11INT.306** Audit Authentication Policy Change is set to Success
+- **MP.JL.MSFTW11INT.307** Audit Changes to Audit Policy is set to Success
+- **MP.JL.MSFTW11INT.308** Audit File Share Access is set to Success+Failure
+- **MP.JL.MSFTW11INT.309** Audit Other Logon Logoff Events is set to Success+Failure
+- **MP.JL.MSFTW11INT.310** Audit Security Group Management is set to Success
+- **MP.JL.MSFTW11INT.311** Audit Security System Extension is set to Success
+- **MP.JL.MSFTW11INT.312** Audit Special Logon is set to Success
+- **MP.JL.MSFTW11INT.313** Audit User Account Management is set to Success+Failure
+- **MP.JL.MSFTW11INT.314** Detailed Tracking Audit PNP Activity is set to Success
+- **MP.JL.MSFTW11INT.315** Detailed Tracking Audit Process Creation is set to Success
+- **MP.JL.MSFTW11INT.316** Object Access Audit Detailed File Share is set to Failure
+- **MP.JL.MSFTW11INT.317** Object Access Audit Other Object Access Events is set to Success+ Failure
+- **MP.JL.MSFTW11INT.318** Object Access Audit Removable Storage is set to Success+ Failure
+- **MP.JL.MSFTW11INT.319** Policy Change Audit MPSSVC Rule Level Policy Change is set to Success+ Failure
+- **MP.JL.MSFTW11INT.320** Policy Change Audit Other Policy Change Events is set to Failure
+- **MP.JL.MSFTW11INT.321** Privilege Use Audit Sensitive Privilege Use is set to Success
+- **MP.JL.MSFTW11INT.322** System Audit Other System Events is set to Success+ Failure
+- **MP.JL.MSFTW11INT.323** System Audit Security State Change is set to Success
+- **MP.JL.MSFTW11INT.324** System Audit System Integrity is set to Success+ Failure
+- **MP.JL.MSFTW11INT.325** Allow Password Manager is set to Block
+- **MP.JL.MSFTW11INT.326** Allow Smart Screen is set to Allow
+- **MP.JL.MSFTW11INT.327** Prevent Cert Error Overrides is set to Enabled
+- **MP.JL.MSFTW11INT.328** Prevent Smart Screen Prompt Override is set to Enabled
+- **MP.JL.MSFTW11INT.329** Prevent Smart Screen Prompt Override For Files is set to Enabled
+- **MP.JL.MSFTW11INT.330** Allow Direct Memory Access is set to Block
+- **MP.JL.MSFTW11INT.331** Allow Archive Scanning is set to Allowed. Scans the archive files.
+- **MP.JL.MSFTW11INT.332** Allow Behavior Monitoring is set to Allowed. Turns on real-time behavior monitoring.
+- **MP.JL.MSFTW11INT.333** Allow Cloud Protection is set to Allowed. Turns on Cloud Protection.
+- **MP.JL.MSFTW11INT.334** Allow Full Scan Removable Drive Scanning is set to Allowed. Scans removable drives.
+- **MP.JL.MSFTW11INT.335** Allow On Access Protection is set to Allowed.
+- **MP.JL.MSFTW11INT.336** Allow Realtime Monitoring is set to Allowed. Turns on and runs the real-time monitoring service.
+- **MP.JL.MSFTW11INT.337** Allow scanning of all downloaded files and attachments is set to Allowed.
+- **MP.JL.MSFTW11INT.338** Allow Script Scanning is set to Allowed.
+- **MP.JL.MSFTW11INT.339** Block execution of potentially obfuscated scripts is set to Block
+- **MP.JL.MSFTW11INT.340** Block Win32 API calls from Office macros is set to Block
+- **MP.JL.MSFTW11INT.341** Block Office communication application from creating child processes is set to Block
+- **MP.JL.MSFTW11INT.342** Block all Office applications from creating child processes is set to Block
+- **MP.JL.MSFTW11INT.343** Block Adobe Reader from creating child processes is set to Block
+- **MP.JL.MSFTW11INT.344** Block credential stealing from the Windows local security authority subsystem is set to Block
+- **MP.JL.MSFTW11INT.345** Block JavaScript or VBScript from launching downloaded executable content is set to Block
+- **MP.JL.MSFTW11INT.346** Block untrusted and unsigned processes that run from USB is set to Block
+- **MP.JL.MSFTW11INT.347** Block process creations originating from PSExec and WMI commands is set to Audit
+- **MP.JL.MSFTW11INT.348** Block Office applications from creating executable content is set to Block
+- **MP.JL.MSFTW11INT.349** Block Office applications from injecting code into other processes is set to Block
+- **MP.JL.MSFTW11INT.350** Block executable content from email client and webmail is set to Block
+- **MP.JL.MSFTW11INT.351** Cloud Block Level is set to High
+- **MP.JL.MSFTW11INT.352** Cloud Extended Timeout is set to 50
+- **MP.JL.MSFTW11INT.353** Disable Local Admin Merge is set to Disable Local Admin Merge
+- **MP.JL.MSFTW11INT.354** Enable Convert Warn To Block is set to Warn verdicts are converted to block
+- **MP.JL.MSFTW11INT.355** Enable File Hash Computation is set to Enable
+- **MP.JL.MSFTW11INT.356** Enable Network Protection is set to Enabled (block mode)
+- **MP.JL.MSFTW11INT.357** Hide Exclusions From Local Admins is set to If you enable this setting, local admins will no longer be able to see the exclusion list in Windows Security App or via PowerShell.
+- **MP.JL.MSFTW11INT.358** Oobe Enable Rtp And Sig Update is set to If you enable this setting, real-time protection and Security Intelligence Updates are enabled during OOBE.
+- **MP.JL.MSFTW11INT.359** Passive Remediation is set to PASSIVEREMEDIATIONFLAGSENSEAUTOREMEDIATION: Passive Remediation Sense AutoRemediation
+- **MP.JL.MSFTW11INT.360** PUA Protection is set to PUA Protection on. Detected items are blocked. They will show in history along with other threats.
+- **MP.JL.MSFTW11INT.361** Quick Scan Include Exclusions is set to If you set this setting to 1, all files and directories that are excluded from real-time protection using contextual exclusions are scanned during a quick scan.
+- **MP.JL.MSFTW11INT.362** Real Time Scan Direction is set to Monitor all files (bi-directional).
+- **MP.JL.MSFTW11INT.363** Submit Samples Consent is set to Send all samples automatically.
+- **MP.JL.MSFTW11INT.364** Configure System Guard Launch is set to Unmanaged Enables Secure Launch if supported by hardware
+- **MP.JL.MSFTW11INT.365** Credential Guard is set to (Enabled with UEFI lock) Turns on Credential Guard with UEFI lock.
+- **MP.JL.MSFTW11INT.366** Enable Virtualization Based Security is set to enable virtualization based security.
+- **MP.JL.MSFTW11INT.367** Machine Identity Isolation is set to (Disabled) Machine password is only LSASS-bound and stored in $MACHINE.ACC registry key.
+- **MP.JL.MSFTW11INT.368** Require Platform Security Features is set to Turns on VBS with Secure Boot.
+- **MP.JL.MSFTW11INT.369** Device Password Enabled is set to Enabled
+- **MP.JL.MSFTW11INT.370** Device Password Enabled: Device Password History is set to Enabled: 24
+- **MP.JL.MSFTW11INT.371** Device Password Enabled: Min Device Password Length is set to Enabled: 14
+- **MP.JL.MSFTW11INT.372** Device Enumeration Policy is set to Block all (Most restrictive)
+- **MP.JL.MSFTW11INT.373** Allow Windows Spotlight (User) is set to Allow
+- **MP.JL.MSFTW11INT.374** Allow Windows Spotlight (User): Allow Windows Consumer Features is set to Allow: Block
+- **MP.JL.MSFTW11INT.375** Allow Windows Spotlight (User): Allow Third Party Suggestions In Windows Spotlight (User) is set to Allow: Block
+- **MP.JL.MSFTW11INT.376** Enable Domain Network Firewall is set to True
+- **MP.JL.MSFTW11INT.377** Enable Domain Network Firewall: Enable Log Dropped Packets is set to True: Enable Logging Of Dropped Packets
+- **MP.JL.MSFTW11INT.378** Enable Domain Network Firewall: Default Outbound Action is set to True: Allow
+- **MP.JL.MSFTW11INT.379** Enable Domain Network Firewall: Disable Inbound Notifications is set to True: True
+- **MP.JL.MSFTW11INT.380** Enable Domain Network Firewall: Log Max File Size is set to True: 16384
+- **MP.JL.MSFTW11INT.381** Enable Domain Network Firewall: Default Inbound Action for Domain Profile is set to True: Block
+- **MP.JL.MSFTW11INT.382** Enable Domain Network Firewall: Enable Log Success Connections is set to True: Enable Logging Of Successful Connections
+- **MP.JL.MSFTW11INT.383** Enable Private Network Firewall is set to True
+- **MP.JL.MSFTW11INT.384** Enable Private Network Firewall: Log Max File Size is set to True: 16384
+- **MP.JL.MSFTW11INT.385** Enable Private Network Firewall: Default Inbound Action for Private Profile is set to True: Block
+- **MP.JL.MSFTW11INT.386** Enable Private Network Firewall: Enable Log Success Connections is set to True: Enable Logging Of Successful Connections
+- **MP.JL.MSFTW11INT.387** Enable Private Network Firewall: Enable Log Dropped Packets is set to True: Enable Logging Of Dropped Packets
+- **MP.JL.MSFTW11INT.388** Enable Private Network Firewall: Disable Inbound Notifications is set to True: True
+- **MP.JL.MSFTW11INT.389** Enable Private Network Firewall: Default Outbound Action is set to True: Allow
+- **MP.JL.MSFTW11INT.390** Enable Public Network Firewall is set to True
+- **MP.JL.MSFTW11INT.391** Enable Public Network Firewall: Enable Log Dropped Packets is set to True: Enable Logging Of Dropped Packets
+- **MP.JL.MSFTW11INT.392** Enable Public Network Firewall: Log Max File Size is set to True: 16384
+- **MP.JL.MSFTW11INT.393** Enable Public Network Firewall: Default Outbound Action is set to True: Allow
+- **MP.JL.MSFTW11INT.394** Enable Public Network Firewall: Disable Inbound Notifications is set to True: True
+- **MP.JL.MSFTW11INT.395** Enable Public Network Firewall: Allow Local Policy Merge is set to True: False
+- **MP.JL.MSFTW11INT.396** Enable Public Network Firewall: Default Inbound Action for Public Profile is set to True: Block
+- **MP.JL.MSFTW11INT.397** Enable Public Network Firewall: Enable Log Success Connections is set to True: Enable Logging Of Successful Connections
+- **MP.JL.MSFTW11INT.398** Enable Public Network Firewall: Allow Local Ipsec Policy Merge is set to True: False
+- **MP.JL.MSFTW11INT.399** PK Init Hash Algorithm Configuration is set to Enabled
+- **MP.JL.MSFTW11INT.400** PK Init Hash Algorithm Configuration: PK Init Hash Algorithm SHA256 is set to Enabled: Supported
+- **MP.JL.MSFTW11INT.401** PK Init Hash Algorithm Configuration: PK Init Hash Algorithm SHA384 is set to Enabled: Supported
+- **MP.JL.MSFTW11INT.402** PK Init Hash Algorithm Configuration: PK Init Hash Algorithm SHA512 is set to Enabled: Supported
+- **MP.JL.MSFTW11INT.403** PK Init Hash Algorithm Configuration: PK Init Hash Algorithm SHA1 is set to Enabled: Not Supported
+- **MP.JL.MSFTW11INT.404** Audit Client Does Not Support Encryption is set to Enabled
+- **MP.JL.MSFTW11INT.405** Audit Client Does Not Support Signing is set to Enabled
+- **MP.JL.MSFTW11INT.406** Audit Insecure Guest Logon is set to Enabled
+- **MP.JL.MSFTW11INT.407** Auth Rate Limiter Delay In Ms is set to 2000
+- **MP.JL.MSFTW11INT.408** Enable Auth Rate Limiter is set to Enabled
+- **MP.JL.MSFTW11INT.409** Enable Mailslots is set to Disabled
+- **MP.JL.MSFTW11INT.410** Max Smb2 Dialect is set to SMB 3.1.1
+- **MP.JL.MSFTW11INT.411** Min Smb2 Dialect is set to SMB 3.0.0
+- **MP.JL.MSFTW11INT.412** Audit Insecure Guest Logon is set to Enabled
+- **MP.JL.MSFTW11INT.413** Audit Server Does Not Support Encryption is set to Enabled
+- **MP.JL.MSFTW11INT.414** Audit Server Does Not Support Signing is set to Enabled
+- **MP.JL.MSFTW11INT.415** Enable Insecure Guest Logons is set to Disabled
+- **MP.JL.MSFTW11INT.416** Enable Mailslots is set to Disabled
+- **MP.JL.MSFTW11INT.417** Max Smb2 Dialect is set to SMB 3.1.1
+- **MP.JL.MSFTW11INT.418** Min Smb2 Dialect is set to SMB 3.0.0
+- **MP.JL.MSFTW11INT.419** Require Encryption is set to Disabled
+- **MP.JL.MSFTW11INT.420** Backup Directory is set to Backup the password to Microsoft Entra ID only
+- **MP.JL.MSFTW11INT.421** Accounts Limit Local Account Use Of Blank Passwords To Console Logon Only is set to Enabled
+- **MP.JL.MSFTW11INT.422** Interactive Logon Machine Inactivity Limit is set to 900
+- **MP.JL.MSFTW11INT.423** Interactive Logon Smart Card Removal Behavior is set to Lock Workstation
+- **MP.JL.MSFTW11INT.424** Microsoft Network Client Digitally Sign Communications Always is set to Enable
+- **MP.JL.MSFTW11INT.425** Microsoft Network Client Send Unencrypted Password To Third Party SMB Servers is set to Disable
+- **MP.JL.MSFTW11INT.426** Microsoft Network Server Digitally Sign Communications Always is set to Enable
+- **MP.JL.MSFTW11INT.427** Network Access Do Not Allow Anonymous Enumeration Of SAM Accounts is set to Enabled
+- **MP.JL.MSFTW11INT.428** Network Access Do Not Allow Anonymous Enumeration Of Sam Accounts And Shares is set to Enabled
+- **MP.JL.MSFTW11INT.429** Network Access Restrict Anonymous Access To Named Pipes And Shares is set to Enable
+- **MP.JL.MSFTW11INT.430** Network Security Do Not Store LAN Manager Hash Value On Next Password Change is set to Enable
+- **MP.JL.MSFTW11INT.431** Network Security LAN Manager Authentication Level is set to Send LM and NTLMv2 responses only. Refuse LM and NTLM
+- **MP.JL.MSFTW11INT.432** Network Security Minimum Session Security For NTLMSSP Based Clients is set to Require NTLM and 128-bit encryption
+- **MP.JL.MSFTW11INT.433** Network Security Minimum Session Security For NTLMSSP Based Servers is set to Require NTLM and 128-bit encryption
+- **MP.JL.MSFTW11INT.434** User Account Control Behavior Of The Elevation Prompt For Administrators is set to Prompt for consent on the secure desktop
+- **MP.JL.MSFTW11INT.435** User Account Control Behavior Of The Elevation Prompt For Standard Users is set to Automatically deny elevation requests
+- **MP.JL.MSFTW11INT.436** User Account Control Detect Application Installations And Prompt For Elevation is set to Enable
+- **MP.JL.MSFTW11INT.437** User Account Control Only Elevate UI Access Applications That Are Installed In Secure Locations is set to Enabled: Application runs with UIAccess integrity only if it resides in secure location.
+- **MP.JL.MSFTW11INT.438** User Account Control Run All Administrators In Admin Approval Mode is set to Enabled
+- **MP.JL.MSFTW11INT.439** User Account Control Use Admin Approval Mode is set to Enable
+- **MP.JL.MSFTW11INT.440** User Account Control Virtualize File And Registry Write Failures To Per User Locations is set to Enabled
+- **MP.JL.MSFTW11INT.441** Configure Lsa Protected Process is set to Enabled with UEFI lock. LSA will run as protected process and this configuration is UEFI locked.
+- **MP.JL.MSFTW11INT.442** Allow Game DVR is set to Block
+- **MP.JL.MSFTW11INT.443** MSI Allow User Control Over Install is set to Disabled
+- **MP.JL.MSFTW11INT.444** MSI Always Install With Elevated Privileges is set to Disabled
+- **MP.JL.MSFTW11INT.445** Configure Microsoft Defender SmartScreen is set to Enabled
+- **MP.JL.MSFTW11INT.446** Prevent bypassing Microsoft Defender SmartScreen prompts for sites is set to Enabled
+- **MP.JL.MSFTW11INT.447** Configure Windows Ready Print Driver Ranking is set to Enabled
+- **MP.JL.MSFTW11INT.448** Let Apps Activate With Voice Above Lock is set to Force deny. Windows apps cannot be activated by voice while the screen is locked, and users cannot change it.
+- **MP.JL.MSFTW11INT.449** Allow Indexing Encrypted Stores Or Items is set to Block
+- **MP.JL.MSFTW11INT.450** Notify Malicious is set to Enabled
+- **MP.JL.MSFTW11INT.451** Notify Password Reuse is set to Enabled
+- **MP.JL.MSFTW11INT.452** Notify Unsafe App is set to Enabled
+- **MP.JL.MSFTW11INT.453** Service Enabled is set to Enabled
+- **MP.JL.MSFTW11INT.454** Enable Smart Screen In Shell is set to Enabled
+- **MP.JL.MSFTW11INT.455** Prevent Override For Files In Shell is set to Enabled
+- **MP.JL.MSFTW11INT.456** Enable Sudo is set to Sudo is disabled.
+- **MP.JL.MSFTW11INT.457** Configure Xbox Accessory Management Service Startup Mode is set to Disabled
+- **MP.JL.MSFTW11INT.458** Configure Xbox Live Auth Manager Service Startup Mode is set to Disabled
+- **MP.JL.MSFTW11INT.459** Configure Xbox Live Game Save Service Startup Mode is set to Disabled
+- **MP.JL.MSFTW11INT.460** Configure Xbox Live Networking Service Startup Mode is set to Disabled
+- **MP.JL.MSFTW11INT.461** Enable Xbox Game Save Task is set to Disabled
+- **MP.JL.MSFTW11INT.462** Access From Network is set to *S-1-5-32-544, *S-1-5-32-555
+- **MP.JL.MSFTW11INT.463** Allow Local Log On is set to *S-1-5-32-544, *S-1-5-32-545
+- **MP.JL.MSFTW11INT.464** Backup Files And Directories is set to *S-1-5-32-544
+- **MP.JL.MSFTW11INT.465** Create Global Objects is set to *S-1-5-32-544, *S-1-5-19, *S-1-5-20, *S-1-5-6
+- **MP.JL.MSFTW11INT.466** Create Page File is set to *S-1-5-32-544
+- **MP.JL.MSFTW11INT.467** Debug Programs is set to *S-1-5-32-544
+- **MP.JL.MSFTW11INT.468** Deny Access From Network is set to *S-1-5-113
+- **MP.JL.MSFTW11INT.469** Deny Remote Desktop Services Log On is set to *S-1-5-113
+- **MP.JL.MSFTW11INT.470** Impersonate Client is set to *S-1-5-32-544, *S-1-5-6, *S-1-5-19, *S-1-5-20, *S-1-5-99-216390572-1995538116-3857911515-2404958512-2623887229
+- **MP.JL.MSFTW11INT.471** Load Unload Device Drivers is set to *S-1-5-32-544
+- **MP.JL.MSFTW11INT.472** Manage Auditing And Security Log is set to *S-1-5-32-544
+- **MP.JL.MSFTW11INT.473** Manage Volume is set to *S-1-5-32-544
+- **MP.JL.MSFTW11INT.474** Modify Firmware Environment is set to *S-1-5-32-544
+- **MP.JL.MSFTW11INT.475** Profile Single Process is set to *S-1-5-32-544
+- **MP.JL.MSFTW11INT.476** Remote Shutdown is set to *S-1-5-32-544
+- **MP.JL.MSFTW11INT.477** Restore Files And Directories is set to *S-1-5-32-544
+- **MP.JL.MSFTW11INT.478** Take Ownership is set to *S-1-5-32-544
+- **MP.JL.MSFTW11INT.479** Hypervisor Enforced Code Integrity is set to (Enabled with UEFI lock) Turns on Hypervisor-Protected Code Integrity with UEFI lock.
+- **MP.JL.MSFTW11INT.480** Allow Auto Connect To Wi Fi Sense Hotspots is set to Block
+- **MP.JL.MSFTW11INT.481** Allow Internet Sharing is set to Block
+- **MP.JL.MSFTW11INT.482** Facial Features Use Enhanced Anti Spoofing is set to true
+- **MP.JL.MSFTW11INT.483** Allow Windows Ink Workspace is set to ink workspace is enabled (feature is turned on), but the user cannot access it above the lock screen.
+- **MP.JL.MSFTW11INT.484** Network Access Restrict Clients Allowed To Make Remote Calls To SAM is set to O:BAG:BAD:(A;;RC;;;BA)
+
 ## ncsc-win11-intune 0.1.0
 
 First version.

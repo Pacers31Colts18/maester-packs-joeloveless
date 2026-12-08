@@ -17,6 +17,8 @@ One pack per baseline profile, one test per setting. Every pack needs Maester 3.
 | DoD Windows 11 STIG | [dod-win11-intune](dod-win11-intune/README.md) | `JL.DODW11INT` | DoD Windows 11 STIG v2.11 |
 | ASD Blueprint for Secure Cloud - Windows Hardening | [asd-win11-intune](asd-win11-intune/README.md) | `JL.ASDW11INT` | ASD Blueprint for Secure Cloud - Windows Hardening v1.3.6 |
 | NCSC Device Security Guidance - Windows | [ncsc-win11-intune](ncsc-win11-intune/README.md) | `JL.NCSCW11INT` | NCSC Device Security Guidance - Windows 11 v2.1 |
+| Microsoft Security Baseline for Windows 10 and later - 26H2 | [msft-win11-intune](msft-win11-intune/README.md) | `JL.MSFTW11INT` | Microsoft Security Baseline for Windows 10 and later - 26H2 v26300 |
+| Microsoft Security Baseline for Windows 10 and later - 26H2 | [msft-win11-intune](msft-win11-intune/README.md) | `JL.MSFTW11INT` | Microsoft Security Baseline for Windows 10 and later - 26H2 v1.0 |
 
 ## Install and run
 
