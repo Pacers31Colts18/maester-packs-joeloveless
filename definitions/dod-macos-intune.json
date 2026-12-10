@@ -439,17 +439,19 @@
     {
       "ref": "APPL-27-000090",
       "target": {
-        "type": "manual",
-        "category": "Session lock",
-        "name": "Unlocking another user's session"
+        "type": "customProfile",
+        "payloadType": "com.apple.loginwindow",
+        "key": "screenUnlockMode"
       },
       "rule": {
         "op": "equals",
-        "value": "Disabled"
+        "value": 1
       },
       "test": {
         "severity": "Medium",
-        "skipReason": "Set on the Mac by a script or terminal command, not by a configuration profile; the pack reads only Intune custom profiles."
+        "name": "Unlocking another user's session",
+        "valueName": "Disabled",
+        "area": "Session lock"
       }
     },
     {

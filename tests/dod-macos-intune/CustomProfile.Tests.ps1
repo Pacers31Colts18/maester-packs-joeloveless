@@ -237,6 +237,13 @@ Describe 'Built STIG tests refuse values that do not comply' {
         Invoke-BuiltTest '030' "<key>timeServer</key><string>$Server</string>" | Should -Be $Result
     }
 
+    It 'unlocking another user''s session with screenUnlockMode <Mode> gives <Result>' -ForEach @(
+        @{ Mode = 1; Result = $true }
+        @{ Mode = 2; Result = $false }
+    ) {
+        Invoke-BuiltTest '023' "<key>screenUnlockMode</key><integer>$Mode</integer>" | Should -Be $Result
+    }
+
     It 'does not tell the reader to script a device state: MP.JL.DODMACINT.<_>' -ForEach '115', '137', '147', '150', '151', '152', '161', '162' {
         $text = Get-Content -LiteralPath (Join-Path $script:Tests "Test.MP.JL.DODMACINT.$_.md") -Raw
         $text | Should -Not -Match 'remediation or platform script|script that sets it'

@@ -1,4 +1,4 @@
-function Test-JLUnlockingAnotherUserSSession {
+function Test-JLLoginwindowScreenUnlockMode {
     [MaesterTest(
         Id           = 'MP.JL.DODMACINT.023',
         Title        = 'Unlocking another user''s session is set to Disabled',
@@ -16,10 +16,32 @@ function Test-JLUnlockingAnotherUserSSession {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Why the pack can't check this recommendation; the report shows it as the skip reason.
-        [string] $SkipReason = 'Set on the Mac by a script or terminal command, not by a configuration profile; the pack reads only Intune custom profiles.'
+        # Per setting, same position in each list: the payload type, the key (/ goes into a dictionary or list), how it
+        # is compared, and the required value.
+        [string[]] $PayloadType = 'com.apple.loginwindow',
+        [string[]] $Key = 'screenUnlockMode',
+        [string[]] $Operator = 'eq',
+        [string[]] $Expected = '1',
+
+        # Only profiles whose name matches this wildcard count, such as 'STIG-macOS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
+        [string] $PolicyNameFilter,
+
+        # Count profiles that are not assigned to anything.
+        [bool] $IncludeUnassigned = $false,
+
+        # Pass even when a counted profile sets a value that does not meet the requirement.
+        [bool] $AllowConflicts = $false
     )
 
-    Add-MtTestResultDetail -SkippedBecause Custom -SkippedCustomReason $SkipReason
-    return $null
+    $Params = @{
+        PayloadType         = $PayloadType
+        Key                 = $Key
+        Operator            = $Operator
+        Expected            = $Expected
+        PolicyNameFilter    = $PolicyNameFilter
+        IncludeUnassigned   = $IncludeUnassigned
+        AllowConflicts      = $AllowConflicts
+    }
+
+    Test-JlIntuneCustomProfileSetting @Params
 }

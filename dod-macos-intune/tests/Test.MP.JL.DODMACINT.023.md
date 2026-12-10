@@ -2,12 +2,14 @@
 
 DoD Apple macOS 27 STIG, recommendation APPL-27-000090.
 
-This test is always skipped: Set on the Mac by a script or terminal command, not by a configuration profile; the pack reads only Intune custom profiles. Check **Unlocking another user's session** on the devices, or in the results of the script that sets it.
+The test passes when assigned macOS custom configuration profiles show that `screenUnlockMode` in `com.apple.loginwindow` is `1`, and no other assigned profile sets otherwise.
 
 #### Remediation action
 
-1. In the [Microsoft Intune admin center](https://intune.microsoft.com), go to **Devices** > **Scripts and remediations**.
-2. Set **Unlocking another user's session** to **Disabled** with a remediation or platform script, and assign it to your devices.
+1. Create or edit a `.mobileconfig` file: set `screenUnlockMode` in `com.apple.loginwindow` to `1`.
+2. In the [Microsoft Intune admin center](https://intune.microsoft.com), go to **Devices** > **Configuration**, create a macOS
+   profile from **Templates** > **Custom** and upload the file.
+3. Assign the profile to your devices, and remove any other assigned profile that sets otherwise.
 
 <!--- Results --->
 %TestResult%
