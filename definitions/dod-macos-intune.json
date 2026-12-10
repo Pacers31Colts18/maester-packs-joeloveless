@@ -558,13 +558,13 @@
         "key": "timeServer"
       },
       "rule": {
-        "op": "matches",
-        "value": "\\.usno\\.navy\\.mil"
+        "op": "equals",
+        "value": "time.nist.gov"
       },
       "test": {
         "severity": "Medium",
         "name": "Time server",
-        "valueName": "a USNO time server",
+        "valueName": "a NIST time server",
         "area": "Time"
       }
     },
@@ -2142,7 +2142,8 @@
       },
       "test": {
         "severity": "Medium",
-        "skipReason": "Needs a review of the certificates on the device against the approved list."
+        "skipReason": "Needs a review of the certificates on the device against the approved list.",
+        "remediation": "1. Get the approved certificates from your certificate authority.\n2. Install them in the System keychain, for example with a certificate profile in Intune.\n3. Check the System keychain on a device against the approved list."
       }
     },
     {
@@ -2171,14 +2172,15 @@
         "key": "maxPINAgeInDays"
       },
       "rule": {
-        "op": "atMost",
-        "value": 180
+        "op": "matches",
+        "value": "^([1-9][0-9]?|1[0-7][0-9]|180)$"
       },
       "test": {
         "severity": "Medium",
         "name": "Maximum password age",
-        "valueName": "180 days",
-        "area": "Password policy"
+        "valueName": "180 days or less",
+        "area": "Password policy",
+        "remediation": "1. Create or edit a `.mobileconfig` file: set `maxPINAgeInDays` in `com.apple.mobiledevice.passwordpolicy` to a number from 1 to 180.\n2. In the [Microsoft Intune admin center](https://intune.microsoft.com), go to **Devices** > **Configuration**, create a macOS\n   profile from **Templates** > **Custom** and upload the file.\n3. Assign the profile to your devices, and remove any other assigned profile that sets otherwise."
       }
     },
     {
@@ -2347,13 +2349,14 @@
       },
       "rule": {
         "op": "matches",
-        "value": "^(?=.*\\(\\?=\\.\\*\\[A-Z\\]\\))(?=.*\\(\\?=\\.\\*\\[a-z\\]\\))(?=.*\\(\\?=\\.\\*\\[0-9\\]\\))"
+        "value": "(?-i)^(?=.*\\(\\?=\\.\\*\\[A-Z\\]\\))(?=.*\\(\\?=\\.\\*\\[a-z\\]\\))"
       },
       "test": {
         "severity": "Medium",
         "name": "Password pattern",
-        "valueName": "lowercase, uppercase and a number",
-        "area": "Password policy"
+        "valueName": "lowercase and uppercase",
+        "area": "Password policy",
+        "remediation": "1. Create or edit a `.mobileconfig` file: in `com.apple.mobiledevice.passwordpolicy`, set `passwordContentRegex` under `customRegex` to\n   `^(?=.*[A-Z])(?=.*[a-z]).*$`.\n2. In the [Microsoft Intune admin center](https://intune.microsoft.com), go to **Devices** > **Configuration**, create a macOS\n   profile from **Templates** > **Custom** and upload the file.\n3. Assign the profile to your devices, and remove any other assigned profile that sets otherwise."
       }
     },
     {
@@ -2513,7 +2516,8 @@
       },
       "test": {
         "severity": "High",
-        "skipReason": "A device security state set in Recovery mode, not by a configuration profile; check it on the device."
+        "skipReason": "A device security state set in Recovery mode, not by a configuration profile; check it on the device.",
+        "remediation": "1. Start the Mac in Recovery mode and open **Terminal** from the **Utilities** menu.\n2. Run `/usr/bin/csrutil enable` and restart."
       }
     },
     {
@@ -2697,7 +2701,8 @@
       },
       "test": {
         "severity": "Medium",
-        "skipReason": "A device security state set in Recovery mode, not by a configuration profile; check it on the device."
+        "skipReason": "A device security state set in Recovery mode, not by a configuration profile; check it on the device.",
+        "remediation": "1. Start the Mac in Recovery mode and open **Terminal** from the **Utilities** menu.\n2. Run `/usr/bin/csrutil authenticated-root enable` and restart."
       }
     },
     {
@@ -2769,7 +2774,8 @@
       },
       "test": {
         "severity": "Medium",
-        "skipReason": "A device security state set in Recovery mode, not by a configuration profile; check it on the device."
+        "skipReason": "A device security state set in Recovery mode, not by a configuration profile; check it on the device.",
+        "remediation": "1. Start the Mac in Recovery mode.\n2. Open **Startup Security Utility** and select **Full Security**."
       }
     },
     {
@@ -2785,7 +2791,8 @@
       },
       "test": {
         "severity": "High",
-        "skipReason": "Enrollment state of the device; check it in the Intune device list."
+        "skipReason": "Enrollment state of the device; check it in the Intune device list.",
+        "remediation": "1. Enroll the Mac in device management with user approval (User Approved MDM).\n2. Check on the device with `profiles status -type enrollment`."
       }
     },
     {
@@ -2801,7 +2808,8 @@
       },
       "test": {
         "severity": "Medium",
-        "skipReason": "Set by an MDM command, not a configuration profile; check it on the device record."
+        "skipReason": "Set by an MDM command, not a configuration profile; check it on the device record.",
+        "remediation": "1. Set a Recovery Lock password from your device management service (the SetRecoveryLock MDM command).\n2. Check that the device reports Recovery Lock as enabled."
       }
     },
     {
@@ -2961,7 +2969,8 @@
       },
       "test": {
         "severity": "High",
-        "skipReason": "Needs the OS version of each device; the pack reads policy configuration, not device state."
+        "skipReason": "Needs the OS version of each device; the pack reads policy configuration, not device state.",
+        "remediation": "1. Upgrade the Mac to a macOS version that Apple still supports."
       }
     },
     {
@@ -2977,7 +2986,8 @@
       },
       "test": {
         "severity": "High",
-        "skipReason": "Needs the update state of each device; the pack reads policy configuration, not device state."
+        "skipReason": "Needs the update state of each device; the pack reads policy configuration, not device state.",
+        "remediation": "1. Install security updates within 30 days, unless an authoritative source directs another period.\n2. In Intune, you can enforce this with a macOS software update policy."
       }
     }
   ]

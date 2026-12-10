@@ -1,7 +1,7 @@
 function Test-JLMCXTimeServer {
     [MaesterTest(
         Id           = 'MP.JL.DODMACINT.030',
-        Title        = 'Time server is set to a USNO time server',
+        Title        = 'Time server is set to a NIST time server',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Time',
@@ -20,8 +20,8 @@ function Test-JLMCXTimeServer {
         # is compared, and the required value.
         [string[]] $PayloadType = 'com.apple.MCX',
         [string[]] $Key = 'timeServer',
-        [string[]] $Operator = 'match',
-        [string[]] $Expected = '\.usno\.navy\.mil',
+        [string[]] $Operator = 'eq',
+        [string[]] $Expected = 'time.nist.gov',
 
         # Only profiles whose name matches this wildcard count, such as 'STIG-macOS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

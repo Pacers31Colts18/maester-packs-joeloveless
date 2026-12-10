@@ -186,3 +186,59 @@ Describe 'Test-JlIntuneCustomProfileSetting' {
         { Invoke-ProfileTest 'a', 'b' 'k' 'eq' 'v' } | Should -Throw '*one item per setting*'
     }
 }
+
+Describe 'Built STIG tests refuse values that do not comply' {
+    BeforeAll {
+        $script:Tests = Join-Path $PSScriptRoot '../../dod-macos-intune/tests'
+
+        # Runs a built test's own settings (its parameter defaults) against one profile holding $Body.
+        function Invoke-BuiltTest([string] $Number, [string] $Body) {
+            $ast = [System.Management.Automation.Language.Parser]::ParseFile((Join-Path $script:Tests "Test.MP.JL.DODMACINT.$Number.ps1"), [ref]$null, [ref]$null)
+            $defaults = @{}
+            foreach ($p in $ast.FindAll({ $args[0] -is [System.Management.Automation.Language.ParameterAst] }, $true)) {
+                if ($p.DefaultValue) { $defaults[$p.Name.VariablePath.UserPath] = $p.DefaultValue.SafeGetValue() }
+            }
+            $script:GraphCalls = [System.Collections.Generic.List[string]]::new()
+            $script:GraphError = $null
+            $script:Graph = @{ 'deviceManagement/deviceConfigurations' = @() }
+            Add-FakeProfile 'p1' 'Profile' (New-Plist (New-Payload $defaults.PayloadType $Body))
+            Invoke-ProfileTest $defaults.PayloadType $defaults.Key $defaults.Operator $defaults.Expected
+        }
+        function New-PatternBody([string] $Pattern) { "<key>customRegex</key><dict><key>passwordContentRegex</key><string>$Pattern</string></dict>" }
+    }
+
+    It 'password pattern <Pattern> gives <Result>' -ForEach @(
+        @{ Pattern = '^(?=.*[A-Z])(?=.*[a-z]).*$'; Result = $true }
+        @{ Pattern = '^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).*$'; Result = $true }
+        @{ Pattern = '^(?=.*[a-z]).*$'; Result = $false }
+        @{ Pattern = '^(?=.*[a-z])(?=.*[a-z]).*$'; Result = $false }
+        @{ Pattern = '^(?=.*[A-Z])(?=.*[0-9]).*$'; Result = $false }
+    ) {
+        Invoke-BuiltTest '127' (New-PatternBody $Pattern) | Should -Be $Result
+    }
+
+    It 'maximum password age <Days> gives <Result>' -ForEach @(
+        @{ Days = -1; Result = $false }
+        @{ Days = 0; Result = $false }
+        @{ Days = 1; Result = $true }
+        @{ Days = 180; Result = $true }
+        @{ Days = 181; Result = $false }
+    ) {
+        Invoke-BuiltTest '117' "<key>maxPINAgeInDays</key><integer>$Days</integer>" | Should -Be $Result
+    }
+
+    It 'time server <Server> gives <Result>' -ForEach @(
+        @{ Server = 'time.nist.gov'; Result = $true }
+        @{ Server = 'time.nist.gov.example.com'; Result = $false }
+        @{ Server = 'timeXnist.gov'; Result = $false }
+        @{ Server = 'time.nist.gov tick.usno.navy.mil'; Result = $false }
+        @{ Server = 'tick.usno.navy.mil'; Result = $false }
+    ) {
+        Invoke-BuiltTest '030' "<key>timeServer</key><string>$Server</string>" | Should -Be $Result
+    }
+
+    It 'does not tell the reader to script a device state: MP.JL.DODMACINT.<_>' -ForEach '115', '137', '147', '150', '151', '152', '161', '162' {
+        $text = Get-Content -LiteralPath (Join-Path $script:Tests "Test.MP.JL.DODMACINT.$_.md") -Raw
+        $text | Should -Not -Match 'remediation or platform script|script that sets it'
+    }
+}

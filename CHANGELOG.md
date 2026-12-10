@@ -33,7 +33,7 @@ First version.
 - **MP.JL.DODMACINT.027** SSH server unused connection timeout is set to 900
 - **MP.JL.DODMACINT.028** SSH client server alive count is set to 0
 - **MP.JL.DODMACINT.029** Automatic logout delay is set to 86400 seconds
-- **MP.JL.DODMACINT.030** Time server is set to a USNO time server
+- **MP.JL.DODMACINT.030** Time server is set to a NIST time server
 - **MP.JL.DODMACINT.031** Time synchronization service is set to Running
 - **MP.JL.DODMACINT.032** sudo logging is set to Enabled
 - **MP.JL.DODMACINT.033** Auditing of administrative actions is set to Enabled
@@ -120,7 +120,7 @@ First version.
 - **MP.JL.DODMACINT.114** iPhone Mirroring is set to Disabled
 - **MP.JL.DODMACINT.115** System keychain certificates is set to from approved authorities
 - **MP.JL.DODMACINT.116** Letters and numbers in passwords is set to Required
-- **MP.JL.DODMACINT.117** Maximum password age is at most 180 days
+- **MP.JL.DODMACINT.117** Maximum password age is set to 180 days or less
 - **MP.JL.DODMACINT.118** Minimum password length is at least 14 characters
 - **MP.JL.DODMACINT.119** Special characters in passwords is at least 1
 - **MP.JL.DODMACINT.120** Password hints at the login window is set to Never shown
@@ -130,7 +130,7 @@ First version.
 - **MP.JL.DODMACINT.124** Multifactor authentication for login is set to Enforced
 - **MP.JL.DODMACINT.125** Multifactor authentication for su is set to Enforced
 - **MP.JL.DODMACINT.126** Multifactor authentication for sudo is set to Enforced
-- **MP.JL.DODMACINT.127** Password pattern is set to lowercase, uppercase and a number
+- **MP.JL.DODMACINT.127** Password pattern is set to lowercase and uppercase
 - **MP.JL.DODMACINT.128** Minimum password age is set to 24 hours
 - **MP.JL.DODMACINT.129** Disabling of inactive accounts is set to after 35 days
 - **MP.JL.DODMACINT.130** Apple System Log file owner is set to root:wheel

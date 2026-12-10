@@ -1,7 +1,7 @@
 function Test-JLMobiledevicePasswordpolicyCustomRegexPasswordContentRegex {
     [MaesterTest(
         Id           = 'MP.JL.DODMACINT.127',
-        Title        = 'Password pattern is set to lowercase, uppercase and a number',
+        Title        = 'Password pattern is set to lowercase and uppercase',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Password policy',
@@ -21,7 +21,7 @@ function Test-JLMobiledevicePasswordpolicyCustomRegexPasswordContentRegex {
         [string[]] $PayloadType = 'com.apple.mobiledevice.passwordpolicy',
         [string[]] $Key = 'customRegex/passwordContentRegex',
         [string[]] $Operator = 'match',
-        [string[]] $Expected = '^(?=.*\(\?=\.\*\[A-Z\]\))(?=.*\(\?=\.\*\[a-z\]\))(?=.*\(\?=\.\*\[0-9\]\))',
+        [string[]] $Expected = '(?-i)^(?=.*\(\?=\.\*\[A-Z\]\))(?=.*\(\?=\.\*\[a-z\]\))',
 
         # Only profiles whose name matches this wildcard count, such as 'STIG-macOS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

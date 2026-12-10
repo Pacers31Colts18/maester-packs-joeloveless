@@ -96,7 +96,7 @@ The pack's Code and test IDs stay the same, so `Update-MtPack` moves everyone to
 | MP.JL.DODMACINT.027 | APPL-27-000130 | SSH server unused connection timeout is set to 900 | Medium |
 | MP.JL.DODMACINT.028 | APPL-27-000140 | SSH client server alive count is set to 0 | Medium |
 | MP.JL.DODMACINT.029 | APPL-27-000160 | Automatic logout delay is set to 86400 seconds | Medium |
-| MP.JL.DODMACINT.030 | APPL-27-000170 | Time server is set to a USNO time server | Medium |
+| MP.JL.DODMACINT.030 | APPL-27-000170 | Time server is set to a NIST time server | Medium |
 | MP.JL.DODMACINT.031 | APPL-27-000180 | Time synchronization service is set to Running | Medium |
 | MP.JL.DODMACINT.032 | APPL-27-000190 | sudo logging is set to Enabled | Medium |
 | MP.JL.DODMACINT.033 | APPL-27-001001 | Auditing of administrative actions is set to Enabled | Medium |
@@ -183,7 +183,7 @@ The pack's Code and test IDs stay the same, so `Update-MtPack` moves everyone to
 | MP.JL.DODMACINT.114 | APPL-27-002271 | iPhone Mirroring is set to Disabled | Medium |
 | MP.JL.DODMACINT.115 | APPL-27-003001 | System keychain certificates is set to from approved authorities | Medium |
 | MP.JL.DODMACINT.116 | APPL-27-003007 | Letters and numbers in passwords is set to Required | Medium |
-| MP.JL.DODMACINT.117 | APPL-27-003008 | Maximum password age is at most 180 days | Medium |
+| MP.JL.DODMACINT.117 | APPL-27-003008 | Maximum password age is set to 180 days or less | Medium |
 | MP.JL.DODMACINT.118 | APPL-27-003010 | Minimum password length is at least 14 characters | Medium |
 | MP.JL.DODMACINT.119 | APPL-27-003011 | Special characters in passwords is at least 1 | Medium |
 | MP.JL.DODMACINT.120 | APPL-27-003012 | Password hints at the login window is set to Never shown | Medium |
@@ -193,7 +193,7 @@ The pack's Code and test IDs stay the same, so `Update-MtPack` moves everyone to
 | MP.JL.DODMACINT.124 | APPL-27-003050 | Multifactor authentication for login is set to Enforced | High |
 | MP.JL.DODMACINT.125 | APPL-27-003051 | Multifactor authentication for su is set to Enforced | High |
 | MP.JL.DODMACINT.126 | APPL-27-003052 | Multifactor authentication for sudo is set to Enforced | High |
-| MP.JL.DODMACINT.127 | APPL-27-003060 | Password pattern is set to lowercase, uppercase and a number | Medium |
+| MP.JL.DODMACINT.127 | APPL-27-003060 | Password pattern is set to lowercase and uppercase | Medium |
 | MP.JL.DODMACINT.128 | APPL-27-003070 | Minimum password age is set to 24 hours | Medium |
 | MP.JL.DODMACINT.129 | APPL-27-003080 | Disabling of inactive accounts is set to after 35 days | Medium |
 | MP.JL.DODMACINT.130 | APPL-27-004001 | Apple System Log file owner is set to root:wheel | Medium |

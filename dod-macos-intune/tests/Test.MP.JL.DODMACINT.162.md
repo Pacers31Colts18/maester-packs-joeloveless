@@ -2,12 +2,12 @@
 
 DoD Apple macOS 27 STIG, recommendation APPL-27-999999.
 
-This test is always skipped: Needs the update state of each device; the pack reads policy configuration, not device state. Check **Security updates** on the devices, or in the results of the script that sets it.
+This test is always skipped: Needs the update state of each device; the pack reads policy configuration, not device state. Check **Security updates** on the devices.
 
 #### Remediation action
 
-1. In the [Microsoft Intune admin center](https://intune.microsoft.com), go to **Devices** > **Scripts and remediations**.
-2. Set **Security updates** to **installed within 30 days** with a remediation or platform script, and assign it to your devices.
+1. Install security updates within 30 days, unless an authoritative source directs another period.
+2. In Intune, you can enforce this with a macOS software update policy.
 
 <!--- Results --->
 %TestResult%

@@ -1,7 +1,7 @@
 function Test-JLMobiledevicePasswordpolicyMaxPINAgeInDays {
     [MaesterTest(
         Id           = 'MP.JL.DODMACINT.117',
-        Title        = 'Maximum password age is at most 180 days',
+        Title        = 'Maximum password age is set to 180 days or less',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Password policy',
@@ -20,8 +20,8 @@ function Test-JLMobiledevicePasswordpolicyMaxPINAgeInDays {
         # is compared, and the required value.
         [string[]] $PayloadType = 'com.apple.mobiledevice.passwordpolicy',
         [string[]] $Key = 'maxPINAgeInDays',
-        [string[]] $Operator = 'le',
-        [string[]] $Expected = '180',
+        [string[]] $Operator = 'match',
+        [string[]] $Expected = '^([1-9][0-9]?|1[0-7][0-9]|180)$',
 
         # Only profiles whose name matches this wildcard count, such as 'STIG-macOS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
