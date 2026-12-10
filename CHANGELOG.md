@@ -1,5 +1,172 @@
 # Changelog
 
+## dod-macos-intune 0.1.0
+
+First version.
+
+- **MP.JL.DODMACINT.001** Unlock with Apple Watch is set to Disabled
+- **MP.JL.DODMACINT.002** Password to unlock the screen saver is set to Required
+- **MP.JL.DODMACINT.003** Screen saver password delay is at most 5 seconds
+- **MP.JL.DODMACINT.004** Action when a smart token is removed is set to Lock the session
+- **MP.JL.DODMACINT.005** Hot corners is set to Disabled
+- **MP.JL.DODMACINT.006** Host information at the login window is set to Hidden
+- **MP.JL.DODMACINT.007** Temporary and emergency account removal is set to within 72 hours
+- **MP.JL.DODMACINT.008** Automatic time setting is set to Enforced
+- **MP.JL.DODMACINT.009** Failed login attempts allowed is set to 3 or fewer
+- **MP.JL.DODMACINT.010** Notice and consent banner text for remote login is set to the DoW banner
+- **MP.JL.DODMACINT.011** SSH banner is set to shown before login
+- **MP.JL.DODMACINT.012** Notice and consent banner at the login window is set to the DoW banner
+- **MP.JL.DODMACINT.013** Access control lists on audit log files is set to None
+- **MP.JL.DODMACINT.014** Access control lists on the audit log folder is set to None
+- **MP.JL.DODMACINT.015** FileVault automatic login is set to Disabled
+- **MP.JL.DODMACINT.016** SSH server client alive interval is set to 900
+- **MP.JL.DODMACINT.017** SSH server client alive count is set to 1
+- **MP.JL.DODMACINT.018** SSH server login grace time is set to 30
+- **MP.JL.DODMACINT.019** SSH server ciphers is set to FIPS-compliant only
+- **MP.JL.DODMACINT.020** SSH client ciphers is set to FIPS-compliant only
+- **MP.JL.DODMACINT.021** Account lockout time is at least 15 minutes
+- **MP.JL.DODMACINT.022** Screen saver idle time is set to 900 seconds or less
+- **MP.JL.DODMACINT.023** Unlocking another user's session is set to Disabled
+- **MP.JL.DODMACINT.024** Root login is set to Disabled
+- **MP.JL.DODMACINT.025** SSH client server alive interval is set to 900
+- **MP.JL.DODMACINT.026** SSH server inactive channel timeout is set to 900
+- **MP.JL.DODMACINT.027** SSH server unused connection timeout is set to 900
+- **MP.JL.DODMACINT.028** SSH client server alive count is set to 0
+- **MP.JL.DODMACINT.029** Automatic logout delay is set to 86400 seconds
+- **MP.JL.DODMACINT.030** Time server is set to a NIST time server
+- **MP.JL.DODMACINT.031** Time synchronization service is set to Running
+- **MP.JL.DODMACINT.032** sudo logging is set to Enabled
+- **MP.JL.DODMACINT.033** Auditing of administrative actions is set to Enabled
+- **MP.JL.DODMACINT.034** Auditing of logins and logouts is set to Enabled
+- **MP.JL.DODMACINT.035** Security auditing service is set to Running
+- **MP.JL.DODMACINT.036** Audit log file owner is set to root
+- **MP.JL.DODMACINT.037** Audit log folder owner is set to root
+- **MP.JL.DODMACINT.038** Audit log file group is set to wheel
+- **MP.JL.DODMACINT.039** Audit log folder group is set to wheel
+- **MP.JL.DODMACINT.040** Audit log file mode is set to 440 or stricter
+- **MP.JL.DODMACINT.041** Audit log folder mode is set to 700 or stricter
+- **MP.JL.DODMACINT.042** Auditing of attribute deletions is set to Enabled
+- **MP.JL.DODMACINT.043** Auditing of attribute changes is set to Enabled
+- **MP.JL.DODMACINT.044** Auditing of failed reads is set to Enabled
+- **MP.JL.DODMACINT.045** Auditing of failed writes is set to Enabled
+- **MP.JL.DODMACINT.046** Auditing of failed program execution is set to Enabled
+- **MP.JL.DODMACINT.047** Audit record retention is set to 7 days
+- **MP.JL.DODMACINT.048** Audit storage free space warning is set to 25 percent
+- **MP.JL.DODMACINT.049** Audit failure notification is set to Enabled
+- **MP.JL.DODMACINT.050** Auditing of authentication events is set to Enabled
+- **MP.JL.DODMACINT.051** Smart card certificate trust check is set to Moderate
+- **MP.JL.DODMACINT.052** Root login over SSH is set to Disabled
+- **MP.JL.DODMACINT.053** audit_control file group is set to wheel
+- **MP.JL.DODMACINT.054** audit_control file owner is set to root
+- **MP.JL.DODMACINT.055** audit_control file mode is set to 440 or stricter
+- **MP.JL.DODMACINT.056** Access control lists on audit_control is set to None
+- **MP.JL.DODMACINT.057** SSH password authentication is set to Disabled
+- **MP.JL.DODMACINT.058** SMB file sharing is set to Disabled
+- **MP.JL.DODMACINT.059** NFS service is set to Disabled
+- **MP.JL.DODMACINT.060** Location Services is set to Disabled
+- **MP.JL.DODMACINT.061** Bonjour multicast advertising is set to Disabled
+- **MP.JL.DODMACINT.062** UUCP service is set to Disabled
+- **MP.JL.DODMACINT.063** Internet Sharing is set to Disabled
+- **MP.JL.DODMACINT.064** Built-in web server is set to Disabled
+- **MP.JL.DODMACINT.065** AirDrop is set to Disabled
+- **MP.JL.DODMACINT.066** FaceTime includes Blocked
+- **MP.JL.DODMACINT.067** iCloud Calendar is set to Disabled
+- **MP.JL.DODMACINT.068** iCloud Reminders is set to Disabled
+- **MP.JL.DODMACINT.069** iCloud Contacts is set to Disabled
+- **MP.JL.DODMACINT.070** iCloud Mail is set to Disabled
+- **MP.JL.DODMACINT.071** iCloud Notes is set to Disabled
+- **MP.JL.DODMACINT.072** Camera is set to Disabled
+- **MP.JL.DODMACINT.073** Siri is set to Disabled
+- **MP.JL.DODMACINT.074** Diagnostic and usage data sent to Apple is set to Disabled
+- **MP.JL.DODMACINT.075** Remote Apple Events is set to Disabled
+- **MP.JL.DODMACINT.076** Audio recordings sent to Apple is set to Disabled
+- **MP.JL.DODMACINT.077** Spotlight search data sent to Apple is set to Disabled
+- **MP.JL.DODMACINT.078** Setup Assistant: Apple ID includes Skipped
+- **MP.JL.DODMACINT.079** Setup Assistant: Privacy includes Skipped
+- **MP.JL.DODMACINT.080** Setup Assistant: iCloud storage includes Skipped
+- **MP.JL.DODMACINT.081** TFTP service is set to Disabled
+- **MP.JL.DODMACINT.082** Setup Assistant: Siri includes Skipped
+- **MP.JL.DODMACINT.083** iCloud Keychain sync is set to Disabled
+- **MP.JL.DODMACINT.084** iCloud document sync is set to Disabled
+- **MP.JL.DODMACINT.085** iCloud bookmarks is set to Disabled
+- **MP.JL.DODMACINT.086** iCloud Photo Library is set to Disabled
+- **MP.JL.DODMACINT.087** Screen Sharing and Remote Desktop is set to Disabled
+- **MP.JL.DODMACINT.088** System Settings pane: Wallet and Apple Pay includes Disabled
+- **MP.JL.DODMACINT.089** System Settings pane: Siri includes Disabled
+- **MP.JL.DODMACINT.090** Gatekeeper: unidentified developers is set to Blocked
+- **MP.JL.DODMACINT.091** Bluetooth is set to Disabled
+- **MP.JL.DODMACINT.092** Guest account is set to Disabled
+- **MP.JL.DODMACINT.093** Gatekeeper is set to Enabled
+- **MP.JL.DODMACINT.094** Automatic login is set to Disabled
+- **MP.JL.DODMACINT.095** Home folder permissions is set to 700 or 711
+- **MP.JL.DODMACINT.096** Changing system-wide settings is set to Administrator password required
+- **MP.JL.DODMACINT.097** AirPlay Receiver is set to Disabled
+- **MP.JL.DODMACINT.098** Touch ID unlock is set to Disabled
+- **MP.JL.DODMACINT.099** Media Sharing is set to Disabled
+- **MP.JL.DODMACINT.100** Bluetooth Sharing is set to Disabled
+- **MP.JL.DODMACINT.101** Apple ID and internet account changes is set to Disabled
+- **MP.JL.DODMACINT.102** Content Caching is set to Disabled
+- **MP.JL.DODMACINT.103** iCloud Desktop and Documents sync is set to Disabled
+- **MP.JL.DODMACINT.104** Game Center is set to Disabled
+- **MP.JL.DODMACINT.105** iCloud Private Relay is set to Disabled
+- **MP.JL.DODMACINT.106** Find My is set to Disabled
+- **MP.JL.DODMACINT.107** Personalized advertising is set to Disabled
+- **MP.JL.DODMACINT.108** Siri and Dictation data sent to Apple is set to Disabled
+- **MP.JL.DODMACINT.109** On-device only dictation is set to Enforced
+- **MP.JL.DODMACINT.110** Printer Sharing is set to Disabled
+- **MP.JL.DODMACINT.111** Remote Management is set to Disabled
+- **MP.JL.DODMACINT.112** System Settings pane: Bluetooth includes Disabled
+- **MP.JL.DODMACINT.113** iCloud Freeform is set to Disabled
+- **MP.JL.DODMACINT.114** iPhone Mirroring is set to Disabled
+- **MP.JL.DODMACINT.115** System keychain certificates is set to from approved authorities
+- **MP.JL.DODMACINT.116** Letters and numbers in passwords is set to Required
+- **MP.JL.DODMACINT.117** Maximum password age is set to 180 days or less
+- **MP.JL.DODMACINT.118** Minimum password length is at least 14 characters
+- **MP.JL.DODMACINT.119** Special characters in passwords is at least 1
+- **MP.JL.DODMACINT.120** Password hints at the login window is set to Never shown
+- **MP.JL.DODMACINT.121** Password hints stored on user accounts is set to None
+- **MP.JL.DODMACINT.122** Smart card authentication is set to Enforced
+- **MP.JL.DODMACINT.123** Use of smart cards is set to Allowed
+- **MP.JL.DODMACINT.124** Multifactor authentication for login is set to Enforced
+- **MP.JL.DODMACINT.125** Multifactor authentication for su is set to Enforced
+- **MP.JL.DODMACINT.126** Multifactor authentication for sudo is set to Enforced
+- **MP.JL.DODMACINT.127** Password pattern is set to lowercase and uppercase
+- **MP.JL.DODMACINT.128** Minimum password age is set to 24 hours
+- **MP.JL.DODMACINT.129** Disabling of inactive accounts is set to after 35 days
+- **MP.JL.DODMACINT.130** Apple System Log file owner is set to root:wheel
+- **MP.JL.DODMACINT.131** Apple System Log file mode is set to 640 or stricter
+- **MP.JL.DODMACINT.132** sudo reauthentication is set to every time
+- **MP.JL.DODMACINT.133** System log file owner is set to root:wheel
+- **MP.JL.DODMACINT.134** System log file mode is set to 640 or stricter
+- **MP.JL.DODMACINT.135** install.log retention is set to 365 days
+- **MP.JL.DODMACINT.136** sudo timestamp type is set to tty
+- **MP.JL.DODMACINT.137** System Integrity Protection is set to Enabled
+- **MP.JL.DODMACINT.138** Turning FileVault off is set to Not allowed
+- **MP.JL.DODMACINT.139** Application Firewall is set to Enabled
+- **MP.JL.DODMACINT.140** Login window prompt is set to User name and password
+- **MP.JL.DODMACINT.141** Setup Assistant: Touch ID includes Skipped
+- **MP.JL.DODMACINT.142** Setup Assistant: Screen Time includes Skipped
+- **MP.JL.DODMACINT.143** Setup Assistant: Unlock with Apple Watch includes Skipped
+- **MP.JL.DODMACINT.144** Handoff is set to Disabled
+- **MP.JL.DODMACINT.145** Password sharing requests from nearby devices is set to Disabled
+- **MP.JL.DODMACINT.146** Erase All Content and Settings is set to Disabled
+- **MP.JL.DODMACINT.147** Authenticated Root is set to Enabled
+- **MP.JL.DODMACINT.148** Software installation under /Users/ is set to Blocked
+- **MP.JL.DODMACINT.149** USB restricted mode is set to Enabled
+- **MP.JL.DODMACINT.150** Secure Boot level is set to Full
+- **MP.JL.DODMACINT.151** MDM enrollment is set to User Approved
+- **MP.JL.DODMACINT.152** Recovery Lock is set to Enabled
+- **MP.JL.DODMACINT.153** XProtect and Gatekeeper data updates is set to Installed automatically
+- **MP.JL.DODMACINT.154** Genmoji is set to Disabled
+- **MP.JL.DODMACINT.155** Image Playground is set to Disabled
+- **MP.JL.DODMACINT.156** Writing Tools is set to Disabled
+- **MP.JL.DODMACINT.157** Setup Assistant: Apple Intelligence includes Skipped
+- **MP.JL.DODMACINT.158** Apple Intelligence Private Cloud Compute is set to Blocked in the hosts file
+- **MP.JL.DODMACINT.159** External intelligence integrations is set to Disabled
+- **MP.JL.DODMACINT.160** Sign-in to external intelligence services is set to Disabled
+- **MP.JL.DODMACINT.161** macOS version is set to Supported by Apple
+- **MP.JL.DODMACINT.162** Security updates is set to installed within 30 days
+
 ## msft-win11-intune 0.1.0
 
 First version.

@@ -1,0 +1,15 @@
+{
+  "Id": "JL.DODMACINT",
+  "Name": "DoD Apple macOS 27 STIG",
+  "Source": "Custom",
+  "Tags": [
+    "DoD",
+    "macOS"
+  ],
+  "RequiresMaester": "3.0",
+  "Frameworks": [
+    {
+      "Key": "dod-macos27-stig"
+    }
+  ]
+}
