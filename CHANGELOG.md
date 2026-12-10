@@ -1,5 +1,9 @@
 # Changelog
 
+## dod-macos-intune 0.1.0
+
+First version.
+
 ## msft-win11-intune 0.1.0
 
 First version.

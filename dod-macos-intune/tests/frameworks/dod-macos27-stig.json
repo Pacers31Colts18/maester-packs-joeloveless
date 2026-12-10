@@ -1,0 +1,8 @@
+{
+  "Framework": "dod-macos27-stig",
+  "Name": "DoD Apple macOS 27 STIG",
+  "Version": "1.1",
+  "Product": "Intune",
+  "Notes": "The one place this pack's benchmark name and version are set. Maester writes Version on every result row. Test-JLMaesterPack fails until the manifest Description, the guide Summary and both READMEs say v<Version>. New-JLMaesterTest gives every test Product from here; Feature is the Intune feature (Device configuration, ...), from where the setting lives.",
+  "Requirements": []
+}
