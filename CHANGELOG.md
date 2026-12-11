@@ -1,5 +1,29 @@
 # Changelog
 
+## msft-edge-intune 0.1.0
+
+First version.
+
+- **MP.JL.MSFTEDGINT.001** Configure Edge Website Typo Protection is set to Enabled
+- **MP.JL.MSFTEDGINT.002** Control which extensions cannot be installed is set to Enabled: *
+- **MP.JL.MSFTEDGINT.003** Allow Basic authentication for HTTP is set to Disabled
+- **MP.JL.MSFTEDGINT.004** Supported authentication schemes is set to Enabled: ntlm,negotiate
+- **MP.JL.MSFTEDGINT.005** Allow user-level native messaging hosts (installed without admin permissions) is set to Disabled
+- **MP.JL.MSFTEDGINT.006** Configure Microsoft Defender SmartScreen is set to Enabled
+- **MP.JL.MSFTEDGINT.007** Configure Microsoft Defender SmartScreen to block potentially unwanted apps is set to Enabled
+- **MP.JL.MSFTEDGINT.008** Prevent bypassing Microsoft Defender SmartScreen prompts for sites is set to Enabled
+- **MP.JL.MSFTEDGINT.009** Prevent bypassing of Microsoft Defender SmartScreen warnings about downloads is set to Enabled
+- **MP.JL.MSFTEDGINT.010** Allow unconfigured sites to be reloaded in Internet Explorer mode is set to Disabled
+- **MP.JL.MSFTEDGINT.011** Allow users to proceed from the HTTPS warning page is set to Disabled
+- **MP.JL.MSFTEDGINT.012** Automatically open downloaded MHT or MHTML files from the web in Internet Explorer mode is set to Disabled
+- **MP.JL.MSFTEDGINT.013** Dynamic Code Settings is set to Enabled: Prevent the browser process from creating dynamic code
+- **MP.JL.MSFTEDGINT.014** Enable Application Bound Encryption is set to Enabled
+- **MP.JL.MSFTEDGINT.015** Enable browser legacy extension point blocking is set to Enabled
+- **MP.JL.MSFTEDGINT.016** Enable site isolation for every site is set to Enabled
+- **MP.JL.MSFTEDGINT.017** Show the Reload in Internet Explorer mode button in the toolbar is set to Disabled
+- **MP.JL.MSFTEDGINT.018** Specifies whether SharedArrayBuffers can be used in a non cross-origin-isolated context is set to Disabled
+- **MP.JL.MSFTEDGINT.019** Allow software WebGL fallback using SwiftShader is set to Disabled
+
 ## dod-macos-intune 0.1.0
 
 First version.

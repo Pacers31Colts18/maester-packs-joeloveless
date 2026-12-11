@@ -1,0 +1,29 @@
+{
+  "Framework": "msft-edgeint",
+  "Name": "Microsoft Security Baseline for Microsoft Edge - v139",
+  "Version": "139",
+  "Url": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/ref-v2-edge-settings?pivots=edge-v139",
+  "Product": "Intune",
+  "Notes": "The one place this pack's benchmark name and version are set. Maester writes Version on every result row. Test-JLMaesterPack fails until the manifest Description, the guide Summary and both READMEs say v<Version>. New-JLMaesterTest gives every test Product from here; Feature is the Intune feature (Device configuration, ...), from where the setting lives.",
+  "Requirements": [
+    { "Id": "Extensions.1" },
+    { "Id": "HTTPAuthentication.1" },
+    { "Id": "HTTPAuthentication.2" },
+    { "Id": "MicrosoftEdge.1" },
+    { "Id": "MicrosoftEdge.2" },
+    { "Id": "MicrosoftEdge.3" },
+    { "Id": "MicrosoftEdge.4" },
+    { "Id": "MicrosoftEdge.5" },
+    { "Id": "MicrosoftEdge.6" },
+    { "Id": "MicrosoftEdge.7" },
+    { "Id": "MicrosoftEdge.8" },
+    { "Id": "MicrosoftEdge.9" },
+    { "Id": "MicrosoftEdge.10" },
+    { "Id": "NativeMessaging.1" },
+    { "Id": "SmartScreen.1" },
+    { "Id": "SmartScreen.2" },
+    { "Id": "SmartScreen.3" },
+    { "Id": "SmartScreen.4" },
+    { "Id": "TypoProtection.1" }
+  ]
+}
