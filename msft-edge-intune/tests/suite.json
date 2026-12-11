@@ -1,0 +1,14 @@
+{
+  "Id": "JL.MSFTEDGINT",
+  "Name": "Microsoft Security Baseline for Microsoft Edge - v139",
+  "Source": "Custom",
+  "Tags": [
+    "MSFT-Edge"
+  ],
+  "RequiresMaester": "3.0",
+  "Frameworks": [
+    {
+      "Key": "msft-edgeint"
+    }
+  ]
+}
