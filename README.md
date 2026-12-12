@@ -21,6 +21,7 @@ One pack per baseline profile, one test per setting. Every pack needs Maester 3.
 | Microsoft Security Baseline for Windows 10 and later - 26H2 | [msft-win11-intune](msft-win11-intune/README.md) | `JL.MSFTW11INT` | Microsoft Security Baseline for Windows 10 and later - 26H2 v1.0 |
 | DoD Apple macOS 27 STIG | [dod-macos-intune](dod-macos-intune/README.md) | `JL.DODMACINT` | DoD Apple macOS 27 STIG v1.1 |
 | Microsoft Security Baseline for Microsoft Edge - v139 | [msft-edge-intune](msft-edge-intune/README.md) | `JL.MSFTEDGINT` | Microsoft Security Baseline for Microsoft Edge - v139 v139 |
+| Microsoft Defender for Endpoint Security Baseline - v24H1 | [msft-defender-intune](msft-defender-intune/README.md) | `JL.MSFTDEFINT` | Microsoft Defender for Endpoint Security Baseline - v24H1 |
 
 ## Install and run
 
