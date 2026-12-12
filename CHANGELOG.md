@@ -1,5 +1,9 @@
 # Changelog
 
+## msft-defender-intune 0.1.1
+
+New banner image.
+
 ## msft-defender-intune 0.1.0
 
 First version.
