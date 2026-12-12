@@ -1,5 +1,151 @@
 # Changelog
 
+## msft-defender-intune 0.1.0
+
+First version.
+
+- **MP.JL.MSFTDEFINT.001** Prevent installation of devices using drivers that match these device setup classes is set to Enabled
+- **MP.JL.MSFTDEFINT.002** Prevent installation of devices using drivers that match these device setup classes: Prevented Classes is set to Enabled: {d48179be-ec20-11d1-b6b8-00c04fa372a7}
+- **MP.JL.MSFTDEFINT.003** Prevent installation of devices using drivers that match these device setup classes: Also apply to matching devices that are already installed. is set to Enabled: False
+- **MP.JL.MSFTDEFINT.004** Choose how BitLocker-protected fixed drives can be recovered is set to Enabled
+- **MP.JL.MSFTDEFINT.005** Choose how BitLocker-protected fixed drives can be recovered: Do not enable BitLocker until recovery information is stored to AD DS for fixed data drives is set to Enabled: True
+- **MP.JL.MSFTDEFINT.006** Choose how BitLocker-protected fixed drives can be recovered: Allow data recovery agent is set to Enabled: True
+- **MP.JL.MSFTDEFINT.007** Choose how BitLocker-protected fixed drives can be recovered: Configure storage of BitLocker recovery information to AD DS is set to Enabled: Backup recovery passwords and key packages
+- **MP.JL.MSFTDEFINT.008** Choose how BitLocker-protected fixed drives can be recovered: FDVRecoveryKeyUsageDropDown_Name is set to Enabled: Allow 256-bit recovery key
+- **MP.JL.MSFTDEFINT.009** Choose how BitLocker-protected fixed drives can be recovered: Save BitLocker recovery information to AD DS for fixed data drives is set to Enabled: True
+- **MP.JL.MSFTDEFINT.010** Choose how BitLocker-protected fixed drives can be recovered: Omit recovery options from the BitLocker setup wizard is set to Enabled: True
+- **MP.JL.MSFTDEFINT.011** Choose how BitLocker-protected fixed drives can be recovered: Configure user storage of BitLocker recovery information is set to Enabled: Allow 48-digit recovery password
+- **MP.JL.MSFTDEFINT.012** Deny write access to fixed drives not protected by BitLocker is set to Enabled
+- **MP.JL.MSFTDEFINT.013** Enforce drive encryption type on fixed data drives is set to Enabled
+- **MP.JL.MSFTDEFINT.014** Enforce drive encryption type on fixed data drives: Select the encryption type is set to Enabled: Used Space Only encryption
+- **MP.JL.MSFTDEFINT.015** Allow devices compliant with InstantGo or HSTI to opt out of pre-boot PIN. is set to Disabled
+- **MP.JL.MSFTDEFINT.016** Allow enhanced PINs for startup is set to Disabled
+- **MP.JL.MSFTDEFINT.017** Choose how BitLocker-protected operating system drives can be recovered is set to Enabled
+- **MP.JL.MSFTDEFINT.018** Choose how BitLocker-protected operating system drives can be recovered: Omit recovery options from the BitLocker setup wizard is set to Enabled: True
+- **MP.JL.MSFTDEFINT.019** Choose how BitLocker-protected operating system drives can be recovered: Allow data recovery agent is set to Enabled: True
+- **MP.JL.MSFTDEFINT.020** Choose how BitLocker-protected operating system drives can be recovered: OSRecoveryKeyUsageDropDown_Name is set to Enabled: Allow 256-bit recovery key
+- **MP.JL.MSFTDEFINT.021** Choose how BitLocker-protected operating system drives can be recovered: Configure storage of BitLocker recovery information to AD DS is set to Enabled: Store recovery passwords and key packages
+- **MP.JL.MSFTDEFINT.022** Choose how BitLocker-protected operating system drives can be recovered: Do not enable BitLocker until recovery information is stored to AD DS for operating system drives is set to Enabled: True
+- **MP.JL.MSFTDEFINT.023** Choose how BitLocker-protected operating system drives can be recovered: Save BitLocker recovery information to AD DS for operating system drives is set to Enabled: True
+- **MP.JL.MSFTDEFINT.024** Choose how BitLocker-protected operating system drives can be recovered: Configure user storage of BitLocker recovery information is set to Enabled: Allow 48-digit recovery password
+- **MP.JL.MSFTDEFINT.025** Enable use of BitLocker authentication requiring preboot keyboard input on slates is set to Enabled
+- **MP.JL.MSFTDEFINT.026** Enforce drive encryption type on operating system drives is set to Enabled
+- **MP.JL.MSFTDEFINT.027** Enforce drive encryption type on operating system drives: Select the encryption type is set to Enabled: Used Space Only encryption
+- **MP.JL.MSFTDEFINT.028** Require additional authentication at startup is set to Enabled
+- **MP.JL.MSFTDEFINT.029** Require additional authentication at startup: Configure TPM startup key and PIN is set to Enabled: Do not allow startup key and PIN with TPM
+- **MP.JL.MSFTDEFINT.030** Require additional authentication at startup: Configure TPM startup is set to Enabled: Allow TPM
+- **MP.JL.MSFTDEFINT.031** Require additional authentication at startup: Allow BitLocker without a compatible TPM (requires a password or a startup key on a USB flash drive) is set to Enabled: False
+- **MP.JL.MSFTDEFINT.032** Require additional authentication at startup: Configure TPM startup PIN is set to Enabled: Allow startup PIN with TPM
+- **MP.JL.MSFTDEFINT.033** Require additional authentication at startup: Configure TPM startup key is set to Enabled: Do not allow startup key with TPM
+- **MP.JL.MSFTDEFINT.034** Control use of BitLocker on removable drives is set to Enabled
+- **MP.JL.MSFTDEFINT.035** Control use of BitLocker on removable drives: Allow users to apply BitLocker protection on removable data drives is set to Enabled: True
+- **MP.JL.MSFTDEFINT.036** Control use of BitLocker on removable drives: Allow users to suspend and decrypt BitLocker protection on removable data drives is set to Enabled: False
+- **MP.JL.MSFTDEFINT.037** Deny write access to removable drives not protected by BitLocker is set to Enabled
+- **MP.JL.MSFTDEFINT.038** Deny write access to removable drives not protected by BitLocker: Do not allow write access to devices configured in another organization is set to Enabled: False
+- **MP.JL.MSFTDEFINT.039** Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later) is set to Enabled
+- **MP.JL.MSFTDEFINT.040** Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later): Select the encryption method for removable data drives is set to Enabled: AES-CBC 128-bit  (default)
+- **MP.JL.MSFTDEFINT.041** Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later): Select the encryption method for operating system drives is set to Enabled: XTS-AES 128-bit (default)
+- **MP.JL.MSFTDEFINT.042** Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later): Select the encryption method for fixed data drives is set to Enabled: XTS-AES 128-bit (default)
+- **MP.JL.MSFTDEFINT.043** Configure Windows Defender SmartScreen is set to Enabled
+- **MP.JL.MSFTDEFINT.044** Configure Windows Defender SmartScreen: Pick one of the following settings is set to Enabled: Warn and prevent bypass
+- **MP.JL.MSFTDEFINT.045** Prevent bypassing SmartScreen Filter warnings about files that are not commonly downloaded from the Internet is set to Enabled
+- **MP.JL.MSFTDEFINT.046** Prevent bypassing SmartScreen Filter warnings about files that are not commonly downloaded from the Internet (User) is set to Enabled
+- **MP.JL.MSFTDEFINT.047** Prevent managing SmartScreen Filter is set to Enabled
+- **MP.JL.MSFTDEFINT.048** Prevent managing SmartScreen Filter: Select SmartScreen Filter mode is set to Enabled: On
+- **MP.JL.MSFTDEFINT.049** Allow Warning For Other Disk Encryption is set to Enabled
+- **MP.JL.MSFTDEFINT.050** Configure Recovery Password Rotation is set to Refresh on for both Entra ID-joined and hybrid-joined devices
+- **MP.JL.MSFTDEFINT.051** Require Device Encryption is set to Enabled
+- **MP.JL.MSFTDEFINT.052** Allow Archive Scanning is set to Allowed. Scans the archive files.
+- **MP.JL.MSFTDEFINT.053** Allow Behavior Monitoring is set to Allowed. Turns on real-time behavior monitoring.
+- **MP.JL.MSFTDEFINT.054** Allow Cloud Protection is set to Allowed. Turns on Cloud Protection.
+- **MP.JL.MSFTDEFINT.055** Allow Email Scanning is set to Allowed. Turns on email scanning.
+- **MP.JL.MSFTDEFINT.056** Allow Full Scan Removable Drive Scanning is set to Allowed. Scans removable drives.
+- **MP.JL.MSFTDEFINT.057** Allow On Access Protection is set to Allowed.
+- **MP.JL.MSFTDEFINT.058** Allow Realtime Monitoring is set to Allowed. Turns on and runs the real-time monitoring service.
+- **MP.JL.MSFTDEFINT.059** Allow Scanning Network Files is set to Allowed. Scans network files.
+- **MP.JL.MSFTDEFINT.060** Allow scanning of all downloaded files and attachments is set to Allowed.
+- **MP.JL.MSFTDEFINT.061** Allow Script Scanning is set to Allowed.
+- **MP.JL.MSFTDEFINT.062** Allow User UI Access is set to Allowed. Lets users access UI.
+- **MP.JL.MSFTDEFINT.063** Block execution of potentially obfuscated scripts is set to Block
+- **MP.JL.MSFTDEFINT.064** Block Win32 API calls from Office macros is set to Block
+- **MP.JL.MSFTDEFINT.065** Block executable files from running unless they meet a prevalence, age, or trusted list criterion is set to Block
+- **MP.JL.MSFTDEFINT.066** Block Office communication application from creating child processes is set to Block
+- **MP.JL.MSFTDEFINT.067** Block all Office applications from creating child processes is set to Block
+- **MP.JL.MSFTDEFINT.068** Block Adobe Reader from creating child processes is set to Block
+- **MP.JL.MSFTDEFINT.069** Block credential stealing from the Windows local security authority subsystem is set to Block
+- **MP.JL.MSFTDEFINT.070** Block JavaScript or VBScript from launching downloaded executable content is set to Block
+- **MP.JL.MSFTDEFINT.071** Block Webshell creation for Servers is set to Block
+- **MP.JL.MSFTDEFINT.072** Block untrusted and unsigned processes that run from USB is set to Block
+- **MP.JL.MSFTDEFINT.073** Block persistence through WMI event subscription is set to Audit
+- **MP.JL.MSFTDEFINT.074** Block use of copied or impersonated system tools is set to Block
+- **MP.JL.MSFTDEFINT.075** Block abuse of exploited vulnerable signed drivers (Device) is set to Block
+- **MP.JL.MSFTDEFINT.076** Block process creations originating from PSExec and WMI commands is set to Audit
+- **MP.JL.MSFTDEFINT.077** Block Office applications from creating executable content is set to Block
+- **MP.JL.MSFTDEFINT.078** Block Office applications from injecting code into other processes is set to Block
+- **MP.JL.MSFTDEFINT.079** Block rebooting machine in Safe Mode is set to Block
+- **MP.JL.MSFTDEFINT.080** Use advanced protection against ransomware is set to Block
+- **MP.JL.MSFTDEFINT.081** Block executable content from email client and webmail is set to Block
+- **MP.JL.MSFTDEFINT.082** Check For Signatures Before Running Scan is set to Enabled
+- **MP.JL.MSFTDEFINT.083** Cloud Block Level is set to High
+- **MP.JL.MSFTDEFINT.084** Cloud Extended Timeout is set to 50
+- **MP.JL.MSFTDEFINT.085** Disable Local Admin Merge is set to Enable Local Admin Merge
+- **MP.JL.MSFTDEFINT.086** Enable Network Protection is set to Enabled (block mode)
+- **MP.JL.MSFTDEFINT.087** Hide Exclusions From Local Admins is set to If you enable this setting, local admins will no longer be able to see the exclusion list in Windows Security App or via PowerShell.
+- **MP.JL.MSFTDEFINT.088** Hide Exclusions From Local Users is set to If you enable this setting, local users will no longer be able to see the exclusion list in Windows Security App or via PowerShell.
+- **MP.JL.MSFTDEFINT.089** Oobe Enable Rtp And Sig Update is set to If you enable this setting, real-time protection and Security Intelligence Updates are enabled during OOBE.
+- **MP.JL.MSFTDEFINT.090** PUA Protection is set to PUA Protection on. Detected items are blocked. They will show in history along with other threats.
+- **MP.JL.MSFTDEFINT.091** Real Time Scan Direction is set to Monitor all files (bi-directional).
+- **MP.JL.MSFTDEFINT.092** Scan Parameter is set to Quick scan
+- **MP.JL.MSFTDEFINT.093** Schedule Quick Scan Time is set to 120
+- **MP.JL.MSFTDEFINT.094** Schedule Scan Day is set to Every day
+- **MP.JL.MSFTDEFINT.095** Schedule Scan Time is set to 120
+- **MP.JL.MSFTDEFINT.096** Signature Update Interval is set to 4
+- **MP.JL.MSFTDEFINT.097** Submit Samples Consent is set to Send all samples automatically.
+- **MP.JL.MSFTDEFINT.098** Credential Guard is set to (Enabled with UEFI lock) Turns on Credential Guard with UEFI lock.
+- **MP.JL.MSFTDEFINT.099** Device Enumeration Policy is set to Block all (Most restrictive)
+- **MP.JL.MSFTDEFINT.100** Certificate revocation list verification is set to None
+- **MP.JL.MSFTDEFINT.101** Disable Stateful Ftp is set to True
+- **MP.JL.MSFTDEFINT.102** Enable Domain Network Firewall is set to True
+- **MP.JL.MSFTDEFINT.103** Enable Domain Network Firewall: Allow Local Ipsec Policy Merge is set to True: True
+- **MP.JL.MSFTDEFINT.104** Enable Domain Network Firewall: Disable Stealth Mode is set to True: False
+- **MP.JL.MSFTDEFINT.105** Enable Domain Network Firewall: Disable Inbound Notifications is set to True: True
+- **MP.JL.MSFTDEFINT.106** Enable Domain Network Firewall: Disable Unicast Responses To Multicast Broadcast is set to True: False
+- **MP.JL.MSFTDEFINT.107** Enable Domain Network Firewall: Global Ports Allow User Pref Merge is set to True: True
+- **MP.JL.MSFTDEFINT.108** Enable Domain Network Firewall: Disable Stealth Mode Ipsec Secured Packet Exemption is set to True: True
+- **MP.JL.MSFTDEFINT.109** Enable Domain Network Firewall: Allow Local Policy Merge is set to True: True
+- **MP.JL.MSFTDEFINT.110** Enable Packet Queue is set to Disabled
+- **MP.JL.MSFTDEFINT.111** Enable Private Network Firewall is set to True
+- **MP.JL.MSFTDEFINT.112** Enable Private Network Firewall: Default Inbound Action for Private Profile is set to True: Block
+- **MP.JL.MSFTDEFINT.113** Enable Private Network Firewall: Disable Unicast Responses To Multicast Broadcast is set to True: False
+- **MP.JL.MSFTDEFINT.114** Enable Private Network Firewall: Disable Stealth Mode is set to True: False
+- **MP.JL.MSFTDEFINT.115** Enable Private Network Firewall: Global Ports Allow User Pref Merge is set to True: True
+- **MP.JL.MSFTDEFINT.116** Enable Private Network Firewall: Allow Local Ipsec Policy Merge is set to True: True
+- **MP.JL.MSFTDEFINT.117** Enable Private Network Firewall: Disable Stealth Mode Ipsec Secured Packet Exemption is set to True: True
+- **MP.JL.MSFTDEFINT.118** Enable Private Network Firewall: Disable Inbound Notifications is set to True: True
+- **MP.JL.MSFTDEFINT.119** Enable Private Network Firewall: Allow Local Policy Merge is set to True: True
+- **MP.JL.MSFTDEFINT.120** Enable Private Network Firewall: Default Outbound Action is set to True: Allow
+- **MP.JL.MSFTDEFINT.121** Enable Private Network Firewall: Auth Apps Allow User Pref Merge is set to True: True
+- **MP.JL.MSFTDEFINT.122** Enable Public Network Firewall is set to True
+- **MP.JL.MSFTDEFINT.123** Enable Public Network Firewall: Disable Stealth Mode is set to True: False
+- **MP.JL.MSFTDEFINT.124** Enable Public Network Firewall: Default Outbound Action is set to True: Allow
+- **MP.JL.MSFTDEFINT.125** Enable Public Network Firewall: Disable Inbound Notifications is set to True: True
+- **MP.JL.MSFTDEFINT.126** Enable Public Network Firewall: Disable Stealth Mode Ipsec Secured Packet Exemption is set to True: True
+- **MP.JL.MSFTDEFINT.127** Enable Public Network Firewall: Allow Local Policy Merge is set to True: True
+- **MP.JL.MSFTDEFINT.128** Enable Public Network Firewall: Auth Apps Allow User Pref Merge is set to True: True
+- **MP.JL.MSFTDEFINT.129** Enable Public Network Firewall: Default Inbound Action for Public Profile is set to True: Block
+- **MP.JL.MSFTDEFINT.130** Enable Public Network Firewall: Disable Unicast Responses To Multicast Broadcast is set to True: False
+- **MP.JL.MSFTDEFINT.131** Enable Public Network Firewall: Global Ports Allow User Pref Merge is set to True: True
+- **MP.JL.MSFTDEFINT.132** Enable Public Network Firewall: Allow Local Ipsec Policy Merge is set to True: True
+- **MP.JL.MSFTDEFINT.133** Preshared Key Encoding is set to UTF8
+- **MP.JL.MSFTDEFINT.134** Security association idle time is set to 300
+- **MP.JL.MSFTDEFINT.135** Configure Microsoft Defender SmartScreen is set to Enabled
+- **MP.JL.MSFTDEFINT.136** Configure Microsoft Defender SmartScreen to block potentially unwanted apps is set to Enabled
+- **MP.JL.MSFTDEFINT.137** Enable Microsoft Defender SmartScreen DNS requests is set to Enabled
+- **MP.JL.MSFTDEFINT.138** Enable new SmartScreen library (obsolete) is set to Enabled
+- **MP.JL.MSFTDEFINT.139** Force Microsoft Defender SmartScreen checks on downloads from trusted sources is set to Enabled
+- **MP.JL.MSFTDEFINT.140** Prevent bypassing Microsoft Defender SmartScreen prompts for sites is set to Enabled
+- **MP.JL.MSFTDEFINT.141** Prevent bypassing of Microsoft Defender SmartScreen warnings about downloads is set to Enabled
+
 ## msft-edge-intune 0.1.0
 
 First version.

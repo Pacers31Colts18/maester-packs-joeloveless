@@ -1,0 +1,14 @@
+{
+  "Id": "JL.MSFTDEFINT",
+  "Name": "Microsoft Defender for Endpoint Security Baseline - v24H1",
+  "Source": "Custom",
+  "Tags": [
+    "MSFT-Defender"
+  ],
+  "RequiresMaester": "3.0",
+  "Frameworks": [
+    {
+      "Key": "msft-defint"
+    }
+  ]
+}
