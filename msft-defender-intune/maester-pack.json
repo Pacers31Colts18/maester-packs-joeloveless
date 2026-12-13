@@ -4,7 +4,7 @@
   "Guid": "741db0bc-15f0-4035-972b-17f9a570a133",
   "Name": "Microsoft Defender for Endpoint Security Baseline - v24H1",
   "Description": "Checks that Intune policies configure the recommendations of the Microsoft Defender for Endpoint Security Baseline - v24H1. One test per setting.",
-  "Version": "0.1.0",
+  "Version": "0.1.1",
   "Publisher": "pacers31colts18",
   "License": "MIT",
   "Homepage": "https://github.com/Pacers31Colts18/maester-packs-joeloveless/tree/main/msft-defender-intune",
