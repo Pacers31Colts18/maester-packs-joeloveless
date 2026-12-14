@@ -1,0 +1,14 @@
+{
+  "Id": "JL.DODDEFINT",
+  "Name": "DoD Microsoft Defender Antivirus STIG",
+  "Source": "Custom",
+  "Tags": [
+    "DOD-Defender"
+  ],
+  "RequiresMaester": "3.0",
+  "Frameworks": [
+    {
+      "Key": "dod-defint"
+    }
+  ]
+}

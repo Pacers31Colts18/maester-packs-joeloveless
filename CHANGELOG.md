@@ -1,5 +1,66 @@
 # Changelog
 
+## dod-defender-intune 0.1.0
+
+First version.
+
+- **MP.JL.DODDEFINT.001** Block credential stealing from the Windows local security authority subsystem is set to Block
+- **MP.JL.DODDEFINT.002** Block untrusted and unsigned processes that run from USB is set to Block
+- **MP.JL.DODDEFINT.003** Use advanced protection against ransomware is set to Block
+- **MP.JL.DODDEFINT.004** Block process creations originating from PSExec and WMI commands is set to Block
+- **MP.JL.DODDEFINT.005** Block persistence through WMI event subscription is set to Block
+- **MP.JL.DODDEFINT.006** Block executable files from running unless they meet a prevalence, age, or trusted list criterion is set to Block
+- **MP.JL.DODDEFINT.007** Block Office communication application from creating child processes is set to Block
+- **MP.JL.DODDEFINT.008** Block abuse of exploited vulnerable signed drivers (Device) is set to Block
+- **MP.JL.DODDEFINT.009** Block Win32 API calls from Office macros is set to Block
+- **MP.JL.DODDEFINT.010** Block Office applications from injecting code into other processes is set to Block
+- **MP.JL.DODDEFINT.011** Block Office applications from creating executable content is set to Block
+- **MP.JL.DODDEFINT.012** Block JavaScript or VBScript from launching downloaded executable content is set to Block
+- **MP.JL.DODDEFINT.013** Block execution of potentially obfuscated scripts is set to Block
+- **MP.JL.DODDEFINT.014** Block executable content from email client and webmail is set to Block
+- **MP.JL.DODDEFINT.015** Block all Office applications from creating child processes is set to Block
+- **MP.JL.DODDEFINT.016** Block Adobe Reader from creating child processes is set to Block
+- **MP.JL.DODDEFINT.017** Attack Surface Reduction Only Exclusions is set to C:\Windows\System32\SecEdit.exe
+- **MP.JL.DODDEFINT.018** Configure local administrator merge behavior for lists is set to Enabled
+- **MP.JL.DODDEFINT.019** Path Exclusions is set to Disabled
+- **MP.JL.DODDEFINT.020** Process Exclusions is set to Disabled
+- **MP.JL.DODDEFINT.021** Turn off Auto Exclusions is set to Disabled
+- **MP.JL.DODDEFINT.022** Configure the 'Block at First Sight' feature is set to Enabled
+- **MP.JL.DODDEFINT.023** Join Microsoft MAPS is set to Enabled
+- **MP.JL.DODDEFINT.024** Join Microsoft MAPS: Join Microsoft MAPS is set to Enabled: Advanced MAPS
+- **MP.JL.DODDEFINT.025** Enable file hash computation feature is set to Enabled
+- **MP.JL.DODDEFINT.026** Randomize scheduled task times is set to Enabled
+- **MP.JL.DODDEFINT.027** Scan packed executables is set to Enabled
+- **MP.JL.DODDEFINT.028** Scan removable drives is set to Enabled
+- **MP.JL.DODDEFINT.029** Specify the day of the week to run a scheduled scan is set to Enabled
+- **MP.JL.DODDEFINT.030** Specify the day of the week to run a scheduled scan: Specify the day of the week to run a scheduled scan is set to Enabled: Every Day
+- **MP.JL.DODDEFINT.031** Turn on e-mail scanning is set to Enabled
+- **MP.JL.DODDEFINT.032** Turn on heuristics is set to Enabled
+- **MP.JL.DODDEFINT.033** Define the number of days before spyware security intelligence is considered out of date is set to Enabled
+- **MP.JL.DODDEFINT.034** Define the number of days before spyware security intelligence is considered out of date: Define the number of days before spyware security intelligence is considered out of date is set to Enabled: 7
+- **MP.JL.DODDEFINT.035** Define the number of days before virus security intelligence is considered out of date is set to Enabled
+- **MP.JL.DODDEFINT.036** Define the number of days before virus security intelligence is considered out of date: Define the number of days before virus security intelligence is considered out of date is set to Enabled: 7
+- **MP.JL.DODDEFINT.037** Specify the day of the week to check for security intelligence updates is set to Enabled
+- **MP.JL.DODDEFINT.038** Specify the day of the week to check for security intelligence updates: Specify the day of the week to check for security intelligence updates is set to Enabled: Every Day
+- **MP.JL.DODDEFINT.039** Allow Script Scanning is set to Allowed.
+- **MP.JL.DODDEFINT.040** Allow Switch To Async Inspection is set to Allow switching to asynchronous inspection
+- **MP.JL.DODDEFINT.041** Cloud Block Level is set to High, High Plus, or Zero Tolerance
+- **MP.JL.DODDEFINT.042** Cloud Extended Timeout is set to 50
+- **MP.JL.DODDEFINT.043** Enable Convert Warn To Block is set to Warn verdicts are converted to block
+- **MP.JL.DODDEFINT.044** Enable Dynamic Signature Dropped Event Reporting is set to Dynamic Security intelligence update events will be reported.
+- **MP.JL.DODDEFINT.045** Enable Network Protection is set to Enabled (block mode)
+- **MP.JL.DODDEFINT.046** Hide Exclusions From Local Admins is set to If you enable this setting, local admins will no longer be able to see the exclusion list in Windows Security App or via PowerShell.
+- **MP.JL.DODDEFINT.047** Hide Exclusions From Local Users is set to If you enable this setting, local users will no longer be able to see the exclusion list in Windows Security App or via PowerShell.
+- **MP.JL.DODDEFINT.048** Oobe Enable Rtp And Sig Update is set to If you enable this setting, real-time protection and Security Intelligence Updates are enabled during OOBE.
+- **MP.JL.DODDEFINT.049** PUA Protection is set to PUA Protection on. Detected items are blocked. They will show in history along with other threats.
+- **MP.JL.DODDEFINT.050** Quick Scan Include Exclusions is set to If you set this setting to 1, all files and directories that are excluded from real-time protection using contextual exclusions are scanned during a quick scan.
+- **MP.JL.DODDEFINT.051** Submit Samples Consent is set to Send safe samples automatically.
+- **MP.JL.DODDEFINT.052** Remediation action for High severity threats is set to Quarantine. Moves files to quarantine.
+- **MP.JL.DODDEFINT.053** Remediation action for Low severity threats is set to Quarantine. Moves files to quarantine.
+- **MP.JL.DODDEFINT.054** Remediation action for Moderate severity threats is set to Quarantine. Moves files to quarantine.
+- **MP.JL.DODDEFINT.055** Remediation action for Severe threats is set to Quarantine. Moves files to quarantine.
+- **MP.JL.DODDEFINT.056** Disable Family UI is set to (Enable) The users cannot see the display of the family options area in Windows Defender Security Center.
+
 ## msft-defender-intune 0.1.1
 
 New banner image.
