@@ -1,0 +1,38 @@
+{
+  "$schema": "https://maester.dev/schemas/maester-pack-1.0.json",
+  "Id": "pacers31colts18.dod-defender-intune",
+  "Guid": "a978ff4a-8030-4379-8cc8-ae214513b379",
+  "Name": "DoD Microsoft Defender Antivirus STIG",
+  "Description": "Checks that Intune policies configure the recommendations of the DoD Microsoft Defender Antivirus STIG v2.10. One test per setting.",
+  "Version": "0.1.0",
+  "Publisher": "pacers31colts18",
+  "License": "MIT",
+  "Homepage": "https://github.com/Pacers31Colts18/maester-packs-joeloveless/tree/main/dod-defender-intune",
+  "Support": "https://github.com/Pacers31Colts18/maester-packs-joeloveless/issues",
+  "RequiresMaester": ">=3.0",
+  "Code": "JL.DODDEFINT",
+  "Suites": [
+    "tests"
+  ],
+  "Helpers": [
+    "helpers"
+  ],
+  "Guide": "maester-pack.guide.json",
+  "Banner": "assets/banner.png",
+  "Uses": {
+    "Services": [
+      "Graph"
+    ],
+    "GraphScopes": [
+      "DeviceManagementConfiguration.Read.All",
+      "GroupMember.Read.All"
+    ],
+    "TenantWrites": [],
+    "Network": [],
+    "Modules": []
+  },
+  "Categories": [
+    "Intune",
+    "Devices"
+  ]
+}
