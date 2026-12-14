@@ -1,5 +1,91 @@
 # Changelog
 
+## dod-edge-intune 0.1.0
+
+First version.
+
+- **MP.JL.DODEDGEINT.001** Update policy override is set to Enabled
+- **MP.JL.DODEDGEINT.002** Update policy override: Policy (Device) is set to Enabled: Always allow updates (recommended)
+- **MP.JL.DODEDGEINT.003** Allow download restrictions is set to Enabled
+- **MP.JL.DODEDGEINT.004** Allow download restrictions: Download restrictions (Device) is set to Enabled: Block malicious downloads and dangerous file types, Block potentially dangerous or unwanted downloads and dangerous file types, or Block all downloads
+- **MP.JL.DODEDGEINT.005** Allow importing of autofill form data is set to Disabled
+- **MP.JL.DODEDGEINT.006** Allow importing of browser settings is set to Disabled
+- **MP.JL.DODEDGEINT.007** Allow importing of browsing history is set to Disabled
+- **MP.JL.DODEDGEINT.008** Allow importing of Cookies is set to Disabled
+- **MP.JL.DODEDGEINT.009** Allow importing of extensions is set to Disabled
+- **MP.JL.DODEDGEINT.010** Allow importing of home page settings is set to Disabled
+- **MP.JL.DODEDGEINT.011** Allow importing of open tabs is set to Disabled
+- **MP.JL.DODEDGEINT.012** Allow importing of payment info is set to Disabled
+- **MP.JL.DODEDGEINT.013** Allow importing of saved passwords is set to Disabled
+- **MP.JL.DODEDGEINT.014** Allow importing of search engine settings is set to Disabled
+- **MP.JL.DODEDGEINT.015** Allow importing of shortcuts is set to Disabled
+- **MP.JL.DODEDGEINT.016** Allow media autoplay for websites is set to Disabled
+- **MP.JL.DODEDGEINT.017** Allow media autoplay on specific sites is set to Enabled
+- **MP.JL.DODEDGEINT.018** Allow media autoplay on specific sites: Allow media autoplay on specific sites (Device) is set to Enabled: [*.]gov, [*.]mil
+- **MP.JL.DODEDGEINT.019** Allow personalization of ads, search and news by sending browsing history to Microsoft is set to Disabled
+- **MP.JL.DODEDGEINT.020** Allow QUIC protocol is set to Disabled
+- **MP.JL.DODEDGEINT.021** Allow user feedback is set to Disabled
+- **MP.JL.DODEDGEINT.022** Allow websites to query for available payment methods is set to Disabled
+- **MP.JL.DODEDGEINT.023** Ask where to save downloaded files is set to Enabled
+- **MP.JL.DODEDGEINT.024** Block tracking of users' web-browsing activity is set to Enabled
+- **MP.JL.DODEDGEINT.025** Block tracking of users' web-browsing activity: Block tracking of users' web-browsing activity (Device) is set to Enabled: Balanced or Strict
+- **MP.JL.DODEDGEINT.026** Enable Google Cast is set to Disabled
+- **MP.JL.DODEDGEINT.027** Compose is enabled for writing on the web is set to Disabled
+- **MP.JL.DODEDGEINT.028** Configure InPrivate mode availability is set to Enabled
+- **MP.JL.DODEDGEINT.029** Configure InPrivate mode availability: Configure InPrivate mode availability (Device) is set to Enabled: InPrivate mode disabled
+- **MP.JL.DODEDGEINT.030** Configure the default paste format of URLs copied from Microsoft Edge, and determine if additional formats will be available to users is set to Enabled
+- **MP.JL.DODEDGEINT.031** Configure the default paste format of URLs copied from Microsoft Edge, and determine if additional formats will be available to users: Configure the default paste format of URLs copied from Microsoft Edge, and determine if additional formats will be available to users (Device) is set to Enabled: The plain URL without any extra information, such as the page's title. This is the recommended option when this policy is configured. For more information, see the description.
+- **MP.JL.DODEDGEINT.032** Configure the Share experience is set to Enabled
+- **MP.JL.DODEDGEINT.033** Configure the Share experience: Configure the Share experience (Device) is set to Enabled: Don't allow using the Share experience
+- **MP.JL.DODEDGEINT.034** Allow pop-up windows on specific sites is set to Enabled
+- **MP.JL.DODEDGEINT.035** Allow pop-up windows on specific sites: Allow pop-up windows on specific sites (Device) is set to Enabled: [*.]mil, [*.]gov
+- **MP.JL.DODEDGEINT.036** Configure cookies is set to Enabled
+- **MP.JL.DODEDGEINT.037** Configure cookies: Configure cookies (Device) is set to Enabled: Keep cookies for the duration of the session
+- **MP.JL.DODEDGEINT.038** Control use of the Web Bluetooth API is set to Enabled
+- **MP.JL.DODEDGEINT.039** Control use of the Web Bluetooth API: Control use of the Web Bluetooth API (Device) is set to Enabled: Do not allow any site to request access to Bluetooth devices via the Web Bluetooth API
+- **MP.JL.DODEDGEINT.040** Control use of the WebUSB API is set to Enabled
+- **MP.JL.DODEDGEINT.041** Control use of the WebUSB API: Control use of the WebUSB API (Device) is set to Enabled: Do not allow any site to request access to USB devices via the WebUSB API
+- **MP.JL.DODEDGEINT.042** Default geolocation setting is set to Enabled
+- **MP.JL.DODEDGEINT.043** Default geolocation setting: Default geolocation setting (Device) is set to Enabled: Don't allow any site to track users' physical location
+- **MP.JL.DODEDGEINT.044** Default pop-up window setting is set to Enabled
+- **MP.JL.DODEDGEINT.045** Default pop-up window setting: Default pop-up window setting (Device) is set to Enabled: Do not allow any site to show popups
+- **MP.JL.DODEDGEINT.046** Continue running background apps after Microsoft Edge closes is set to Disabled
+- **MP.JL.DODEDGEINT.047** Control where developer tools can be used is set to Enabled
+- **MP.JL.DODEDGEINT.048** Control where developer tools can be used: Control where developer tools can be used (Device) is set to Enabled: Don't allow using the developer tools
+- **MP.JL.DODEDGEINT.049** Disable synchronization of data using Microsoft sync services is set to Enabled
+- **MP.JL.DODEDGEINT.050** Enable AutoFill for addresses is set to Disabled
+- **MP.JL.DODEDGEINT.051** Enable AutoFill for payment instruments is set to Disabled
+- **MP.JL.DODEDGEINT.052** Enable deleting browser and download history is set to Disabled
+- **MP.JL.DODEDGEINT.053** Enable guest mode is set to Disabled
+- **MP.JL.DODEDGEINT.054** Enable network prediction is set to Enabled
+- **MP.JL.DODEDGEINT.055** Enable network prediction: Enable network prediction (Device) is set to Enabled: Don't predict network actions on any network connection
+- **MP.JL.DODEDGEINT.056** Enable online OCSP/CRL checks is set to Enabled
+- **MP.JL.DODEDGEINT.057** Enable search suggestions is set to Disabled
+- **MP.JL.DODEDGEINT.058** Enable site isolation for every site is set to Enabled
+- **MP.JL.DODEDGEINT.059** Enable site isolation for specific origins is set to Enabled
+- **MP.JL.DODEDGEINT.060** Enable site isolation for specific origins: Enable site isolation for specific origins (Device) is set to Enabled: any value
+- **MP.JL.DODEDGEINT.061** Enable the Collections feature is set to Disabled
+- **MP.JL.DODEDGEINT.062** Control which extensions cannot be installed is set to Enabled
+- **MP.JL.DODEDGEINT.063** Control which extensions cannot be installed: Extension IDs the user should be prevented from installing (or * for all) (Device) is set to Enabled: *
+- **MP.JL.DODEDGEINT.064** Supported authentication schemes is set to Enabled
+- **MP.JL.DODEDGEINT.065** Supported authentication schemes: Supported authentication schemes (Device) is set to Enabled: ntlm,negotiate
+- **MP.JL.DODEDGEINT.066** Manage Search Engines is set to Enabled
+- **MP.JL.DODEDGEINT.067** Manage Search Engines: Manage Search Engines (Device) is set to Enabled: [{"allow_search_engine_discovery": false},{"is_default": true,"name": "Microsoft Bing","keyword": "bing","search_url": "https://www.bing.com/search?q={searchTerms}"},{"name": "Google","keyword": "google","search_url": "https://www.google.com/search?q={searchTerms}"}]
+- **MP.JL.DODEDGEINT.068** Notify a user that a browser restart is recommended or required for pending updates is set to Enabled
+- **MP.JL.DODEDGEINT.069** Notify a user that a browser restart is recommended or required for pending updates: Notify a user that a browser restart is recommended or required for pending updates (Device) is set to Enabled: Required - Show a recurring prompt to the user indicating that a restart is required
+- **MP.JL.DODEDGEINT.070** Enable saving passwords to the password manager is set to Disabled
+- **MP.JL.DODEDGEINT.071** Proxy settings is set to Enabled
+- **MP.JL.DODEDGEINT.072** Proxy settings: Proxy settings (Device) is set to Enabled: any value
+- **MP.JL.DODEDGEINT.073** Show Hubs Sidebar is set to Disabled
+- **MP.JL.DODEDGEINT.074** Configure Microsoft Defender SmartScreen is set to Enabled
+- **MP.JL.DODEDGEINT.075** Configure Microsoft Defender SmartScreen to block potentially unwanted apps is set to Enabled
+- **MP.JL.DODEDGEINT.076** Prevent bypassing Microsoft Defender SmartScreen prompts for sites is set to Enabled
+- **MP.JL.DODEDGEINT.077** Prevent bypassing of Microsoft Defender SmartScreen warnings about downloads is set to Enabled
+- **MP.JL.DODEDGEINT.078** Spell checking provided by Microsoft Editor is set to Disabled
+- **MP.JL.DODEDGEINT.079** Suggest similar pages when a webpage can’t be found is set to Disabled
+- **MP.JL.DODEDGEINT.080** Use built-in DNS client is set to Disabled
+- **MP.JL.DODEDGEINT.081** Visual search enabled is set to Disabled
+
 ## dod-defender-intune 0.1.0
 
 First version.
