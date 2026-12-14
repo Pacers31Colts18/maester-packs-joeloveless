@@ -1,0 +1,14 @@
+{
+  "Id": "JL.DODEDGEINT",
+  "Name": "DoD Microsoft Edge STIG",
+  "Source": "Custom",
+  "Tags": [
+    "DOD-Edge"
+  ],
+  "RequiresMaester": "3.0",
+  "Frameworks": [
+    {
+      "Key": "dod-edgeint"
+    }
+  ]
+}
