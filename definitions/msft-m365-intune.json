@@ -6,7 +6,7 @@
     "version": "2512",
     "sourceUrl": null,
     "license": null,
-    "retrieved": null
+    "retrieved": "2026-12-17"
   },
   "pack": "msft-m365-intune",
   "policies": [
@@ -9396,7 +9396,7 @@
             "op": "onlyFrom",
             "values": [
               "user_vendor_msft_policy_config_outlk16v2~policy~l_microsoftofficeoutlook~l_security~l_trustcenter_l_securityleveloutlook_v2_l_securitylevel_3",
-              "user_vendor_msft_policy_config_outlk16v2~policy~l_microsoftofficeoutlook~l_security~l_trustcenter_l_securityleveloutlook_v2_l_securitylevel_1"
+              "user_vendor_msft_policy_config_outlk16v2~policy~l_microsoftofficeoutlook~l_security~l_trustcenter_l_securityleveloutlook_v2_l_securitylevel_4"
             ]
           },
           "name": "Security Level (User)",
@@ -9634,7 +9634,7 @@
           "id": "user_vendor_msft_policy_config_outlk16v2~policy~l_microsoftofficeoutlook~l_security~l_cryptography_l_minimumencryptionsettings_v2_l_minimumkeysizeinbits",
           "rule": {
             "op": "atLeast",
-            "value": "168"
+            "value": 168
           },
           "name": "Minimum key size (in bits): (User)",
           "valueName": "168 or more"

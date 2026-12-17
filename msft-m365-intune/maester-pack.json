@@ -4,7 +4,7 @@
   "Guid": "f9dd924b-4610-4f8f-a610-628e4444b18a",
   "Name": "Microsoft 365 Apps for Enterprise Security Baseline",
   "Description": "Checks that Intune policies configure the recommendations of the Microsoft 365 Apps for Enterprise Security Baseline v2512. One test per setting.",
-  "Version": "0.1.0",
+  "Version": "0.1.2",
   "Publisher": "pacers31colts18",
   "License": "MIT",
   "Homepage": "https://github.com/Pacers31Colts18/maester-packs-joeloveless/tree/main/msft-m365-intune",
