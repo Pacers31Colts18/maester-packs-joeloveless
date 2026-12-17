@@ -1,5 +1,826 @@
 # Changelog
 
+## dod-m365-intune 0.1.0
+
+First version.
+
+- **MP.JL.DOD365INT.001** Block Flash activation in Office documents is set to Enabled
+- **MP.JL.DOD365INT.002** Block Flash activation in Office documents: Block Flash player in Office (Device) is set to Enabled: Block all activation
+- **MP.JL.DOD365INT.003** Block macros from running in Office files from the Internet (User) is set to Enabled
+- **MP.JL.DOD365INT.004** Disable Trust Bar Notification for unsigned application add-ins and block them (User) is set to Enabled
+- **MP.JL.DOD365INT.005** Require that application add-ins are signed by Trusted Publisher (User) is set to Enabled
+- **MP.JL.DOD365INT.006** VBA Macro Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.007** VBA Macro Notification Settings (User): user_vendor_msft_policy_config_access16v2~policy~l_microsoftofficeaccess~l_applicationsettings~l_security~l_trustcenter_l_vbawarningspolicy_l_empty is set to Enabled: Disable all except digitally signed macros
+- **MP.JL.DOD365INT.008** Do not show data extraction options when opening corrupt workbooks (User) is set to Enabled
+- **MP.JL.DOD365INT.009** Ask to update automatic links (User) is set to Enabled
+- **MP.JL.DOD365INT.010** Load pictures from Web pages not created in Excel (User) is set to Disabled
+- **MP.JL.DOD365INT.011** Disable AutoRepublish (User) is set to Enabled
+- **MP.JL.DOD365INT.012** Do not show AutoRepublish warning alert (User) is set to Disabled
+- **MP.JL.DOD365INT.013** Force file extension to match file type (User) is set to Enabled
+- **MP.JL.DOD365INT.014** Force file extension to match file type (User): user_vendor_msft_policy_config_excel16v2~policy~l_microsoftofficeexcel~l_exceloptions~l_security_l_forcefileextenstionstomatch_l_empty is set to Enabled: Always match file type
+- **MP.JL.DOD365INT.015** Scan encrypted macros in Excel Open XML workbooks (User) is set to Enabled
+- **MP.JL.DOD365INT.016** Scan encrypted macros in Excel Open XML workbooks (User): user_vendor_msft_policy_config_excel16v2~policy~l_microsoftofficeexcel~l_exceloptions~l_security_l_determinewhethertoforceencryptedexcel_l_determinewhethertoforceencryptedexceldropid is set to Enabled: Scan encrypted macros (default)
+- **MP.JL.DOD365INT.017** Block macros from running in Office files from the Internet (User) is set to Enabled
+- **MP.JL.DOD365INT.018** Always prevent untrusted Microsoft Query files from opening (User) is set to Enabled
+- **MP.JL.DOD365INT.019** Don’t allow Dynamic Data Exchange (DDE) server launch in Excel (User) is set to Enabled
+- **MP.JL.DOD365INT.020** Don’t allow Dynamic Data Exchange (DDE) server lookup in Excel (User) is set to Enabled
+- **MP.JL.DOD365INT.021** dBase III / IV files (User) is set to Enabled
+- **MP.JL.DOD365INT.022** dBase III / IV files (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.023** Dif and Sylk files (User) is set to Enabled
+- **MP.JL.DOD365INT.024** Dif and Sylk files (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.025** Excel 2 macrosheets and add-in files (User) is set to Enabled
+- **MP.JL.DOD365INT.026** Excel 2 macrosheets and add-in files (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.027** Excel 2 worksheets (User) is set to Enabled
+- **MP.JL.DOD365INT.028** Excel 2 worksheets (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.029** Excel 3 macrosheets and add-in files (User) is set to Enabled
+- **MP.JL.DOD365INT.030** Excel 3 macrosheets and add-in files (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.031** Excel 3 worksheets (User) is set to Enabled
+- **MP.JL.DOD365INT.032** Excel 3 worksheets (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.033** Excel 4 macrosheets and add-in files (User) is set to Enabled
+- **MP.JL.DOD365INT.034** Excel 4 macrosheets and add-in files (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.035** Excel 4 workbooks (User) is set to Enabled
+- **MP.JL.DOD365INT.036** Excel 4 workbooks (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.037** Excel 4 worksheets (User) is set to Enabled
+- **MP.JL.DOD365INT.038** Excel 4 worksheets (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.039** Excel 95 workbooks (User) is set to Enabled
+- **MP.JL.DOD365INT.040** Excel 95 workbooks (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.041** Excel 95-97 workbooks and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.042** Excel 95-97 workbooks and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.043** Set default file block behavior (User) is set to Enabled
+- **MP.JL.DOD365INT.044** Set default file block behavior (User): user_vendor_msft_policy_config_excel16v2~policy~l_microsoftofficeexcel~l_exceloptions~l_security~l_trustcenter~l_fileblocksettings_l_setdefaultfileblockbehavior_l_setdefaultfileblockbehaviordropid is set to Enabled: Blocked files are not opened
+- **MP.JL.DOD365INT.045** Web pages and Excel 2003 XML spreadsheets (User) is set to Enabled
+- **MP.JL.DOD365INT.046** Web pages and Excel 2003 XML spreadsheets (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.047** Always open untrusted database files in Protected View (User) is set to Enabled
+- **MP.JL.DOD365INT.048** Do not open files from the Internet zone in Protected View (User) is set to Disabled
+- **MP.JL.DOD365INT.049** Do not open files in unsafe locations in Protected View (User) is set to Disabled
+- **MP.JL.DOD365INT.050** Set document behavior if file validation fails (User) is set to Enabled
+- **MP.JL.DOD365INT.051** Set document behavior if file validation fails (User): user_vendor_msft_policy_config_excel16v2~policy~l_microsoftofficeexcel~l_exceloptions~l_security~l_trustcenter~l_protectedview_l_setdocumentbehavioriffilevalidationfails_l_setdocumentbehavioriffilevalidationfailsdropid is set to Enabled: Open in Protected View
+- **MP.JL.DOD365INT.052** Set document behavior if file validation fails (User): Checked: Allow edit.  Unchecked: Do not allow edit. (User) is set to Enabled: False
+- **MP.JL.DOD365INT.053** Turn off Protected View for attachments opened from Outlook (User) is set to Disabled
+- **MP.JL.DOD365INT.054** Require that application add-ins are signed by Trusted Publisher (User) is set to Enabled
+- **MP.JL.DOD365INT.055** Require that application add-ins are signed by Trusted Publisher (User): Disable Trust Bar Notification for unsigned application add-ins and block them (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.056** Allow Trusted Locations on the network (User) is set to Disabled
+- **MP.JL.DOD365INT.057** VBA Macro Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.058** VBA Macro Notification Settings (User): user_vendor_msft_policy_config_excel16v2~policy~l_microsoftofficeexcel~l_exceloptions~l_security~l_trustcenter_l_vbawarningspolicy_l_empty4 is set to Enabled: Disable all except digitally signed macros
+- **MP.JL.DOD365INT.059** Turn off file validation (User) is set to Disabled
+- **MP.JL.DOD365INT.060** WEBSERVICE Function Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.061** WEBSERVICE Function Notification Settings (User): user_vendor_msft_policy_config_excel16v2~policy~l_microsoftofficeexcel~l_exceloptions~l_security_l_webcontentwarninglevel_l_webcontentwarninglevelvalue is set to Enabled: Disable all with notification
+- **MP.JL.DOD365INT.062** Configure SIP security mode is set to Enabled
+- **MP.JL.DOD365INT.063** Disable HTTP fallback for SIP connection is set to Enabled
+- **MP.JL.DOD365INT.064** Disable UI extending from documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.065** Disable UI extending from documents and templates (User): Disallow in Access (User) is set to Enabled: True
+- **MP.JL.DOD365INT.066** Disable UI extending from documents and templates (User): Disallow in Excel (User) is set to Enabled: True
+- **MP.JL.DOD365INT.067** Disable UI extending from documents and templates (User): Disallow in InfoPath (User) is set to Enabled: True
+- **MP.JL.DOD365INT.068** Disable UI extending from documents and templates (User): Disallow in Outlook (User) is set to Enabled: True
+- **MP.JL.DOD365INT.069** Disable UI extending from documents and templates (User): Disallow in PowerPoint (User) is set to Enabled: True
+- **MP.JL.DOD365INT.070** Disable UI extending from documents and templates (User): Disallow in Project (User) is set to Enabled: True
+- **MP.JL.DOD365INT.071** Disable UI extending from documents and templates (User): Disallow in Publisher (User) is set to Enabled: True
+- **MP.JL.DOD365INT.072** Disable UI extending from documents and templates (User): Disallow in Visio (User) is set to Enabled: True
+- **MP.JL.DOD365INT.073** Disable UI extending from documents and templates (User): Disallow in Word (User) is set to Enabled: True
+- **MP.JL.DOD365INT.074** ActiveX Control Initialization (User) is set to Enabled
+- **MP.JL.DOD365INT.075** ActiveX Control Initialization (User): ActiveX Control Initialization: (User) is set to Enabled: 6
+- **MP.JL.DOD365INT.076** Automation Security (User) is set to Enabled
+- **MP.JL.DOD365INT.077** Automation Security (User): Set the Automation Security level (User) is set to Enabled: Use application macro security level
+- **MP.JL.DOD365INT.078** Disable all Trust Bar notifications for security issues (User) is set to Disabled
+- **MP.JL.DOD365INT.079** Encryption type for password protected Office 97-2003 files (User) is set to Enabled
+- **MP.JL.DOD365INT.080** Encryption type for password protected Office 97-2003 files (User): Encryption type: (User) is set to Enabled: Microsoft Enhanced RSA and AES Cryptographic Provider,AES 256,256
+- **MP.JL.DOD365INT.081** Encryption type for password protected Office Open XML files (User) is set to Enabled
+- **MP.JL.DOD365INT.082** Encryption type for password protected Office Open XML files (User): Encryption type: (User) is set to Enabled: Microsoft Enhanced RSA and AES Cryptographic Provider,AES 256,256
+- **MP.JL.DOD365INT.083** Load Controls in Forms3 (User) is set to Enabled
+- **MP.JL.DOD365INT.084** Load Controls in Forms3 (User): Load Controls in Forms3: (User) is set to Enabled: 1
+- **MP.JL.DOD365INT.085** Macro Runtime Scan Scope (User) is set to Enabled
+- **MP.JL.DOD365INT.086** Macro Runtime Scan Scope (User): user_vendor_msft_policy_config_office16v2~policy~l_microsoftofficesystem~l_securitysettings_l_macroruntimescanscope_l_macroruntimescanscopeenum is set to Enabled: Enable for all documents
+- **MP.JL.DOD365INT.087** Protect document metadata for rights managed Office Open XML Files (User) is set to Enabled
+- **MP.JL.DOD365INT.088** Allow mix of policy and user locations (User) is set to Disabled
+- **MP.JL.DOD365INT.089** Disable the Office client from polling the SharePoint Server for published links (User) is set to Enabled
+- **MP.JL.DOD365INT.090** Disable Smart Document's use of manifests (User) is set to Enabled
+- **MP.JL.DOD365INT.091** Configure the level of client software diagnostic data sent by Office to Microsoft (User) is set to Enabled
+- **MP.JL.DOD365INT.092** Configure the level of client software diagnostic data sent by Office to Microsoft (User): Type of diagnostic data: (User) is set to Enabled: Neither
+- **MP.JL.DOD365INT.093** Add-on Management is set to Enabled
+- **MP.JL.DOD365INT.094** Add-on Management: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.095** Add-on Management: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.096** Add-on Management: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.097** Add-on Management: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.098** Add-on Management: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.099** Add-on Management: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.100** Add-on Management: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.101** Add-on Management: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.102** Add-on Management: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.103** Add-on Management: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.104** Add-on Management: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.105** Add-on Management: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.106** Add-on Management: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.107** Add-on Management: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.108** Consistent Mime Handling is set to Enabled
+- **MP.JL.DOD365INT.109** Consistent Mime Handling: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.110** Consistent Mime Handling: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.111** Consistent Mime Handling: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.112** Consistent Mime Handling: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.113** Consistent Mime Handling: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.114** Consistent Mime Handling: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.115** Consistent Mime Handling: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.116** Consistent Mime Handling: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.117** Consistent Mime Handling: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.118** Consistent Mime Handling: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.119** Consistent Mime Handling: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.120** Consistent Mime Handling: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.121** Consistent Mime Handling: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.122** Consistent Mime Handling: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.123** Disable user name and password is set to Enabled
+- **MP.JL.DOD365INT.124** Disable user name and password: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.125** Disable user name and password: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.126** Disable user name and password: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.127** Disable user name and password: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.128** Disable user name and password: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.129** Disable user name and password: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.130** Disable user name and password: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.131** Disable user name and password: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.132** Disable user name and password: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.133** Disable user name and password: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.134** Disable user name and password: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.135** Disable user name and password: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.136** Disable user name and password: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.137** Disable user name and password: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.138** Information Bar is set to Enabled
+- **MP.JL.DOD365INT.139** Information Bar: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.140** Information Bar: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.141** Information Bar: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.142** Information Bar: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.143** Information Bar: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.144** Information Bar: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.145** Information Bar: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.146** Information Bar: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.147** Information Bar: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.148** Information Bar: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.149** Information Bar: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.150** Information Bar: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.151** Information Bar: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.152** Information Bar: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.153** Local Machine Zone Lockdown Security is set to Enabled
+- **MP.JL.DOD365INT.154** Local Machine Zone Lockdown Security: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.155** Local Machine Zone Lockdown Security: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.156** Local Machine Zone Lockdown Security: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.157** Local Machine Zone Lockdown Security: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.158** Local Machine Zone Lockdown Security: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.159** Local Machine Zone Lockdown Security: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.160** Local Machine Zone Lockdown Security: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.161** Local Machine Zone Lockdown Security: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.162** Local Machine Zone Lockdown Security: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.163** Local Machine Zone Lockdown Security: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.164** Local Machine Zone Lockdown Security: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.165** Local Machine Zone Lockdown Security: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.166** Local Machine Zone Lockdown Security: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.167** Local Machine Zone Lockdown Security: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.168** Mime Sniffing Safety Feature is set to Enabled
+- **MP.JL.DOD365INT.169** Mime Sniffing Safety Feature: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.170** Mime Sniffing Safety Feature: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.171** Mime Sniffing Safety Feature: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.172** Mime Sniffing Safety Feature: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.173** Mime Sniffing Safety Feature: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.174** Mime Sniffing Safety Feature: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.175** Mime Sniffing Safety Feature: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.176** Mime Sniffing Safety Feature: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.177** Mime Sniffing Safety Feature: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.178** Mime Sniffing Safety Feature: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.179** Mime Sniffing Safety Feature: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.180** Mime Sniffing Safety Feature: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.181** Mime Sniffing Safety Feature: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.182** Mime Sniffing Safety Feature: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.183** Navigate URL is set to Enabled
+- **MP.JL.DOD365INT.184** Navigate URL: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.185** Navigate URL: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.186** Navigate URL: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.187** Navigate URL: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.188** Navigate URL: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.189** Navigate URL: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.190** Navigate URL: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.191** Navigate URL: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.192** Navigate URL: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.193** Navigate URL: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.194** Navigate URL: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.195** Navigate URL: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.196** Navigate URL: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.197** Navigate URL: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.198** Object Caching Protection is set to Enabled
+- **MP.JL.DOD365INT.199** Object Caching Protection: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.200** Object Caching Protection: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.201** Object Caching Protection: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.202** Object Caching Protection: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.203** Object Caching Protection: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.204** Object Caching Protection: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.205** Object Caching Protection: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.206** Object Caching Protection: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.207** Object Caching Protection: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.208** Object Caching Protection: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.209** Object Caching Protection: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.210** Object Caching Protection: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.211** Object Caching Protection: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.212** Object Caching Protection: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.213** Protection From Zone Elevation is set to Enabled
+- **MP.JL.DOD365INT.214** Protection From Zone Elevation: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.215** Protection From Zone Elevation: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.216** Protection From Zone Elevation: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.217** Protection From Zone Elevation: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.218** Protection From Zone Elevation: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.219** Protection From Zone Elevation: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.220** Protection From Zone Elevation: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.221** Protection From Zone Elevation: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.222** Protection From Zone Elevation: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.223** Protection From Zone Elevation: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.224** Protection From Zone Elevation: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.225** Protection From Zone Elevation: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.226** Protection From Zone Elevation: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.227** Protection From Zone Elevation: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.228** Restrict ActiveX Install is set to Enabled
+- **MP.JL.DOD365INT.229** Restrict ActiveX Install: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.230** Restrict ActiveX Install: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.231** Restrict ActiveX Install: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.232** Restrict ActiveX Install: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.233** Restrict ActiveX Install: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.234** Restrict ActiveX Install: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.235** Restrict ActiveX Install: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.236** Restrict ActiveX Install: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.237** Restrict ActiveX Install: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.238** Restrict ActiveX Install: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.239** Restrict ActiveX Install: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.240** Restrict ActiveX Install: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.241** Restrict ActiveX Install: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.242** Restrict ActiveX Install: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.243** Restrict File Download is set to Enabled
+- **MP.JL.DOD365INT.244** Restrict File Download: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.245** Restrict File Download: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.246** Restrict File Download: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.247** Restrict File Download: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.248** Restrict File Download: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.249** Restrict File Download: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.250** Restrict File Download: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.251** Restrict File Download: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.252** Restrict File Download: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.253** Restrict File Download: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.254** Restrict File Download: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.255** Restrict File Download: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.256** Restrict File Download: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.257** Restrict File Download: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.258** Saved from URL is set to Enabled
+- **MP.JL.DOD365INT.259** Saved from URL: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.260** Saved from URL: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.261** Saved from URL: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.262** Saved from URL: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.263** Saved from URL: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.264** Saved from URL: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.265** Saved from URL: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.266** Saved from URL: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.267** Saved from URL: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.268** Saved from URL: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.269** Saved from URL: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.270** Saved from URL: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.271** Saved from URL: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.272** Saved from URL: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.273** Scripted Window Security Restrictions is set to Enabled
+- **MP.JL.DOD365INT.274** Scripted Window Security Restrictions: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.275** Scripted Window Security Restrictions: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.276** Scripted Window Security Restrictions: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.277** Scripted Window Security Restrictions: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.278** Scripted Window Security Restrictions: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.279** Scripted Window Security Restrictions: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.280** Scripted Window Security Restrictions: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.281** Scripted Window Security Restrictions: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.282** Scripted Window Security Restrictions: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.283** Scripted Window Security Restrictions: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.284** Scripted Window Security Restrictions: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.285** Scripted Window Security Restrictions: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.286** Scripted Window Security Restrictions: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.287** Scripted Window Security Restrictions: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.288** Do not display 'Publish to GAL' button (User) is set to Enabled
+- **MP.JL.DOD365INT.289** Outlook Security Mode (User) is set to Enabled
+- **MP.JL.DOD365INT.290** Outlook Security Mode (User): Allow Active X One Off Forms (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.291** Outlook Security Mode (User): Allow Active X One Off Forms (User), Sets which ActiveX controls to allow. is set to Enabled: Enabled, Load only Outlook Controls
+- **MP.JL.DOD365INT.292** Outlook Security Mode (User): Allow hyperlinks in suspected phishing e-mail messages (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.293** Outlook Security Mode (User): Allow scripts in one-off Outlook forms (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.294** Outlook Security Mode (User): Allow users to demote attachments to Level 2 (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.295** Outlook Security Mode (User): Authentication with Exchange Server (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.296** Outlook Security Mode (User): Authentication with Exchange Server (User), Select the authentication with Exchange server. (User) is set to Enabled: Enabled, Kerberos Password Authentication
+- **MP.JL.DOD365INT.297** Outlook Security Mode (User): Configure Outlook object model prompt when accessing an address book (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.298** Outlook Security Mode (User): Configure Outlook object model prompt when accessing an address book (User), Guard behavior: (User) is set to Enabled: Enabled, Automatically Deny
+- **MP.JL.DOD365INT.299** Outlook Security Mode (User): Configure Outlook object model prompt When accessing the Formula property of a UserProperty object (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.300** Outlook Security Mode (User): Configure Outlook object model prompt When accessing the Formula property of a UserProperty object (User), Guard behavior: (User) is set to Enabled: Enabled, Automatically Deny
+- **MP.JL.DOD365INT.301** Outlook Security Mode (User): Configure Outlook object model prompt when executing Save As (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.302** Outlook Security Mode (User): Configure Outlook object model prompt when executing Save As (User), Guard behavior: (User) is set to Enabled: Enabled, Automatically Deny
+- **MP.JL.DOD365INT.303** Outlook Security Mode (User): Configure Outlook object model prompt when reading address information (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.304** Outlook Security Mode (User): Configure Outlook object model prompt when reading address information (User), Guard behavior: (User) is set to Enabled: Enabled, Automatically Deny
+- **MP.JL.DOD365INT.305** Outlook Security Mode (User): Configure Outlook object model prompt when responding to meeting and task requests (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.306** Outlook Security Mode (User): Configure Outlook object model prompt when responding to meeting and task requests (User), Guard behavior: (User) is set to Enabled: Enabled, Automatically Deny
+- **MP.JL.DOD365INT.307** Outlook Security Mode (User): Configure Outlook object model prompt when sending mail (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.308** Outlook Security Mode (User): Configure Outlook object model prompt when sending mail (User), Guard behavior: (User) is set to Enabled: Enabled, Automatically Deny
+- **MP.JL.DOD365INT.309** Outlook Security Mode (User): Display Level 1 attachments (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.310** Outlook Security Mode (User): Do not allow Outlook object model scripts to run for public folders (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.311** Outlook Security Mode (User): Do not allow Outlook object model scripts to run for shared folders (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.312** Outlook Security Mode (User): Enable RPC encryption (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.313** Outlook Security Mode (User): Include Internet in Safe Zones for Automatic Picture Download (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.314** Outlook Security Mode (User): Minimum encryption settings (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.315** Outlook Security Mode (User): Minimum encryption settings (User), Minimum key size (in bits): (User) is set to Enabled: Enabled, 168
+- **MP.JL.DOD365INT.316** Outlook Security Mode (User): Outlook Security Policy: (User) is set to Enabled: Use Outlook Security Group Policy
+- **MP.JL.DOD365INT.317** Outlook Security Mode (User): Prevent users from customizing attachment security settings (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.318** Outlook Security Mode (User): Remove file extensions blocked as Level 1 (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.319** Outlook Security Mode (User): Remove file extensions blocked as Level 2 (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.320** Outlook Security Mode (User): Retrieving CRLs (Certificate Revocation Lists) (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.321** Outlook Security Mode (User): Retrieving CRLs (Certificate Revocation Lists) (User), user_vendor_msft_policy_config_outlk16v2~policy~l_microsoftofficeoutlook~l_security~l_cryptography~l_signaturestatusdialog_l_retrievingcrlscertificaterevocationlists_v2_l_empty31 is set to Enabled: Enabled, When online always retreive the CRL
+- **MP.JL.DOD365INT.322** Outlook Security Mode (User): Security setting for macros (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.323** Outlook Security Mode (User): Security setting for macros (User), Security Level (User) is set to Enabled: Enabled, Warn for signed, disable unsigned
+- **MP.JL.DOD365INT.324** Outlook Security Mode (User): Set Outlook object model custom actions execution prompt (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.325** Outlook Security Mode (User): Set Outlook object model custom actions execution prompt (User), When executing a custom action: (User) is set to Enabled: Enabled, Automatically Deny
+- **MP.JL.DOD365INT.326** Outlook Security Mode (User): Signature Warning (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.327** Outlook Security Mode (User): Signature Warning (User), Signature Warning (User) is set to Enabled: Enabled, Always warn about invalid signatures
+- **MP.JL.DOD365INT.328** Outlook Security Mode (User): Use Unicode format when dragging e-mail message to file system (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.329** Run Programs (User) is set to Enabled
+- **MP.JL.DOD365INT.330** Run Programs (User): user_vendor_msft_policy_config_ppt16v2~policy~l_microsoftofficepowerpoint~l_powerpointoptions~l_security_l_runprograms_l_empty is set to Enabled: disable (don't run any programs)
+- **MP.JL.DOD365INT.331** Scan encrypted macros in PowerPoint Open XML presentations (User) is set to Enabled
+- **MP.JL.DOD365INT.332** Scan encrypted macros in PowerPoint Open XML presentations (User): user_vendor_msft_policy_config_ppt16v2~policy~l_microsoftofficepowerpoint~l_powerpointoptions~l_security_l_determinewhethertoforceencryptedppt_l_determinewhethertoforceencryptedpptdropid is set to Enabled: Scan encrypted macros (default)
+- **MP.JL.DOD365INT.333** Block macros from running in Office files from the Internet (User) is set to Enabled
+- **MP.JL.DOD365INT.334** PowerPoint 97-2003 presentations, shows, templates and add-in files (User) is set to Enabled
+- **MP.JL.DOD365INT.335** PowerPoint 97-2003 presentations, shows, templates and add-in files (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.336** Set default file block behavior (User) is set to Enabled
+- **MP.JL.DOD365INT.337** Set default file block behavior (User): user_vendor_msft_policy_config_ppt16v2~policy~l_microsoftofficepowerpoint~l_powerpointoptions~l_security~l_trustcenter~l_fileblocksettings_l_setdefaultfileblockbehavior_l_setdefaultfileblockbehaviordropid is set to Enabled: Blocked files are not opened
+- **MP.JL.DOD365INT.338** Do not open files from the Internet zone in Protected View (User) is set to Disabled
+- **MP.JL.DOD365INT.339** Do not open files in unsafe locations in Protected View (User) is set to Disabled
+- **MP.JL.DOD365INT.340** Set document behavior if file validation fails (User) is set to Enabled
+- **MP.JL.DOD365INT.341** Set document behavior if file validation fails (User): user_vendor_msft_policy_config_ppt16v2~policy~l_microsoftofficepowerpoint~l_powerpointoptions~l_security~l_trustcenter~l_protectedview_l_setdocumentbehavioriffilevalidationfails_l_setdocumentbehavioriffilevalidationfailsdropid is set to Enabled: Open in Protected View
+- **MP.JL.DOD365INT.342** Set document behavior if file validation fails (User): Checked: Allow edit.  Unchecked: Do not allow edit. (User) is set to Enabled: False
+- **MP.JL.DOD365INT.343** Turn off Protected View for attachments opened from Outlook (User) is set to Disabled
+- **MP.JL.DOD365INT.344** Require that application add-ins are signed by Trusted Publisher (User) is set to Enabled
+- **MP.JL.DOD365INT.345** Require that application add-ins are signed by Trusted Publisher (User): Disable Trust Bar Notification for unsigned application add-ins and block them (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.346** Allow Trusted Locations on the network (User) is set to Disabled
+- **MP.JL.DOD365INT.347** VBA Macro Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.348** VBA Macro Notification Settings (User): user_vendor_msft_policy_config_ppt16v2~policy~l_microsoftofficepowerpoint~l_powerpointoptions~l_security~l_trustcenter_l_vbawarningspolicy_l_empty3 is set to Enabled: Disable all except digitally signed macros
+- **MP.JL.DOD365INT.349** Turn off file validation (User) is set to Disabled
+- **MP.JL.DOD365INT.350** Allow Trusted Locations on the network (User) is set to Disabled
+- **MP.JL.DOD365INT.351** Require that application add-ins are signed by Trusted Publisher (User) is set to Enabled
+- **MP.JL.DOD365INT.352** Require that application add-ins are signed by Trusted Publisher (User): Disable Trust Bar Notification for unsigned application add-ins and block them (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.353** VBA Macro Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.354** VBA Macro Notification Settings (User): user_vendor_msft_policy_config_proj16v2~policy~l_proj~l_projectoptions~l_security~l_trustcenter_l_vbawarningspolicy_l_empty is set to Enabled: Disable all except digitally signed macros
+- **MP.JL.DOD365INT.355** Publisher Automation Security Level (User) is set to Enabled
+- **MP.JL.DOD365INT.356** Publisher Automation Security Level (User): user_vendor_msft_policy_config_pub16v2~policy~l_microsoftofficepublisher~l_security_l_publisherautomationsecuritylevel_l_empty is set to Enabled: By UI (prompted)
+- **MP.JL.DOD365INT.357** Disable Trust Bar Notification for unsigned application add-ins and block them (User) (deprecated) is set to Disabled
+- **MP.JL.DOD365INT.358** Require that application add-ins are signed by Trusted Publisher (User) is set to Enabled
+- **MP.JL.DOD365INT.359** Require that application add-ins are signed by Trusted Publisher (User): Disable Trust Bar Notification for unsigned application add-ins (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.360** VBA Macro Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.361** VBA Macro Notification Settings (User): user_vendor_msft_policy_config_pub16v2~policy~l_microsoftofficepublisher~l_security~l_trustcenter_l_vbawarningspolicy_l_empty0 is set to Enabled: Disable all except digitally signed macros
+- **MP.JL.DOD365INT.362** Allow Trusted Locations on the network (User) is set to Disabled
+- **MP.JL.DOD365INT.363** Block macros from running in Office files from the Internet (User) is set to Enabled
+- **MP.JL.DOD365INT.364** Visio 2000-2002 Binary Drawings, Templates and Stencils (User) is set to Enabled
+- **MP.JL.DOD365INT.365** Visio 2000-2002 Binary Drawings, Templates and Stencils (User): File block setting: (User) is set to Enabled: Open/Save blocked
+- **MP.JL.DOD365INT.366** Visio 2003-2010 Binary Drawings, Templates and Stencils (User) is set to Enabled
+- **MP.JL.DOD365INT.367** Visio 2003-2010 Binary Drawings, Templates and Stencils (User): File block setting: (User) is set to Enabled: Open/Save blocked
+- **MP.JL.DOD365INT.368** Visio 5.0 or earlier Binary Drawings, Templates and Stencils (User) is set to Enabled
+- **MP.JL.DOD365INT.369** Visio 5.0 or earlier Binary Drawings, Templates and Stencils (User): File block setting: (User) is set to Enabled: Open/Save blocked
+- **MP.JL.DOD365INT.370** Require that application add-ins are signed by Trusted Publisher (User) is set to Enabled
+- **MP.JL.DOD365INT.371** Require that application add-ins are signed by Trusted Publisher (User): Disable Trust Bar Notification for unsigned application add-ins and block them (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.372** VBA Macro Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.373** VBA Macro Notification Settings (User): user_vendor_msft_policy_config_visio16v2~policy~l_microsoftvisio~l_visiooptions~l_security~l_trustcenter_l_vbawarningspolicy_l_empty is set to Enabled: Disable all except digitally signed macros
+- **MP.JL.DOD365INT.374** Block macros from running in Office files from the Internet (User) is set to Enabled
+- **MP.JL.DOD365INT.375** Set default file block behavior (User) is set to Enabled
+- **MP.JL.DOD365INT.376** Set default file block behavior (User): user_vendor_msft_policy_config_word16v2~policy~l_microsoftofficeword~l_wordoptions~l_security~l_trustcenter~l_fileblocksettings_l_setdefaultfileblockbehavior_l_setdefaultfileblockbehaviordropid is set to Enabled: Blocked files are not opened
+- **MP.JL.DOD365INT.377** Word 2 and earlier binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.378** Word 2 and earlier binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.379** Word 2000 binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.380** Word 2000 binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.381** Word 2003 and plain XML documents (User) is set to Enabled
+- **MP.JL.DOD365INT.382** Word 2003 and plain XML documents (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.383** Word 2003 binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.384** Word 2003 binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.385** Word 2007 and later binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.386** Word 2007 and later binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.387** Word 6.0 binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.388** Word 6.0 binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.389** Word 95 binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.390** Word 95 binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.391** Word 97 binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.392** Word 97 binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.393** Word XP binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.394** Word XP binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.395** Do not open files from the Internet zone in Protected View (User) is set to Disabled
+- **MP.JL.DOD365INT.396** Do not open files in unsafe locations in Protected View (User) is set to Disabled
+- **MP.JL.DOD365INT.397** Set document behavior if file validation fails (User) is set to Enabled
+- **MP.JL.DOD365INT.398** Set document behavior if file validation fails (User): user_vendor_msft_policy_config_word16v2~policy~l_microsoftofficeword~l_wordoptions~l_security~l_trustcenter~l_protectedview_l_setdocumentbehavioriffilevalidationfails_l_setdocumentbehavioriffilevalidationfailsdropid is set to Enabled: Open in Protected View
+- **MP.JL.DOD365INT.399** Set document behavior if file validation fails (User): Checked: Allow edit.  Unchecked: Do not allow edit. (User) is set to Enabled: False
+- **MP.JL.DOD365INT.400** Turn off Protected View for attachments opened from Outlook (User) is set to Disabled
+- **MP.JL.DOD365INT.401** Require that application add-ins are signed by Trusted Publisher (User) is set to Enabled
+- **MP.JL.DOD365INT.402** Require that application add-ins are signed by Trusted Publisher (User): Disable Trust Bar Notification for unsigned application add-ins and block them (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.403** Scan encrypted macros in Word Open XML documents (User) is set to Enabled
+- **MP.JL.DOD365INT.404** Scan encrypted macros in Word Open XML documents (User): user_vendor_msft_policy_config_word16v2~policy~l_microsoftofficeword~l_wordoptions~l_security~l_trustcenter_l_determinewhethertoforceencryptedword_l_determinewhethertoforceencryptedworddropid is set to Enabled: Scan encrypted macros (default)
+- **MP.JL.DOD365INT.405** Allow Trusted Locations on the network (User) is set to Disabled
+- **MP.JL.DOD365INT.406** VBA Macro Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.407** VBA Macro Notification Settings (User): user_vendor_msft_policy_config_word16v2~policy~l_microsoftofficeword~l_wordoptions~l_security~l_trustcenter_l_vbawarningspolicy_l_empty19 is set to Enabled: Disable all except digitally signed macros
+- **MP.JL.DOD365INT.408** Turn off file validation (User) is set to Disabled
+- **MP.JL.DOD365INT.001** Block Flash activation in Office documents is set to Enabled
+- **MP.JL.DOD365INT.002** Block Flash activation in Office documents: Block Flash player in Office (Device) is set to Enabled: Block all activation
+- **MP.JL.DOD365INT.003** Block macros from running in Office files from the Internet (User) is set to Enabled
+- **MP.JL.DOD365INT.004** Disable Trust Bar Notification for unsigned application add-ins and block them (User) is set to Enabled
+- **MP.JL.DOD365INT.005** Require that application add-ins are signed by Trusted Publisher (User) is set to Enabled
+- **MP.JL.DOD365INT.006** VBA Macro Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.007** VBA Macro Notification Settings (User): user_vendor_msft_policy_config_access16v2~policy~l_microsoftofficeaccess~l_applicationsettings~l_security~l_trustcenter_l_vbawarningspolicy_l_empty is set to Enabled: Disable all except digitally signed macros, Disable all without notification
+- **MP.JL.DOD365INT.008** Do not show data extraction options when opening corrupt workbooks (User) is set to Enabled
+- **MP.JL.DOD365INT.009** Ask to update automatic links (User) is set to Enabled
+- **MP.JL.DOD365INT.010** Load pictures from Web pages not created in Excel (User) is set to Disabled
+- **MP.JL.DOD365INT.011** Disable AutoRepublish (User) is set to Enabled
+- **MP.JL.DOD365INT.012** Do not show AutoRepublish warning alert (User) is set to Disabled
+- **MP.JL.DOD365INT.013** Force file extension to match file type (User) is set to Enabled
+- **MP.JL.DOD365INT.014** Force file extension to match file type (User): user_vendor_msft_policy_config_excel16v2~policy~l_microsoftofficeexcel~l_exceloptions~l_security_l_forcefileextenstionstomatch_l_empty is set to Enabled: Always match file type
+- **MP.JL.DOD365INT.015** Scan encrypted macros in Excel Open XML workbooks (User) is set to Enabled
+- **MP.JL.DOD365INT.016** Scan encrypted macros in Excel Open XML workbooks (User): user_vendor_msft_policy_config_excel16v2~policy~l_microsoftofficeexcel~l_exceloptions~l_security_l_determinewhethertoforceencryptedexcel_l_determinewhethertoforceencryptedexceldropid is set to Enabled: Scan encrypted macros (default)
+- **MP.JL.DOD365INT.017** Block macros from running in Office files from the Internet (User) is set to Enabled
+- **MP.JL.DOD365INT.018** Always prevent untrusted Microsoft Query files from opening (User) is set to Enabled
+- **MP.JL.DOD365INT.019** Don’t allow Dynamic Data Exchange (DDE) server launch in Excel (User) is set to Enabled
+- **MP.JL.DOD365INT.020** Don’t allow Dynamic Data Exchange (DDE) server lookup in Excel (User) is set to Enabled
+- **MP.JL.DOD365INT.021** dBase III / IV files (User) is set to Enabled
+- **MP.JL.DOD365INT.022** dBase III / IV files (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.023** Dif and Sylk files (User) is set to Enabled
+- **MP.JL.DOD365INT.024** Dif and Sylk files (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy
+- **MP.JL.DOD365INT.025** Excel 2 macrosheets and add-in files (User) is set to Enabled
+- **MP.JL.DOD365INT.026** Excel 2 macrosheets and add-in files (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.027** Excel 2 worksheets (User) is set to Enabled
+- **MP.JL.DOD365INT.028** Excel 2 worksheets (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.029** Excel 3 macrosheets and add-in files (User) is set to Enabled
+- **MP.JL.DOD365INT.030** Excel 3 macrosheets and add-in files (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.031** Excel 3 worksheets (User) is set to Enabled
+- **MP.JL.DOD365INT.032** Excel 3 worksheets (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.033** Excel 4 macrosheets and add-in files (User) is set to Enabled
+- **MP.JL.DOD365INT.034** Excel 4 macrosheets and add-in files (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.035** Excel 4 workbooks (User) is set to Enabled
+- **MP.JL.DOD365INT.036** Excel 4 workbooks (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.037** Excel 4 worksheets (User) is set to Enabled
+- **MP.JL.DOD365INT.038** Excel 4 worksheets (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.039** Excel 95 workbooks (User) is set to Enabled
+- **MP.JL.DOD365INT.040** Excel 95 workbooks (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.041** Excel 95-97 workbooks and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.042** Excel 95-97 workbooks and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.043** Set default file block behavior (User) is set to Enabled
+- **MP.JL.DOD365INT.044** Set default file block behavior (User): user_vendor_msft_policy_config_excel16v2~policy~l_microsoftofficeexcel~l_exceloptions~l_security~l_trustcenter~l_fileblocksettings_l_setdefaultfileblockbehavior_l_setdefaultfileblockbehaviordropid is set to Enabled: Blocked files are not opened
+- **MP.JL.DOD365INT.045** Web pages and Excel 2003 XML spreadsheets (User) is set to Enabled
+- **MP.JL.DOD365INT.046** Web pages and Excel 2003 XML spreadsheets (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.047** Always open untrusted database files in Protected View (User) is set to Enabled
+- **MP.JL.DOD365INT.048** Do not open files from the Internet zone in Protected View (User) is set to Disabled
+- **MP.JL.DOD365INT.049** Do not open files in unsafe locations in Protected View (User) is set to Disabled
+- **MP.JL.DOD365INT.050** Set document behavior if file validation fails (User) is set to Enabled
+- **MP.JL.DOD365INT.051** Set document behavior if file validation fails (User): user_vendor_msft_policy_config_excel16v2~policy~l_microsoftofficeexcel~l_exceloptions~l_security~l_trustcenter~l_protectedview_l_setdocumentbehavioriffilevalidationfails_l_setdocumentbehavioriffilevalidationfailsdropid is set to Enabled: Open in Protected View, Block files
+- **MP.JL.DOD365INT.052** Set document behavior if file validation fails (User): Checked: Allow edit.  Unchecked: Do not allow edit. (User) is set to Enabled: False
+- **MP.JL.DOD365INT.053** Turn off Protected View for attachments opened from Outlook (User) is set to Disabled
+- **MP.JL.DOD365INT.054** Require that application add-ins are signed by Trusted Publisher (User) is set to Enabled
+- **MP.JL.DOD365INT.055** Require that application add-ins are signed by Trusted Publisher (User): Disable Trust Bar Notification for unsigned application add-ins and block them (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.056** Allow Trusted Locations on the network (User) is set to Disabled
+- **MP.JL.DOD365INT.057** VBA Macro Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.058** VBA Macro Notification Settings (User): user_vendor_msft_policy_config_excel16v2~policy~l_microsoftofficeexcel~l_exceloptions~l_security~l_trustcenter_l_vbawarningspolicy_l_empty4 is set to Enabled: Disable all except digitally signed macros, Disable all without notification
+- **MP.JL.DOD365INT.059** Turn off file validation (User) is set to Disabled
+- **MP.JL.DOD365INT.060** WEBSERVICE Function Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.061** WEBSERVICE Function Notification Settings (User): user_vendor_msft_policy_config_excel16v2~policy~l_microsoftofficeexcel~l_exceloptions~l_security_l_webcontentwarninglevel_l_webcontentwarninglevelvalue is set to Enabled: Disable all with notification, Disable all without notification
+- **MP.JL.DOD365INT.062** Configure SIP security mode is set to Enabled
+- **MP.JL.DOD365INT.063** Disable HTTP fallback for SIP connection is set to Enabled
+- **MP.JL.DOD365INT.064** Disable UI extending from documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.065** Disable UI extending from documents and templates (User): Disallow in Access (User) is set to Enabled: True
+- **MP.JL.DOD365INT.066** Disable UI extending from documents and templates (User): Disallow in Excel (User) is set to Enabled: True
+- **MP.JL.DOD365INT.067** Disable UI extending from documents and templates (User): Disallow in InfoPath (User) is set to Enabled: True
+- **MP.JL.DOD365INT.068** Disable UI extending from documents and templates (User): Disallow in Outlook (User) is set to Enabled: True
+- **MP.JL.DOD365INT.069** Disable UI extending from documents and templates (User): Disallow in PowerPoint (User) is set to Enabled: True
+- **MP.JL.DOD365INT.070** Disable UI extending from documents and templates (User): Disallow in Project (User) is set to Enabled: True
+- **MP.JL.DOD365INT.071** Disable UI extending from documents and templates (User): Disallow in Publisher (User) is set to Enabled: True
+- **MP.JL.DOD365INT.072** Disable UI extending from documents and templates (User): Disallow in Visio (User) is set to Enabled: True
+- **MP.JL.DOD365INT.073** Disable UI extending from documents and templates (User): Disallow in Word (User) is set to Enabled: True
+- **MP.JL.DOD365INT.074** ActiveX Control Initialization (User) is set to Enabled
+- **MP.JL.DOD365INT.075** ActiveX Control Initialization (User): ActiveX Control Initialization: (User) is set to Enabled: 4, 6
+- **MP.JL.DOD365INT.076** Automation Security (User) is set to Enabled
+- **MP.JL.DOD365INT.077** Automation Security (User): Set the Automation Security level (User) is set to Enabled: Use application macro security level, Disable macros by default
+- **MP.JL.DOD365INT.078** Disable all Trust Bar notifications for security issues (User) is set to Disabled
+- **MP.JL.DOD365INT.079** Encryption type for password protected Office 97-2003 files (User) is set to Enabled
+- **MP.JL.DOD365INT.080** Encryption type for password protected Office 97-2003 files (User): Encryption type: (User) is set to Enabled: Microsoft Enhanced RSA and AES Cryptographic Provider,AES 256,256
+- **MP.JL.DOD365INT.081** Encryption type for password protected Office Open XML files (User) is set to Enabled
+- **MP.JL.DOD365INT.082** Encryption type for password protected Office Open XML files (User): Encryption type: (User) is set to Enabled: Microsoft Enhanced RSA and AES Cryptographic Provider,AES 256,256
+- **MP.JL.DOD365INT.083** Load Controls in Forms3 (User) is set to Enabled
+- **MP.JL.DOD365INT.084** Load Controls in Forms3 (User): Load Controls in Forms3: (User) is set to Enabled: 1, 2, 3, 4
+- **MP.JL.DOD365INT.085** Macro Runtime Scan Scope (User) is set to Enabled
+- **MP.JL.DOD365INT.086** Macro Runtime Scan Scope (User): user_vendor_msft_policy_config_office16v2~policy~l_microsoftofficesystem~l_securitysettings_l_macroruntimescanscope_l_macroruntimescanscopeenum is set to Enabled: Enable for all documents
+- **MP.JL.DOD365INT.087** Protect document metadata for rights managed Office Open XML Files (User) is set to Enabled
+- **MP.JL.DOD365INT.088** Allow mix of policy and user locations (User) is set to Disabled
+- **MP.JL.DOD365INT.089** Disable the Office client from polling the SharePoint Server for published links (User) is set to Enabled
+- **MP.JL.DOD365INT.090** Disable Smart Document's use of manifests (User) is set to Enabled
+- **MP.JL.DOD365INT.091** Configure the level of client software diagnostic data sent by Office to Microsoft (User) is set to Enabled
+- **MP.JL.DOD365INT.092** Configure the level of client software diagnostic data sent by Office to Microsoft (User): Type of diagnostic data: (User) is set to Enabled: Neither
+- **MP.JL.DOD365INT.093** Add-on Management is set to Enabled
+- **MP.JL.DOD365INT.094** Add-on Management: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.095** Add-on Management: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.096** Add-on Management: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.097** Add-on Management: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.098** Add-on Management: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.099** Add-on Management: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.100** Add-on Management: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.101** Add-on Management: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.102** Add-on Management: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.103** Add-on Management: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.104** Add-on Management: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.105** Add-on Management: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.106** Add-on Management: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.107** Add-on Management: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.108** Consistent Mime Handling is set to Enabled
+- **MP.JL.DOD365INT.109** Consistent Mime Handling: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.110** Consistent Mime Handling: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.111** Consistent Mime Handling: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.112** Consistent Mime Handling: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.113** Consistent Mime Handling: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.114** Consistent Mime Handling: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.115** Consistent Mime Handling: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.116** Consistent Mime Handling: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.117** Consistent Mime Handling: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.118** Consistent Mime Handling: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.119** Consistent Mime Handling: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.120** Consistent Mime Handling: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.121** Consistent Mime Handling: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.122** Consistent Mime Handling: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.123** Disable user name and password is set to Enabled
+- **MP.JL.DOD365INT.124** Disable user name and password: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.125** Disable user name and password: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.126** Disable user name and password: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.127** Disable user name and password: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.128** Disable user name and password: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.129** Disable user name and password: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.130** Disable user name and password: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.131** Disable user name and password: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.132** Disable user name and password: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.133** Disable user name and password: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.134** Disable user name and password: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.135** Disable user name and password: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.136** Disable user name and password: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.137** Disable user name and password: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.138** Information Bar is set to Enabled
+- **MP.JL.DOD365INT.139** Information Bar: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.140** Information Bar: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.141** Information Bar: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.142** Information Bar: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.143** Information Bar: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.144** Information Bar: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.145** Information Bar: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.146** Information Bar: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.147** Information Bar: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.148** Information Bar: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.149** Information Bar: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.150** Information Bar: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.151** Information Bar: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.152** Information Bar: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.153** Local Machine Zone Lockdown Security is set to Enabled
+- **MP.JL.DOD365INT.154** Local Machine Zone Lockdown Security: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.155** Local Machine Zone Lockdown Security: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.156** Local Machine Zone Lockdown Security: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.157** Local Machine Zone Lockdown Security: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.158** Local Machine Zone Lockdown Security: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.159** Local Machine Zone Lockdown Security: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.160** Local Machine Zone Lockdown Security: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.161** Local Machine Zone Lockdown Security: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.162** Local Machine Zone Lockdown Security: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.163** Local Machine Zone Lockdown Security: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.164** Local Machine Zone Lockdown Security: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.165** Local Machine Zone Lockdown Security: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.166** Local Machine Zone Lockdown Security: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.167** Local Machine Zone Lockdown Security: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.168** Mime Sniffing Safety Feature is set to Enabled
+- **MP.JL.DOD365INT.169** Mime Sniffing Safety Feature: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.170** Mime Sniffing Safety Feature: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.171** Mime Sniffing Safety Feature: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.172** Mime Sniffing Safety Feature: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.173** Mime Sniffing Safety Feature: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.174** Mime Sniffing Safety Feature: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.175** Mime Sniffing Safety Feature: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.176** Mime Sniffing Safety Feature: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.177** Mime Sniffing Safety Feature: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.178** Mime Sniffing Safety Feature: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.179** Mime Sniffing Safety Feature: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.180** Mime Sniffing Safety Feature: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.181** Mime Sniffing Safety Feature: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.182** Mime Sniffing Safety Feature: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.183** Navigate URL is set to Enabled
+- **MP.JL.DOD365INT.184** Navigate URL: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.185** Navigate URL: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.186** Navigate URL: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.187** Navigate URL: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.188** Navigate URL: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.189** Navigate URL: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.190** Navigate URL: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.191** Navigate URL: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.192** Navigate URL: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.193** Navigate URL: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.194** Navigate URL: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.195** Navigate URL: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.196** Navigate URL: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.197** Navigate URL: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.198** Object Caching Protection is set to Enabled
+- **MP.JL.DOD365INT.199** Object Caching Protection: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.200** Object Caching Protection: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.201** Object Caching Protection: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.202** Object Caching Protection: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.203** Object Caching Protection: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.204** Object Caching Protection: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.205** Object Caching Protection: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.206** Object Caching Protection: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.207** Object Caching Protection: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.208** Object Caching Protection: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.209** Object Caching Protection: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.210** Object Caching Protection: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.211** Object Caching Protection: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.212** Object Caching Protection: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.213** Protection From Zone Elevation is set to Enabled
+- **MP.JL.DOD365INT.214** Protection From Zone Elevation: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.215** Protection From Zone Elevation: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.216** Protection From Zone Elevation: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.217** Protection From Zone Elevation: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.218** Protection From Zone Elevation: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.219** Protection From Zone Elevation: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.220** Protection From Zone Elevation: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.221** Protection From Zone Elevation: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.222** Protection From Zone Elevation: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.223** Protection From Zone Elevation: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.224** Protection From Zone Elevation: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.225** Protection From Zone Elevation: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.226** Protection From Zone Elevation: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.227** Protection From Zone Elevation: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.228** Restrict ActiveX Install is set to Enabled
+- **MP.JL.DOD365INT.229** Restrict ActiveX Install: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.230** Restrict ActiveX Install: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.231** Restrict ActiveX Install: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.232** Restrict ActiveX Install: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.233** Restrict ActiveX Install: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.234** Restrict ActiveX Install: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.235** Restrict ActiveX Install: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.236** Restrict ActiveX Install: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.237** Restrict ActiveX Install: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.238** Restrict ActiveX Install: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.239** Restrict ActiveX Install: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.240** Restrict ActiveX Install: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.241** Restrict ActiveX Install: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.242** Restrict ActiveX Install: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.243** Restrict File Download is set to Enabled
+- **MP.JL.DOD365INT.244** Restrict File Download: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.245** Restrict File Download: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.246** Restrict File Download: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.247** Restrict File Download: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.248** Restrict File Download: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.249** Restrict File Download: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.250** Restrict File Download: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.251** Restrict File Download: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.252** Restrict File Download: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.253** Restrict File Download: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.254** Restrict File Download: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.255** Restrict File Download: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.256** Restrict File Download: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.257** Restrict File Download: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.258** Saved from URL is set to Enabled
+- **MP.JL.DOD365INT.259** Saved from URL: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.260** Saved from URL: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.261** Saved from URL: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.262** Saved from URL: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.263** Saved from URL: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.264** Saved from URL: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.265** Saved from URL: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.266** Saved from URL: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.267** Saved from URL: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.268** Saved from URL: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.269** Saved from URL: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.270** Saved from URL: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.271** Saved from URL: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.272** Saved from URL: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.273** Scripted Window Security Restrictions is set to Enabled
+- **MP.JL.DOD365INT.274** Scripted Window Security Restrictions: excel.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.275** Scripted Window Security Restrictions: exprwd.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.276** Scripted Window Security Restrictions: groove.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.277** Scripted Window Security Restrictions: msaccess.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.278** Scripted Window Security Restrictions: mse7.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.279** Scripted Window Security Restrictions: mspub.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.280** Scripted Window Security Restrictions: onent.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.281** Scripted Window Security Restrictions: outlook.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.282** Scripted Window Security Restrictions: powerpnt.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.283** Scripted Window Security Restrictions: pptview.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.284** Scripted Window Security Restrictions: spDesign.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.285** Scripted Window Security Restrictions: visio.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.286** Scripted Window Security Restrictions: winproj.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.287** Scripted Window Security Restrictions: winword.exe (Device) is set to Enabled: True
+- **MP.JL.DOD365INT.288** Do not display 'Publish to GAL' button (User) is set to Enabled
+- **MP.JL.DOD365INT.289** Outlook Security Mode (User) is set to Enabled
+- **MP.JL.DOD365INT.290** Outlook Security Mode (User): Allow Active X One Off Forms (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.291** Outlook Security Mode (User): Allow Active X One Off Forms (User), Sets which ActiveX controls to allow. is set to Enabled: Enabled, Load only Outlook Controls
+- **MP.JL.DOD365INT.292** Outlook Security Mode (User): Allow hyperlinks in suspected phishing e-mail messages (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.293** Outlook Security Mode (User): Allow scripts in one-off Outlook forms (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.294** Outlook Security Mode (User): Allow users to demote attachments to Level 2 (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.295** Outlook Security Mode (User): Authentication with Exchange Server (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.296** Outlook Security Mode (User): Authentication with Exchange Server (User), Select the authentication with Exchange server. (User) is set to Enabled: Enabled, Kerberos Password Authentication
+- **MP.JL.DOD365INT.297** Outlook Security Mode (User): Configure Outlook object model prompt when accessing an address book (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.298** Outlook Security Mode (User): Configure Outlook object model prompt when accessing an address book (User), Guard behavior: (User) is set to Enabled: Enabled, Automatically Deny
+- **MP.JL.DOD365INT.299** Outlook Security Mode (User): Configure Outlook object model prompt When accessing the Formula property of a UserProperty object (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.300** Outlook Security Mode (User): Configure Outlook object model prompt When accessing the Formula property of a UserProperty object (User), Guard behavior: (User) is set to Enabled: Enabled, Automatically Deny
+- **MP.JL.DOD365INT.301** Outlook Security Mode (User): Configure Outlook object model prompt when executing Save As (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.302** Outlook Security Mode (User): Configure Outlook object model prompt when executing Save As (User), Guard behavior: (User) is set to Enabled: Enabled, Automatically Deny
+- **MP.JL.DOD365INT.303** Outlook Security Mode (User): Configure Outlook object model prompt when reading address information (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.304** Outlook Security Mode (User): Configure Outlook object model prompt when reading address information (User), Guard behavior: (User) is set to Enabled: Enabled, Automatically Deny
+- **MP.JL.DOD365INT.305** Outlook Security Mode (User): Configure Outlook object model prompt when responding to meeting and task requests (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.306** Outlook Security Mode (User): Configure Outlook object model prompt when responding to meeting and task requests (User), Guard behavior: (User) is set to Enabled: Enabled, Automatically Deny
+- **MP.JL.DOD365INT.307** Outlook Security Mode (User): Configure Outlook object model prompt when sending mail (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.308** Outlook Security Mode (User): Configure Outlook object model prompt when sending mail (User), Guard behavior: (User) is set to Enabled: Enabled, Automatically Deny
+- **MP.JL.DOD365INT.309** Outlook Security Mode (User): Display Level 1 attachments (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.310** Outlook Security Mode (User): Do not allow Outlook object model scripts to run for public folders (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.311** Outlook Security Mode (User): Do not allow Outlook object model scripts to run for shared folders (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.312** Outlook Security Mode (User): Enable RPC encryption (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.313** Outlook Security Mode (User): Include Internet in Safe Zones for Automatic Picture Download (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.314** Outlook Security Mode (User): Minimum encryption settings (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.315** Outlook Security Mode (User): Minimum encryption settings (User), Minimum key size (in bits): (User) is set to Enabled: Enabled, 168 or more
+- **MP.JL.DOD365INT.316** Outlook Security Mode (User): Outlook Security Policy: (User) is set to Enabled: Use Outlook Security Group Policy
+- **MP.JL.DOD365INT.317** Outlook Security Mode (User): Prevent users from customizing attachment security settings (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.318** Outlook Security Mode (User): Remove file extensions blocked as Level 1 (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.319** Outlook Security Mode (User): Remove file extensions blocked as Level 2 (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.320** Outlook Security Mode (User): Retrieving CRLs (Certificate Revocation Lists) (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.321** Outlook Security Mode (User): Retrieving CRLs (Certificate Revocation Lists) (User), user_vendor_msft_policy_config_outlk16v2~policy~l_microsoftofficeoutlook~l_security~l_cryptography~l_signaturestatusdialog_l_retrievingcrlscertificaterevocationlists_v2_l_empty31 is set to Enabled: Enabled, When online always retreive the CRL
+- **MP.JL.DOD365INT.322** Outlook Security Mode (User): Security setting for macros (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.323** Outlook Security Mode (User): Security setting for macros (User), Security Level (User) is set to Enabled: Enabled, Warn for signed, disable unsigned, Never warn, disable all
+- **MP.JL.DOD365INT.324** Outlook Security Mode (User): Set Outlook object model custom actions execution prompt (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.325** Outlook Security Mode (User): Set Outlook object model custom actions execution prompt (User), When executing a custom action: (User) is set to Enabled: Enabled, Automatically Deny
+- **MP.JL.DOD365INT.326** Outlook Security Mode (User): Signature Warning (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.327** Outlook Security Mode (User): Signature Warning (User), Signature Warning (User) is set to Enabled: Enabled, Always warn about invalid signatures
+- **MP.JL.DOD365INT.328** Outlook Security Mode (User): Use Unicode format when dragging e-mail message to file system (User) is set to Enabled: Disabled
+- **MP.JL.DOD365INT.329** Run Programs (User) is set to Enabled
+- **MP.JL.DOD365INT.330** Run Programs (User): user_vendor_msft_policy_config_ppt16v2~policy~l_microsoftofficepowerpoint~l_powerpointoptions~l_security_l_runprograms_l_empty is set to Enabled: disable (don't run any programs)
+- **MP.JL.DOD365INT.331** Scan encrypted macros in PowerPoint Open XML presentations (User) is set to Enabled
+- **MP.JL.DOD365INT.332** Scan encrypted macros in PowerPoint Open XML presentations (User): user_vendor_msft_policy_config_ppt16v2~policy~l_microsoftofficepowerpoint~l_powerpointoptions~l_security_l_determinewhethertoforceencryptedppt_l_determinewhethertoforceencryptedpptdropid is set to Enabled: Scan encrypted macros (default)
+- **MP.JL.DOD365INT.333** Block macros from running in Office files from the Internet (User) is set to Enabled
+- **MP.JL.DOD365INT.334** PowerPoint 97-2003 presentations, shows, templates and add-in files (User) is set to Enabled
+- **MP.JL.DOD365INT.335** PowerPoint 97-2003 presentations, shows, templates and add-in files (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.336** Set default file block behavior (User) is set to Enabled
+- **MP.JL.DOD365INT.337** Set default file block behavior (User): user_vendor_msft_policy_config_ppt16v2~policy~l_microsoftofficepowerpoint~l_powerpointoptions~l_security~l_trustcenter~l_fileblocksettings_l_setdefaultfileblockbehavior_l_setdefaultfileblockbehaviordropid is set to Enabled: Blocked files are not opened
+- **MP.JL.DOD365INT.338** Do not open files from the Internet zone in Protected View (User) is set to Disabled
+- **MP.JL.DOD365INT.339** Do not open files in unsafe locations in Protected View (User) is set to Disabled
+- **MP.JL.DOD365INT.340** Set document behavior if file validation fails (User) is set to Enabled
+- **MP.JL.DOD365INT.341** Set document behavior if file validation fails (User): user_vendor_msft_policy_config_ppt16v2~policy~l_microsoftofficepowerpoint~l_powerpointoptions~l_security~l_trustcenter~l_protectedview_l_setdocumentbehavioriffilevalidationfails_l_setdocumentbehavioriffilevalidationfailsdropid is set to Enabled: Open in Protected View, Block files
+- **MP.JL.DOD365INT.342** Set document behavior if file validation fails (User): Checked: Allow edit.  Unchecked: Do not allow edit. (User) is set to Enabled: False
+- **MP.JL.DOD365INT.343** Turn off Protected View for attachments opened from Outlook (User) is set to Disabled
+- **MP.JL.DOD365INT.344** Require that application add-ins are signed by Trusted Publisher (User) is set to Enabled
+- **MP.JL.DOD365INT.345** Require that application add-ins are signed by Trusted Publisher (User): Disable Trust Bar Notification for unsigned application add-ins and block them (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.346** Allow Trusted Locations on the network (User) is set to Disabled
+- **MP.JL.DOD365INT.347** VBA Macro Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.348** VBA Macro Notification Settings (User): user_vendor_msft_policy_config_ppt16v2~policy~l_microsoftofficepowerpoint~l_powerpointoptions~l_security~l_trustcenter_l_vbawarningspolicy_l_empty3 is set to Enabled: Disable all except digitally signed macros, Disable all without notification
+- **MP.JL.DOD365INT.349** Turn off file validation (User) is set to Disabled
+- **MP.JL.DOD365INT.350** Allow Trusted Locations on the network (User) is set to Disabled
+- **MP.JL.DOD365INT.351** Require that application add-ins are signed by Trusted Publisher (User) is set to Enabled
+- **MP.JL.DOD365INT.352** Require that application add-ins are signed by Trusted Publisher (User): Disable Trust Bar Notification for unsigned application add-ins and block them (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.353** VBA Macro Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.354** VBA Macro Notification Settings (User): user_vendor_msft_policy_config_proj16v2~policy~l_proj~l_projectoptions~l_security~l_trustcenter_l_vbawarningspolicy_l_empty is set to Enabled: Disable all except digitally signed macros, Disable all without notification
+- **MP.JL.DOD365INT.355** Publisher Automation Security Level (User) is set to Enabled
+- **MP.JL.DOD365INT.356** Publisher Automation Security Level (User): user_vendor_msft_policy_config_pub16v2~policy~l_microsoftofficepublisher~l_security_l_publisherautomationsecuritylevel_l_empty is set to Enabled: By UI (prompted), High (disabled)
+- **MP.JL.DOD365INT.357** Disable Trust Bar Notification for unsigned application add-ins and block them (User) (deprecated) is set to Disabled
+- **MP.JL.DOD365INT.358** Require that application add-ins are signed by Trusted Publisher (User) is set to Enabled
+- **MP.JL.DOD365INT.359** Require that application add-ins are signed by Trusted Publisher (User): Disable Trust Bar Notification for unsigned application add-ins (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.360** VBA Macro Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.361** VBA Macro Notification Settings (User): user_vendor_msft_policy_config_pub16v2~policy~l_microsoftofficepublisher~l_security~l_trustcenter_l_vbawarningspolicy_l_empty0 is set to Enabled: Disable all except digitally signed macros, Disable all without notification
+- **MP.JL.DOD365INT.362** Allow Trusted Locations on the network (User) is set to Disabled
+- **MP.JL.DOD365INT.363** Block macros from running in Office files from the Internet (User) is set to Enabled
+- **MP.JL.DOD365INT.364** Visio 2000-2002 Binary Drawings, Templates and Stencils (User) is set to Enabled
+- **MP.JL.DOD365INT.365** Visio 2000-2002 Binary Drawings, Templates and Stencils (User): File block setting: (User) is set to Enabled: Open/Save blocked
+- **MP.JL.DOD365INT.366** Visio 2003-2010 Binary Drawings, Templates and Stencils (User) is set to Enabled
+- **MP.JL.DOD365INT.367** Visio 2003-2010 Binary Drawings, Templates and Stencils (User): File block setting: (User) is set to Enabled: Open/Save blocked
+- **MP.JL.DOD365INT.368** Visio 5.0 or earlier Binary Drawings, Templates and Stencils (User) is set to Enabled
+- **MP.JL.DOD365INT.369** Visio 5.0 or earlier Binary Drawings, Templates and Stencils (User): File block setting: (User) is set to Enabled: Open/Save blocked
+- **MP.JL.DOD365INT.370** Require that application add-ins are signed by Trusted Publisher (User) is set to Enabled
+- **MP.JL.DOD365INT.371** Require that application add-ins are signed by Trusted Publisher (User): Disable Trust Bar Notification for unsigned application add-ins and block them (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.372** VBA Macro Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.373** VBA Macro Notification Settings (User): user_vendor_msft_policy_config_visio16v2~policy~l_microsoftvisio~l_visiooptions~l_security~l_trustcenter_l_vbawarningspolicy_l_empty is set to Enabled: Disable all except digitally signed macros, Disable all without notification
+- **MP.JL.DOD365INT.374** Block macros from running in Office files from the Internet (User) is set to Enabled
+- **MP.JL.DOD365INT.375** Set default file block behavior (User) is set to Enabled
+- **MP.JL.DOD365INT.376** Set default file block behavior (User): user_vendor_msft_policy_config_word16v2~policy~l_microsoftofficeword~l_wordoptions~l_security~l_trustcenter~l_fileblocksettings_l_setdefaultfileblockbehavior_l_setdefaultfileblockbehaviordropid is set to Enabled: Blocked files are not opened
+- **MP.JL.DOD365INT.377** Word 2 and earlier binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.378** Word 2 and earlier binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.379** Word 2000 binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.380** Word 2000 binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.381** Word 2003 and plain XML documents (User) is set to Enabled
+- **MP.JL.DOD365INT.382** Word 2003 and plain XML documents (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.383** Word 2003 binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.384** Word 2003 binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.385** Word 2007 and later binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.386** Word 2007 and later binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.387** Word 6.0 binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.388** Word 6.0 binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.389** Word 95 binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.390** Word 95 binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.391** Word 97 binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.392** Word 97 binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.393** Word XP binary documents and templates (User) is set to Enabled
+- **MP.JL.DOD365INT.394** Word XP binary documents and templates (User): File block setting: (User) is set to Enabled: Open/Save blocked, use open policy, Block
+- **MP.JL.DOD365INT.395** Do not open files from the Internet zone in Protected View (User) is set to Disabled
+- **MP.JL.DOD365INT.396** Do not open files in unsafe locations in Protected View (User) is set to Disabled
+- **MP.JL.DOD365INT.397** Set document behavior if file validation fails (User) is set to Enabled
+- **MP.JL.DOD365INT.398** Set document behavior if file validation fails (User): user_vendor_msft_policy_config_word16v2~policy~l_microsoftofficeword~l_wordoptions~l_security~l_trustcenter~l_protectedview_l_setdocumentbehavioriffilevalidationfails_l_setdocumentbehavioriffilevalidationfailsdropid is set to Enabled: Open in Protected View, Block files
+- **MP.JL.DOD365INT.399** Set document behavior if file validation fails (User): Checked: Allow edit.  Unchecked: Do not allow edit. (User) is set to Enabled: False
+- **MP.JL.DOD365INT.400** Turn off Protected View for attachments opened from Outlook (User) is set to Disabled
+- **MP.JL.DOD365INT.401** Require that application add-ins are signed by Trusted Publisher (User) is set to Enabled
+- **MP.JL.DOD365INT.402** Require that application add-ins are signed by Trusted Publisher (User): Disable Trust Bar Notification for unsigned application add-ins and block them (User) is set to Enabled: Enabled
+- **MP.JL.DOD365INT.403** Scan encrypted macros in Word Open XML documents (User) is set to Enabled
+- **MP.JL.DOD365INT.404** Scan encrypted macros in Word Open XML documents (User): user_vendor_msft_policy_config_word16v2~policy~l_microsoftofficeword~l_wordoptions~l_security~l_trustcenter_l_determinewhethertoforceencryptedword_l_determinewhethertoforceencryptedworddropid is set to Enabled: Scan encrypted macros (default)
+- **MP.JL.DOD365INT.405** Allow Trusted Locations on the network (User) is set to Disabled
+- **MP.JL.DOD365INT.406** VBA Macro Notification Settings (User) is set to Enabled
+- **MP.JL.DOD365INT.407** VBA Macro Notification Settings (User): user_vendor_msft_policy_config_word16v2~policy~l_microsoftofficeword~l_wordoptions~l_security~l_trustcenter_l_vbawarningspolicy_l_empty19 is set to Enabled: Disable all except digitally signed macros, Disable all without notification
+- **MP.JL.DOD365INT.408** Turn off file validation (User) is set to Disabled
+
 ## msft-m365-intune 0.1.2
 
 Updated Test 340. Changed from _1 to _4 as the rule.
