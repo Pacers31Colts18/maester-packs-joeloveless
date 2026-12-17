@@ -1,5 +1,9 @@
 # Changelog
 
+## msft-m365-intune 0.1.2
+
+Updated Test 340. Changed from _1 to _4 as the rule.
+
 ## msft-m365-intune 0.1.1
 
 Updated banner to correct format.
