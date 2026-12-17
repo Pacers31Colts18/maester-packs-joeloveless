@@ -1,0 +1,38 @@
+{
+  "$schema": "https://maester.dev/schemas/maester-pack-1.0.json",
+  "Id": "pacers31colts18.dod-m365-intune",
+  "Guid": "f319ecbc-c097-4b4f-9201-ca1b301ca214",
+  "Name": "DoD Microsoft Office 365 ProPlus STIG",
+  "Description": "Checks that Intune policies configure the recommendations of the DoD Microsoft Office 365 ProPlus STIG v3.8. One test per setting.",
+  "Version": "0.1.0",
+  "Publisher": "pacers31colts18",
+  "License": "MIT",
+  "Homepage": "https://github.com/Pacers31Colts18/maester-packs-joeloveless/tree/main/dod-m365-intune",
+  "Support": "https://github.com/Pacers31Colts18/maester-packs-joeloveless/issues",
+  "RequiresMaester": ">=3.0",
+  "Code": "JL.DOD365INT",
+  "Suites": [
+    "tests"
+  ],
+  "Helpers": [
+    "helpers"
+  ],
+  "Guide": "maester-pack.guide.json",
+  "Banner": "assets/banner.png",
+  "Uses": {
+    "Services": [
+      "Graph"
+    ],
+    "GraphScopes": [
+      "DeviceManagementConfiguration.Read.All",
+      "GroupMember.Read.All"
+    ],
+    "TenantWrites": [],
+    "Network": [],
+    "Modules": []
+  },
+  "Categories": [
+    "Intune",
+    "Devices"
+  ]
+}

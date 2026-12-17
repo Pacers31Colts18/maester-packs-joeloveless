@@ -1,0 +1,14 @@
+{
+  "Id": "JL.DOD365INT",
+  "Name": "DoD Microsoft Office 365 ProPlus STIG",
+  "Source": "Custom",
+  "Tags": [
+    "DOD-M365"
+  ],
+  "RequiresMaester": "3.0",
+  "Frameworks": [
+    {
+      "Key": "dod-m365int"
+    }
+  ]
+}

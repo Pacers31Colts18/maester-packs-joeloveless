@@ -24,6 +24,8 @@ One pack per baseline profile, one test per setting. Every pack needs Maester 3.
 | DoD Microsoft Defender Antivirus STIG | [dod-defender-intune](dod-defender-intune/README.md) | `JL.DODDEFINT` | DoD Microsoft Defender Antivirus STIG v2.10 |
 | DoD Microsoft Edge STIG | [dod-edge-intune](dod-edge-intune/README.md) | `JL.DODEDGEINT` | DoD Microsoft Edge STIG v2.5 |
 | Microsoft 365 Apps for Enterprise Security Baseline | [msft-m365-intune](msft-m365-intune/README.md) | `JL.MSFT365INT` | Microsoft 365 Apps for Enterprise Security Baseline v2512 |
+| DoD Microsoft Office 365 ProPlus STIG | [dod-m365-intune](dod-m365-intune/README.md) | `JL.DOD365INT` | DoD Microsoft Office 365 ProPlus STIG v3.8 |
+| DoD Microsoft Office 365 ProPlus STIG | [dod-m365-intune](dod-m365-intune/README.md) | `JL.DOD365INT` | DoD Microsoft Office 365 ProPlus STIG v3.8 |
 
 ## Install and run
 

@@ -1,0 +1,15 @@
+#### Description
+
+DoD Microsoft Office 365 ProPlus STIG, recommendation FileBlock.56.
+
+The test passes when an assigned settings catalog policy for Windows sets **Microsoft Word 2016 > Word Options > Security > Trust Center > File Block Settings > Word XP binary documents and templates (User)** to **Enabled**, with **File block setting: (User)** set to **Open/Save blocked, use open policy, Block** in the same policy, and no other assigned policy sets it to something else.
+
+#### Remediation action
+
+1. In the [Microsoft Intune admin center](https://intune.microsoft.com), go to **Devices** > **Configuration** and open
+   (or create) a settings catalog policy for Windows 10 and later.
+2. Add **Microsoft Word 2016** > **Word Options** > **Security** > **Trust Center** > **File Block Settings** > **Word XP binary documents and templates (User)** and set it to **Enabled**, then set **File block setting: (User)** to **Open/Save blocked, use open policy, Block**.
+3. Assign the policy to your Windows devices, and remove any other assigned policy that sets it to something else.
+
+<!--- Results --->
+%TestResult%
