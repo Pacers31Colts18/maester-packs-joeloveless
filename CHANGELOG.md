@@ -1,5 +1,9 @@
 # Changelog
 
+## msft-m365-intune 0.1.1
+
+Updated banner to correct format.
+
 ## msft-m365-intune 0.1.0
 
 First version.
