@@ -23,6 +23,7 @@ One pack per baseline profile, one test per setting. Every pack needs Maester 3.
 | Microsoft Defender for Endpoint Security Baseline - v24H1 | [msft-defender-intune](msft-defender-intune/README.md) | `JL.MSFTDEFINT` | Microsoft Defender for Endpoint Security Baseline - v24H1 |
 | DoD Microsoft Defender Antivirus STIG | [dod-defender-intune](dod-defender-intune/README.md) | `JL.DODDEFINT` | DoD Microsoft Defender Antivirus STIG v2.10 |
 | DoD Microsoft Edge STIG | [dod-edge-intune](dod-edge-intune/README.md) | `JL.DODEDGEINT` | DoD Microsoft Edge STIG v2.5 |
+| Microsoft 365 Apps for Enterprise Security Baseline | [msft-m365-intune](msft-m365-intune/README.md) | `JL.MSFT365INT` | Microsoft 365 Apps for Enterprise Security Baseline v2512 |
 
 ## Install and run
 

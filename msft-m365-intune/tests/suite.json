@@ -1,0 +1,14 @@
+{
+  "Id": "JL.MSFT365INT",
+  "Name": "Microsoft 365 Apps for Enterprise Security Baseline",
+  "Source": "Custom",
+  "Tags": [
+    "MSFT-M365"
+  ],
+  "RequiresMaester": "3.0",
+  "Frameworks": [
+    {
+      "Key": "msft-m365int"
+    }
+  ]
+}
