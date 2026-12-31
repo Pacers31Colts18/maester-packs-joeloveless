@@ -1,6 +1,6 @@
 {
   "$schema": "https://maester.dev/schemas/maester-pack-guide-1.0.json",
-  "Summary": "Checks that your Intune policies configure the Level 1 recommendations of the CIS Intune for Microsoft Defender Antivirus Benchmark v1.0.0, one test per setting. It reads policy configuration, not device state.",
+  "Summary": "Checks that your Intune policies configure the Level 1 recommendations of the CIS Intune for Microsoft Defender Antivirus Benchmark v1.0.1, one test per setting. It reads policy configuration, not device state.",
   "Prerequisites": [
     {
       "Text": "PowerShell 7.4 or later and Maester 3.0 or later."
