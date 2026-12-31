@@ -1,13 +1,13 @@
-function Test-JLIosGeneralDeviceConfigurationFilesUsbDriveAccessBlocked {
+function Test-JLComAppleApplicationaccessAllowfilesnetworkdriveaccess {
     [MaesterTest(
         Id           = 'MP.JL.CISIOSINT.L1.023',
-        Title        = 'Block access to USB drive in Files app is set to Yes',
+        Title        = 'Allow Files Network Drive Access is set to False',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Connected Devices',
+        Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-ios26-supl1:3.4.5',
+        Control      = 'cis-intune-ios-l1:Restrictions.16',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -18,16 +18,16 @@ function Test-JLIosGeneralDeviceConfigurationFilesUsbDriveAccessBlocked {
     param(
         # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
         [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
-        [string] $Source = 'deviceConfiguration',
+        [string] $Source = 'settingsCatalog',
 
-        # compliance / deviceConfiguration only: the policy type, such as #microsoft.graph.windows10CompliancePolicy.
-        [string] $ODataType = '#microsoft.graph.iosGeneralDeviceConfiguration',
+        # settingsCatalog only: the platform the policy targets.
+        [string] $Platform = 'iOS',
 
-        # The property to check, dots for nested.
-        [string] $Property = 'filesUsbDriveAccessBlocked',
+        # The settings catalog setting definition id to check.
+        [string] $SettingDefinitionId = 'com.apple.applicationaccess_allowfilesnetworkdriveaccess',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'true',
+        [string[]] $Expected = 'com.apple.applicationaccess_allowfilesnetworkdriveaccess_false',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -41,8 +41,8 @@ function Test-JLIosGeneralDeviceConfigurationFilesUsbDriveAccessBlocked {
 
     $Params = @{
         Source              = $Source
-        ODataType           = $ODataType
-        Property            = $Property
+        Platform            = $Platform
+        SettingDefinitionId = $SettingDefinitionId
         Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter

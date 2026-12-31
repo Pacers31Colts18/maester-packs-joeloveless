@@ -23,7 +23,7 @@ One pack per baseline profile, one test per setting. Every pack needs Maester 3.
 | CIS Intune for Microsoft Defender Antivirus Benchmark | [cis-defender-intune-l1](cis-defender-intune-l1/README.md) | `JL.CISDEFINT.L1` | CIS Intune for Microsoft Defender Antivirus Benchmark v1.0.1, Level 1 |
 | CIS Microsoft Intune for Edge Benchmark | [cis-edge-intune-l1](cis-edge-intune-l1/README.md) | `JL.CISEDGEINT.L1` | CIS Microsoft Intune for Edge Benchmark v1.0.0, Level 1 |
 | CIS Microsoft Intune for Office Benchmark | [cis-office-intune-l1](cis-office-intune-l1/README.md) | `JL.CISOFFINT.L1` | CIS Microsoft Intune for Office Benchmark v1.1.0, Level 1 |
-| CIS Apple iOS 26 and iPadOS26 Intune Benchmark | [cis-ios-intune-l1](cis-ios-intune-l1/README.md) | `JL.CISIOSINT.L1` | CIS Apple iOS 26 and iPadOS 26 Intune Benchmark v1.0.0, Level 1 |
+| CIS Apple iOS 27 and iPadOS 27 Intune Benchmark | [cis-ios-intune-l1](cis-ios-intune-l1/README.md) | `JL.CISIOSINT.L1` | CIS Apple iOS 27 and iPadOS 27 Intune Benchmark v1.0.0, Level 1 |
 | CIS Apple MacOS 27 Golden Gate Intune Benchmark  | [cis-macos-intune-l1](cis-macos-intune-l1/README.md) | `JL.CISMACINT.L1` | CIS Apple MacOS 27 Golden Gate Intune Benchmark v1.0.0, Level 1 |
 
 ### United States Department of Defense

@@ -1,13 +1,13 @@
-function Test-JLIosGeneralDeviceConfigurationICloudBlockManagedAppsSync {
+function Test-JLComAppleApplicationaccessAllowairprintibeacondiscovery {
     [MaesterTest(
         Id           = 'MP.JL.CISIOSINT.L1.009',
-        Title        = 'Block managed apps from storing data in iCloud is set to Yes',
+        Title        = 'Allow AirPrint iBeacon Discovery is set to False',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Cloud and Storage',
+        Area         = 'Restrictions',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-ios26-supl1:3.3.2',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-ios-l1:Restrictions.2',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -18,16 +18,16 @@ function Test-JLIosGeneralDeviceConfigurationICloudBlockManagedAppsSync {
     param(
         # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
         [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
-        [string] $Source = 'deviceConfiguration',
+        [string] $Source = 'settingsCatalog',
 
-        # compliance / deviceConfiguration only: the policy type, such as #microsoft.graph.windows10CompliancePolicy.
-        [string] $ODataType = '#microsoft.graph.iosGeneralDeviceConfiguration',
+        # settingsCatalog only: the platform the policy targets.
+        [string] $Platform = 'iOS',
 
-        # The property to check, dots for nested.
-        [string] $Property = 'iCloudBlockManagedAppsSync',
+        # The settings catalog setting definition id to check.
+        [string] $SettingDefinitionId = 'com.apple.applicationaccess_allowairprintibeacondiscovery',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'true',
+        [string[]] $Expected = 'com.apple.applicationaccess_allowairprintibeacondiscovery_false',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -41,8 +41,8 @@ function Test-JLIosGeneralDeviceConfigurationICloudBlockManagedAppsSync {
 
     $Params = @{
         Source              = $Source
-        ODataType           = $ODataType
-        Property            = $Property
+        Platform            = $Platform
+        SettingDefinitionId = $SettingDefinitionId
         Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter

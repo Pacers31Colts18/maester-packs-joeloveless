@@ -24,7 +24,7 @@ STIG rule, in the DoD pack: see below): `<pack>/tests/Test.<ID>.ps1` and `Test.<
 | `asd-win11-intune` | `JL.ASDW11INT` | `asd-win11int` |
 | `cis-defender-intune-l1` | `JL.CISDEFINT.L1` | `cis-intune-defint-l1` |
 | `cis-edge-intune-l1` | `JL.CISEDGEINT.L1` | `cis-intune-edge-l1` |
-| `cis-ios-intune-l1` | `JL.CISIOSINT.L1` | `cis-intune-ios26-supl1` |
+| `cis-ios-intune-l1` | `JL.CISIOSINT.L1` | `cis-intune-ios-l1` |
 | `cis-macos-intune-l1` | `JL.CISMACINT.L1` | `cis-intune-macos-l1` |
 | `cis-office-intune-l1` | `JL.CISOFFINT.L1` | `cis-intune-office-l1` |
 | `cis-win11-intune-bl` | `JL.CISW11INT.BL` | `cis-intune-win11-bl` |

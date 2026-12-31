@@ -1,13 +1,13 @@
-function Test-JLIosGeneralDeviceConfigurationPasswordBlockProximityRequests {
+function Test-JLComAppleApplicationaccessRequiremanagedpasteboard {
     [MaesterTest(
         Id           = 'MP.JL.CISIOSINT.L1.043',
-        Title        = 'Block password proximity requests is set to Yes',
+        Title        = 'Require Managed Pasteboard is set to True',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Password',
+        Area         = 'Restrictions',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-ios26-supl1:3.7.8',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-ios-l1:Restrictions.36',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -18,16 +18,16 @@ function Test-JLIosGeneralDeviceConfigurationPasswordBlockProximityRequests {
     param(
         # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
         [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
-        [string] $Source = 'deviceConfiguration',
+        [string] $Source = 'settingsCatalog',
 
-        # compliance / deviceConfiguration only: the policy type, such as #microsoft.graph.windows10CompliancePolicy.
-        [string] $ODataType = '#microsoft.graph.iosGeneralDeviceConfiguration',
+        # settingsCatalog only: the platform the policy targets.
+        [string] $Platform = 'iOS',
 
-        # The property to check, dots for nested.
-        [string] $Property = 'passwordBlockProximityRequests',
+        # The settings catalog setting definition id to check.
+        [string] $SettingDefinitionId = 'com.apple.applicationaccess_requiremanagedpasteboard',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'true',
+        [string[]] $Expected = 'com.apple.applicationaccess_requiremanagedpasteboard_true',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -41,8 +41,8 @@ function Test-JLIosGeneralDeviceConfigurationPasswordBlockProximityRequests {
 
     $Params = @{
         Source              = $Source
-        ODataType           = $ODataType
-        Property            = $Property
+        Platform            = $Platform
+        SettingDefinitionId = $SettingDefinitionId
         Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter

@@ -1,13 +1,13 @@
-function Test-JLIosGeneralDeviceConfigurationSiriBlockedWhenLocked {
+function Test-JLSafariAllowdisablingfraudwarning {
     [MaesterTest(
         Id           = 'MP.JL.CISIOSINT.L1.006',
-        Title        = 'Block Siri while device is locked is set to Yes',
+        Title        = 'Allow Disabling Fraud Warning is set to Blocked',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Built-in Apps',
+        Area         = 'Safari Browser',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-ios26-supl1:3.2.1',
+        Control      = 'cis-intune-ios-l1:SafariBrowser.1',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -18,16 +18,16 @@ function Test-JLIosGeneralDeviceConfigurationSiriBlockedWhenLocked {
     param(
         # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
         [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
-        [string] $Source = 'deviceConfiguration',
+        [string] $Source = 'settingsCatalog',
 
-        # compliance / deviceConfiguration only: the policy type, such as #microsoft.graph.windows10CompliancePolicy.
-        [string] $ODataType = '#microsoft.graph.iosGeneralDeviceConfiguration',
+        # settingsCatalog only: the platform the policy targets.
+        [string] $Platform = 'iOS',
 
-        # The property to check, dots for nested.
-        [string] $Property = 'siriBlockedWhenLocked',
+        # The settings catalog setting definition id to check.
+        [string] $SettingDefinitionId = 'safari_allowdisablingfraudwarning',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'true',
+        [string[]] $Expected = 'safari_allowdisablingfraudwarning_false',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -41,8 +41,8 @@ function Test-JLIosGeneralDeviceConfigurationSiriBlockedWhenLocked {
 
     $Params = @{
         Source              = $Source
-        ODataType           = $ODataType
-        Property            = $Property
+        Platform            = $Platform
+        SettingDefinitionId = $SettingDefinitionId
         Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter

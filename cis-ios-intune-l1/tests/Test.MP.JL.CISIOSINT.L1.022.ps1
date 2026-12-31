@@ -1,13 +1,13 @@
-function Test-JLIosGeneralDeviceConfigurationAirPrintBlockiBeaconDiscovery {
+function Test-JLComAppleApplicationaccessAllowerasecontentandsettings {
     [MaesterTest(
         Id           = 'MP.JL.CISIOSINT.L1.022',
-        Title        = 'Block iBeacon discovery of AirPrint printers is set to Yes',
+        Title        = 'Allow Erase Content And Settings is set to False',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Connected Devices',
+        Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-ios26-supl1:3.4.4',
+        Control      = 'cis-intune-ios-l1:Restrictions.15',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -18,16 +18,16 @@ function Test-JLIosGeneralDeviceConfigurationAirPrintBlockiBeaconDiscovery {
     param(
         # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
         [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
-        [string] $Source = 'deviceConfiguration',
+        [string] $Source = 'settingsCatalog',
 
-        # compliance / deviceConfiguration only: the policy type, such as #microsoft.graph.windows10CompliancePolicy.
-        [string] $ODataType = '#microsoft.graph.iosGeneralDeviceConfiguration',
+        # settingsCatalog only: the platform the policy targets.
+        [string] $Platform = 'iOS',
 
-        # The property to check, dots for nested.
-        [string] $Property = 'airPrintBlockiBeaconDiscovery',
+        # The settings catalog setting definition id to check.
+        [string] $SettingDefinitionId = 'com.apple.applicationaccess_allowerasecontentandsettings',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'true',
+        [string[]] $Expected = 'com.apple.applicationaccess_allowerasecontentandsettings_false',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -41,8 +41,8 @@ function Test-JLIosGeneralDeviceConfigurationAirPrintBlockiBeaconDiscovery {
 
     $Params = @{
         Source              = $Source
-        ODataType           = $ODataType
-        Property            = $Property
+        Platform            = $Platform
+        SettingDefinitionId = $SettingDefinitionId
         Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter

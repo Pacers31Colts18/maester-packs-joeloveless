@@ -1,0 +1,809 @@
+{
+  "schemaVersion": 1,
+  "baseline": {
+    "id": "cis-ios-intune-l1",
+    "name": "CIS Apple iOS 27 and iPadOS 27 Intune Benchmark",
+    "version": "1.0.0",
+    "sourceUrl": null,
+    "license": null,
+    "retrieved": "2026-12-31"
+  },
+  "pack": "cis-ios-intune-l1",
+  "policies": [
+    "IOS27_D_CISL1_Supervised_PROD - v1.0.0"
+  ],
+  "recommendations": [
+    {
+      "ref": "Passcode.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_maximuminactivityinminutes"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "2"
+      },
+      "test": {
+        "severity": null,
+        "name": "Automatic Device Lock",
+        "valueName": "2",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Passcode.2",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_maximumgraceperiodinminutes"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "0"
+      },
+      "test": {
+        "severity": null,
+        "name": "Maximum Grace Period",
+        "valueName": "0",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Passcode.3",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_minimumlength"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "6"
+      },
+      "test": {
+        "severity": null,
+        "name": "Minimum Passcode Length",
+        "valueName": "6",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Passcode.4",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_requirecomplexpasscode"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "passcode_requirecomplexpasscode_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Require Complex Passcode",
+        "valueName": "True",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Passcode.5",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_requirepasscode"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "passcode_requirepasscode_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Require Passcode on Device",
+        "valueName": "True",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "SafariBrowser.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "safari_allowdisablingfraudwarning"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "safari_allowdisablingfraudwarning_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Disabling Fraud Warning",
+        "valueName": "Blocked",
+        "categoryPath": "Declarative Device Management (DDM) > Safari Browser",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Siri.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "sirisettings_allowwhilelocked"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "sirisettings_allowwhilelocked_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow While Locked",
+        "valueName": "False",
+        "categoryPath": "Declarative Device Management (DDM) > Siri Settings",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowactivitycontinuation"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowactivitycontinuation_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Activity Continuation",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.2",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowairprintibeacondiscovery"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowairprintibeacondiscovery_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow AirPrint iBeacon Discovery",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.3",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowappinstallation"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowappinstallation_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow App Installation",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.4",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowapplepersonalizedadvertising"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowapplepersonalizedadvertising_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Apple Personalized Advertising",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.5",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowautounlock"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowautounlock_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Auto Unlock",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.6",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowcloudbackup"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowcloudbackup_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Cloud Backup",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.7",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowclouddocumentsync"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowclouddocumentsync_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Cloud Document Sync",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.8",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowcloudkeychainsync"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowcloudkeychainsync_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Cloud Keychain Sync",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.9",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowcloudphotolibrary"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowcloudphotolibrary_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Cloud Photo Library",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.10",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowdevicenamemodification"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowdevicenamemodification_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Device Name Modification",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.11",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowdiagnosticsubmission"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowdiagnosticsubmission_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Diagnostic Submission",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.12",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowenterpriseapptrust"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowenterpriseapptrust_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Enterprise App Trust",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.13",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowenterprisebookbackup"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowenterprisebookbackup_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Enterprise Book Backup",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.14",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowenterprisebookmetadatasync"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowenterprisebookmetadatasync_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Enterprise Book Metadata Sync",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.15",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowerasecontentandsettings"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowerasecontentandsettings_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Erase Content And Settings",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.16",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowfilesnetworkdriveaccess"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowfilesnetworkdriveaccess_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Files Network Drive Access",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.17",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowfilesusbdriveaccess"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowfilesusbdriveaccess_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Files USB Drive Access",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.18",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowlockscreencontrolcenter"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowlockscreencontrolcenter_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Lock Screen Control Center",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.19",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowlockscreentodayview"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowlockscreentodayview_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Lock Screen Today View",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.20",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowmanagedappscloudsync"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowmanagedappscloudsync_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Managed Apps Cloud Sync",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.21",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowopenfrommanagedtounmanaged"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowopenfrommanagedtounmanaged_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Open From Managed To Unmanaged",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.22",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowpassbookwhilelocked"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowpassbookwhilelocked_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Passbook While Locked",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.23",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowpasswordproximityrequests"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowpasswordproximityrequests_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Password Proximity Requests",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.24",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowpasswordsharing"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowpasswordsharing_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Password Sharing",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.25",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowscreenshot"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowscreenshot_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Screen Shot",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.26",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowsharedstream"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowsharedstream_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Shared Stream",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.27",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowuiconfigurationprofileinstallation"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowuiconfigurationprofileinstallation_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow UI Configuration Profile Installation",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.28",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowvpncreation"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowvpncreation_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow VPN Creation",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.29",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_forceairdropunmanaged"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_forceairdropunmanaged_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Force AirDrop Unmanaged",
+        "valueName": "True",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.30",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_forceairplayoutgoingrequestspairingpassword"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_forceairplayoutgoingrequestspairingpassword_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Force AirPlay Outgoing Requests Pairing Password",
+        "valueName": "True",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.31",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_forceauthenticationbeforeautofill"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_forceauthenticationbeforeautofill_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Force Authentication Before Auto Fill",
+        "valueName": "True",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.32",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_forceautomaticdateandtime"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_forceautomaticdateandtime_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Force Automatic Date And Time",
+        "valueName": "True",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.33",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_forceencryptedbackup"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_forceencryptedbackup_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Force Encrypted Backup",
+        "valueName": "True",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.34",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_forcelimitadtracking"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_forcelimitadtracking_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Force Limit Ad Tracking",
+        "valueName": "True",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.35",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_forcewatchwristdetection"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_forcewatchwristdetection_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Force Watch Wrist Detection",
+        "valueName": "True",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "Restrictions.36",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_requiremanagedpasteboard"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_requiremanagedpasteboard_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Require Managed Pasteboard",
+        "valueName": "True",
+        "categoryPath": "Restrictions",
+        "platform": "iOS"
+      }
+    },
+    {
+      "ref": "LockScreenMessage.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.shareddeviceconfiguration_lockscreenfootnote"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "This should be set appropriately as per 3.9.1"
+      },
+      "test": {
+        "severity": null,
+        "name": "Lock Screen Footnote",
+        "valueName": "This should be set appropriately as per 3.9.1",
+        "categoryPath": "System Configuration > Lock Screen Message",
+        "platform": "iOS"
+      }
+    }
+  ]
+}

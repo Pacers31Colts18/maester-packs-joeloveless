@@ -1,13 +1,13 @@
-function Test-JLIosGeneralDeviceConfigurationPasscodeMinimumLength {
+function Test-JLComAppleApplicationaccessForceencryptedbackup {
     [MaesterTest(
         Id           = 'MP.JL.CISIOSINT.L1.040',
-        Title        = 'Minimum password length is at least 6',
+        Title        = 'Force Encrypted Backup is set to True',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Password',
+        Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'High',
-        Control      = 'cis-intune-ios26-supl1:3.7.4',
+        Control      = 'cis-intune-ios-l1:Restrictions.33',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -18,16 +18,16 @@ function Test-JLIosGeneralDeviceConfigurationPasscodeMinimumLength {
     param(
         # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
         [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
-        [string] $Source = 'deviceConfiguration',
+        [string] $Source = 'settingsCatalog',
 
-        # compliance / deviceConfiguration only: the policy type, such as #microsoft.graph.windows10CompliancePolicy.
-        [string] $ODataType = '#microsoft.graph.iosGeneralDeviceConfiguration',
+        # settingsCatalog only: the platform the policy targets.
+        [string] $Platform = 'iOS',
 
-        # The property to check, dots for nested.
-        [string] $Property = 'passcodeMinimumLength',
+        # The settings catalog setting definition id to check.
+        [string] $SettingDefinitionId = 'com.apple.applicationaccess_forceencryptedbackup',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = '6',
+        [string[]] $Expected = 'com.apple.applicationaccess_forceencryptedbackup_true',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -41,9 +41,9 @@ function Test-JLIosGeneralDeviceConfigurationPasscodeMinimumLength {
 
     $Params = @{
         Source              = $Source
-        ODataType           = $ODataType
-        Property            = $Property
-        Operator            = 'ge'
+        Platform            = $Platform
+        SettingDefinitionId = $SettingDefinitionId
+        Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned
