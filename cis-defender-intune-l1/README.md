@@ -1,7 +1,7 @@
 # CIS Intune for Microsoft Defender Antivirus Benchmark
 
 A [Maester Pack](https://maester.dev/docs/packs) that checks your Intune policies against the Level 1 recommendations of
-the [CIS Intune for Microsoft Defender Antivirus Benchmark](https://www.cisecurity.org/benchmark/intune) v1.0.0. One test per setting; tests are numbered in the order they were added (MP.JL.CISDEFINT.L1.001), and each test's description names
+the [CIS Intune for Microsoft Defender Antivirus Benchmark v1.0.1](https://www.cisecurity.org/benchmark/intune) . One test per setting; tests are numbered in the order they were added (MP.JL.CISDEFINT.L1.001), and each test's description names
 its recommendation.
 
 The tests read policy configuration (a policy exists, is assigned and has the value), not whether devices applied it.

@@ -1,13 +1,13 @@
-function Test-JLComAppleApplicationaccessAllowinternetsharingmodification {
+function Test-JLComAppleApplicationaccessAllowdiagnosticsubmission {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.067',
-        Title        = 'Allow Internet Sharing Modification is set to False',
+        Title        = 'Allow Diagnostic Submission is set to False',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-macos26-l1:2.8.19',
+        Control      = 'cis-intune-macos-l1:Restrictions.20',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLComAppleApplicationaccessAllowinternetsharingmodification {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'com.apple.applicationaccess_allowinternetsharingmodification',
+        [string] $SettingDefinitionId = 'com.apple.applicationaccess_allowdiagnosticsubmission',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'com.apple.applicationaccess_allowinternetsharingmodification_false',
+        [string[]] $Expected = 'com.apple.applicationaccess_allowdiagnosticsubmission_false',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

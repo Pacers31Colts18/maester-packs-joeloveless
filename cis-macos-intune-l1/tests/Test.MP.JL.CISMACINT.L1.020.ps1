@@ -1,13 +1,13 @@
-function Test-JLPasscodeMaximumpasscodeageindays {
+function Test-JLPasscodeMaximumfailedattempts {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.020',
-        Title        = 'Maximum Passcode Age In Days is set to 365 or less, but not 0',
+        Title        = 'Maximum Number of Failed Attempts is set to 5',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Passcode',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-macos26-l1:2.9.1.1',
+        Control      = 'cis-intune-macos-l1:Passcode.7',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLPasscodeMaximumpasscodeageindays {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'passcode_maximumpasscodeageindays',
+        [string] $SettingDefinitionId = 'passcode_maximumfailedattempts',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = '^([1-9]|[1-9][0-9]|[12][0-9][0-9]|3[0-5][0-9]|36[0-5])$',
+        [string[]] $Expected = '5',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLPasscodeMaximumpasscodeageindays {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'match'
+        Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

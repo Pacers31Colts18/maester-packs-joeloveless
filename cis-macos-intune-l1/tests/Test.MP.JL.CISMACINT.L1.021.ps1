@@ -1,13 +1,13 @@
-function Test-JLPasscodeMinimumlength {
+function Test-JLPasscodeMaximumpasscodeageindays {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.021',
-        Title        = 'Minimum Passcode Length is at least 15',
+        Title        = 'Maximum Passcode Age In Days is set to 365',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Passcode',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-macos26-l1:2.9.1.12',
+        Control      = 'cis-intune-macos-l1:Passcode.8',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLPasscodeMinimumlength {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'passcode_minimumlength',
+        [string] $SettingDefinitionId = 'passcode_maximumpasscodeageindays',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = '15',
+        [string[]] $Expected = '365',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLPasscodeMinimumlength {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'ge'
+        Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation 2.14.1.1 (Level 1).
+CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation ExternalIntelligence.1 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **Declarative Device Management (DDM) > External Intelligence Settings > Allow Sign In** to **False**, and no other assigned policy sets it to something else.
 

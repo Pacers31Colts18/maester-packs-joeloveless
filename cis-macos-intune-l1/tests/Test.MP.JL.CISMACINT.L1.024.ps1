@@ -1,13 +1,13 @@
-function Test-JLPasscodeRequirepasscode {
+function Test-JLPasscodeRequirealphanumericpasscode {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.024',
-        Title        = 'Require Passcode on Device is set to True',
+        Title        = 'Require Alphanumeric Passcode is set to Enabled',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Passcode',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-macos26-l1:2.9.1.6',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-macos-l1:Passcode.11',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLPasscodeRequirepasscode {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'passcode_requirepasscode',
+        [string] $SettingDefinitionId = 'passcode_requirealphanumericpasscode',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'passcode_requirepasscode_true',
+        [string[]] $Expected = 'passcode_requirealphanumericpasscode_true',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

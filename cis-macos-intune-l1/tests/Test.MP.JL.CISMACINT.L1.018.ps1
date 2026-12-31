@@ -1,13 +1,13 @@
-function Test-JLPasscodeMaximumgraceperiodinminutes {
+function Test-JLPasscodeFailedattemptsresetinminutes {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.018',
-        Title        = 'Maximum Grace Period is set to 0',
+        Title        = 'Failed Attempts Reset In Minutes is set to 15',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Passcode',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-macos26-l1:2.9.1.2',
+        Control      = 'cis-intune-macos-l1:Passcode.5',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLPasscodeMaximumgraceperiodinminutes {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'passcode_maximumgraceperiodinminutes',
+        [string] $SettingDefinitionId = 'passcode_failedattemptsresetinminutes',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = '0',
+        [string[]] $Expected = '15',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

@@ -1,13 +1,13 @@
-function Test-JLPasscodeCustomregexRegex {
+function Test-JLPasscodeCustomregexDescriptionGenerickeyKeytobereplaced {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.016',
-        Title        = 'Regex is configured',
+        Title        = 'Description is set to default',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Passcode',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-macos26-l1:2.9.1.7',
+        Control      = 'cis-intune-macos-l1:Passcode.3',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLPasscodeCustomregexRegex {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'passcode_customregex_regex',
+        [string] $SettingDefinitionId = 'passcode_customregex_description_generickey_keytobereplaced',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected,
+        [string[]] $Expected = 'default',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLPasscodeCustomregexRegex {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'exists'
+        Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

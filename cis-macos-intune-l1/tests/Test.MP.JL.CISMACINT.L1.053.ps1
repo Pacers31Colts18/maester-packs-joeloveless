@@ -1,13 +1,13 @@
-function Test-JLComAppleApplicationaccessAllowcloudcalendar {
+function Test-JLComAppleApplicationaccessAllowautounlock {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.053',
-        Title        = 'Allow Cloud Calendar is set to False',
+        Title        = 'Allow Auto Unlock is set to False',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-macos26-l1:2.8.12',
+        Control      = 'cis-intune-macos-l1:Restrictions.6',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLComAppleApplicationaccessAllowcloudcalendar {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'com.apple.applicationaccess_allowcloudcalendar',
+        [string] $SettingDefinitionId = 'com.apple.applicationaccess_allowautounlock',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'com.apple.applicationaccess_allowcloudcalendar_false',
+        [string[]] $Expected = 'com.apple.applicationaccess_allowautounlock_false',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

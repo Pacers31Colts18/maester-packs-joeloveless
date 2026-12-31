@@ -1,13 +1,13 @@
-function Test-JLSoftwareupdateAllowstandarduserosupdates {
+function Test-JLDdmLatestsoftwareupdateEnforcelatestsoftwareupdateversion {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.027',
-        Title        = 'Allow Standard User OS Updates is set to Allowed',
+        Title        = 'Enforce Latest Software Update Version is set to True',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Software Update Settings',
+        Area         = 'Software Update Enforce Latest',
         ResourceType = 'Policy',
         Severity     = 'High',
-        Control      = 'cis-intune-macos26-l1:2.10.4',
+        Control      = 'cis-intune-macos-l1:SoftwareUpdateEnforceLatest.1',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLSoftwareupdateAllowstandarduserosupdates {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'softwareupdate_allowstandarduserosupdates',
+        [string] $SettingDefinitionId = 'ddm-latestsoftwareupdate_enforcelatestsoftwareupdateversion',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'softwareupdate_allowstandarduserosupdates_true',
+        [string[]] $Expected = 'ddm-latestsoftwareupdate_enforcelatestsoftwareupdateversion_0',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

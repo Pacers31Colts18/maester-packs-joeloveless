@@ -1,13 +1,13 @@
-function Test-JLComAppleApplicationaccessAllowairdrop {
+function Test-JLComAppleSecurityFirewallEnablefirewall {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.046',
-        Title        = 'Allow AirDrop is set to False',
+        Title        = 'Enable Firewall is set to True',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Restrictions',
+        Area         = 'Firewall',
         ResourceType = 'Policy',
-        Severity     = 'Medium',
-        Control      = 'cis-intune-macos26-l1:2.8.22',
+        Severity     = 'High',
+        Control      = 'cis-intune-macos-l1:Firewall.1',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLComAppleApplicationaccessAllowairdrop {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'com.apple.applicationaccess_allowairdrop',
+        [string] $SettingDefinitionId = 'com.apple.security.firewall_enablefirewall',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'com.apple.applicationaccess_allowairdrop_false',
+        [string[]] $Expected = 'com.apple.security.firewall_enablefirewall_true',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

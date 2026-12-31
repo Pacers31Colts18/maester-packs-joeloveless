@@ -1,13 +1,13 @@
-function Test-JLComAppleProfileremovalpasswordRemovalpassword {
+function Test-JLComAppleMcxComAppleEnergysaverPortableBatterypowerSystemSleepTimer {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.089',
-        Title        = 'Removal Password is configured',
+        Title        = 'System Sleep Timer is set to 15',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Profile Removal Password',
+        Area         = 'Energy Saver',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-macos26-l1:2.7.1',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-macos-l1:EnergySaver.7',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLComAppleProfileremovalpasswordRemovalpassword {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'com.apple.profileremovalpassword_removalpassword',
+        [string] $SettingDefinitionId = 'com.apple.mcx_com.apple.energysaver.portable.batterypower_system sleep timer',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected,
+        [string[]] $Expected = '15',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLComAppleProfileremovalpasswordRemovalpassword {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'exists'
+        Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

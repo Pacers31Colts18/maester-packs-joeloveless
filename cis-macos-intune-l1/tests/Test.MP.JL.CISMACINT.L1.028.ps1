@@ -1,13 +1,13 @@
-function Test-JLSoftwareupdateAutomaticactionsDownload {
+function Test-JLDdmLatestsoftwareupdateDelayindays {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.028',
-        Title        = 'Download is set to AlwaysOn',
+        Title        = 'Enforce Latest Software Update Version: Delay In Days is set to True: 0',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Software Update Settings',
+        Area         = 'Software Update Enforce Latest',
         ResourceType = 'Policy',
         Severity     = 'High',
-        Control      = 'cis-intune-macos26-l1:2.10.2.1',
+        Control      = 'cis-intune-macos-l1:SoftwareUpdateEnforceLatest.2',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,24 @@ function Test-JLSoftwareupdateAutomaticactionsDownload {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'softwareupdate_automaticactions_download',
+        [string] $SettingDefinitionId = 'ddm-latestsoftwareupdate_enforcelatestsoftwareupdateversion',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'softwareupdate_automaticactions_download_1',
+        [string[]] $Expected = 'ddm-latestsoftwareupdate_enforcelatestsoftwareupdateversion_0',
+
+        # Child settings that must be set in the same policy, each to the ChildExpected value in the same position.
+        [string[]] $ChildSettingDefinitionId = 'ddm-latestsoftwareupdate_delayindays',
+
+        # The value each child setting requires (the option id for a choice setting).
+        [string[]] $ChildExpected = '0',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -40,14 +46,16 @@ function Test-JLSoftwareupdateAutomaticactionsDownload {
     )
 
     $Params = @{
-        Source              = $Source
-        Platform            = $Platform
-        SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'eq'
-        Expected            = $Expected
-        PolicyNameFilter    = $PolicyNameFilter
-        IncludeUnassigned   = $IncludeUnassigned
-        AllowConflicts      = $AllowConflicts
+        Source                   = $Source
+        Platform                 = $Platform
+        SettingDefinitionId      = $SettingDefinitionId
+        Operator                 = 'eq'
+        Expected                 = $Expected
+        ChildSettingDefinitionId = $ChildSettingDefinitionId
+        ChildExpected            = $ChildExpected
+        PolicyNameFilter         = $PolicyNameFilter
+        IncludeUnassigned        = $IncludeUnassigned
+        AllowConflicts           = $AllowConflicts
     }
 
     Test-JlIntuneSetting @Params
