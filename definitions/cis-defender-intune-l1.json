@@ -1,0 +1,1002 @@
+{
+  "schemaVersion": 1,
+  "baseline": {
+    "id": "cis-defender-intune-l1",
+    "name": "CIS Intune for Microsoft Defender Antivirus Benchmark",
+    "version": "1.0.1",
+    "sourceUrl": null,
+    "license": null,
+    "retrieved": "2026-12-31"
+  },
+  "pack": "cis-defender-intune-l1",
+  "policies": [
+    "W11_D_CISL1-MicrosoftDefenderAntivirus_PROD - v1.0.1"
+  ],
+  "recommendations": [
+    {
+      "ref": "MAPS.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_admx_microsoftdefenderantivirus_spynet_localsettingoverridespynetreporting"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_admx_microsoftdefenderantivirus_spynet_localsettingoverridespynetreporting_0"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Configure local setting override for reporting to Microsoft MAPS",
+        "valueName": "Disabled",
+        "categoryPath": "Administrative Templates > Windows Components > Microsoft Defender Antivirus > MAPS",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-admx-microsoftdefenderantivirus#admx-microsoftdefenderantivirus-spynet-localsettingoverridespynetreporting"
+      }
+    },
+    {
+      "ref": "MAPS.2",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_admx_microsoftdefenderantivirus_disableblockatfirstseen"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_admx_microsoftdefenderantivirus_disableblockatfirstseen_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Configure the 'Block at First Sight' feature",
+        "valueName": "Enabled",
+        "categoryPath": "Administrative Templates > Windows Components > Microsoft Defender Antivirus > MAPS",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-admx-microsoftdefenderantivirus#admx-microsoftdefenderantivirus-disableblockatfirstseen"
+      }
+    },
+    {
+      "ref": "RealTimeProtection.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_admx_microsoftdefenderantivirus_realtimeprotection_disablescanonrealtimeenable"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_admx_microsoftdefenderantivirus_realtimeprotection_disablescanonrealtimeenable_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Turn on process scanning whenever real-time protection is enabled",
+        "valueName": "Enabled",
+        "categoryPath": "Administrative Templates > Windows Components > Microsoft Defender Antivirus > Real-time Protection",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-admx-microsoftdefenderantivirus#admx-microsoftdefenderantivirus-realtimeprotection-disablescanonrealtimeenable"
+      }
+    },
+    {
+      "ref": "MicrosoftDefenderAntivirus.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_admx_microsoftdefenderantivirus_disableroutinelytakingaction"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_admx_microsoftdefenderantivirus_disableroutinelytakingaction_0"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Turn off routine remediation",
+        "valueName": "Disabled",
+        "categoryPath": "Administrative Templates > Windows Components > Microsoft Defender Antivirus",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-admx-microsoftdefenderantivirus#admx-microsoftdefenderantivirus-disableroutinelytakingaction"
+      }
+    },
+    {
+      "ref": "Defender.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_allowarchivescanning"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_allowarchivescanning_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Allow Archive Scanning",
+        "valueName": "Allowed. Scans the archive files.",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.2",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_allowbehaviormonitoring"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_allowbehaviormonitoring_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Allow Behavior Monitoring",
+        "valueName": "Allowed. Turns on real-time behavior monitoring.",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.3",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_allowcloudprotection"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_allowcloudprotection_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Allow Cloud Protection",
+        "valueName": "Allowed. Turns on Cloud Protection.",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.4",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_allowemailscanning"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_allowemailscanning_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Allow Email Scanning",
+        "valueName": "Allowed. Turns on email scanning.",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.5",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_allowfullscanremovabledrivescanning"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_allowfullscanremovabledrivescanning_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Allow Full Scan Removable Drive Scanning",
+        "valueName": "Allowed. Scans removable drives.",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.6",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_allowonaccessprotection"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_allowonaccessprotection_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Allow On Access Protection",
+        "valueName": "Allowed.",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.7",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Allow Realtime Monitoring",
+        "valueName": "Allowed. Turns on and runs the real-time monitoring service.",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.8",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_allowioavprotection"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_allowioavprotection_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Allow scanning of all downloaded files and attachments",
+        "valueName": "Allowed.",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.9",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_allowscriptscanning"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_allowscriptscanning_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Allow Script Scanning",
+        "valueName": "Allowed.",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.10",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockabuseofexploitedvulnerablesigneddrivers"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockabuseofexploitedvulnerablesigneddrivers_block"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block abuse of exploited vulnerable signed drivers (Device)",
+        "valueName": "Block",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.11",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockadobereaderfromcreatingchildprocesses"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockadobereaderfromcreatingchildprocesses_block"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block Adobe Reader from creating child processes",
+        "valueName": "Block",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.12",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockallofficeapplicationsfromcreatingchildprocesses"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockallofficeapplicationsfromcreatingchildprocesses_audit"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block all Office applications from creating child processes",
+        "valueName": "Audit",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.13",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockcredentialstealingfromwindowslocalsecurityauthoritysubsystem"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockcredentialstealingfromwindowslocalsecurityauthoritysubsystem_block"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block credential stealing from the Windows local security authority subsystem",
+        "valueName": "Block",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.14",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockexecutablecontentfromemailclientandwebmail"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockexecutablecontentfromemailclientandwebmail_block"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block executable content from email client and webmail",
+        "valueName": "Block",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.15",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockexecutablefilesrunningunlesstheymeetprevalenceagetrustedlistcriterion"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockexecutablefilesrunningunlesstheymeetprevalenceagetrustedlistcriterion_audit"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block executable files from running unless they meet a prevalence, age, or trusted list criterion",
+        "valueName": "Audit",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.16",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockexecutionofpotentiallyobfuscatedscripts"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockexecutionofpotentiallyobfuscatedscripts_audit"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block execution of potentially obfuscated scripts",
+        "valueName": "Audit",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.17",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockjavascriptorvbscriptfromlaunchingdownloadedexecutablecontent"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockjavascriptorvbscriptfromlaunchingdownloadedexecutablecontent_block"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block JavaScript or VBScript from launching downloaded executable content",
+        "valueName": "Block",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.18",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockofficeapplicationsfromcreatingexecutablecontent"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockofficeapplicationsfromcreatingexecutablecontent_block"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block Office applications from creating executable content",
+        "valueName": "Block",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.19",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockofficeapplicationsfrominjectingcodeintootherprocesses"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockofficeapplicationsfrominjectingcodeintootherprocesses_block"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block Office applications from injecting code into other processes",
+        "valueName": "Block",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.20",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockofficecommunicationappfromcreatingchildprocesses"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockofficecommunicationappfromcreatingchildprocesses_audit"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block Office communication application from creating child processes",
+        "valueName": "Audit",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.21",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockpersistencethroughwmieventsubscription"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockpersistencethroughwmieventsubscription_block"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block persistence through WMI event subscription",
+        "valueName": "Block",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.22",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockprocesscreationsfrompsexecandwmicommands"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockprocesscreationsfrompsexecandwmicommands_audit"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block process creations originating from PSExec and WMI commands",
+        "valueName": "Audit",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.23",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockrebootingmachineinsafemode"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockrebootingmachineinsafemode_block"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block rebooting machine in Safe Mode",
+        "valueName": "Block",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.24",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockuntrustedunsignedprocessesthatrunfromusb"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockuntrustedunsignedprocessesthatrunfromusb_block"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block untrusted and unsigned processes that run from USB",
+        "valueName": "Block",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.25",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockwin32apicallsfromofficemacros"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockwin32apicallsfromofficemacros_block"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Block Win32 API calls from Office macros",
+        "valueName": "Block",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.26",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_useadvancedprotectionagainstransomware"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_attacksurfacereductionrules_useadvancedprotectionagainstransomware_audit"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Use advanced protection against ransomware",
+        "valueName": "Audit",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/attack-surface-reduction"
+      }
+    },
+    {
+      "ref": "Defender.27",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_checkforsignaturesbeforerunningscan"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_checkforsignaturesbeforerunningscan_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Check For Signatures Before Running Scan",
+        "valueName": "Enabled",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.28",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_cloudblocklevel"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_cloudblocklevel_2"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Cloud Block Level",
+        "valueName": "High",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.29",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_cloudextendedtimeout"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Cloud Extended Timeout",
+        "valueName": "1",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.30",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_defender_configuration_daysuntilaggressivecatchupquickscan"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "7"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Days Until Aggressive Catchup Quick Scan",
+        "valueName": "7",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+      }
+    },
+    {
+      "ref": "Defender.31",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_defender_configuration_reporting_enabledynamicsignaturedroppedeventreporting"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_defender_configuration_reporting_enabledynamicsignaturedroppedeventreporting_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Enable Dynamic Signature Dropped Event Reporting",
+        "valueName": "Dynamic Security intelligence update events will be reported.",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+      }
+    },
+    {
+      "ref": "Defender.32",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_defender_configuration_enablefilehashcomputation"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_defender_configuration_enablefilehashcomputation_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Enable File Hash Computation",
+        "valueName": "Enable",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+      }
+    },
+    {
+      "ref": "Defender.33",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_enablenetworkprotection"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_enablenetworkprotection_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Enable Network Protection",
+        "valueName": "Enabled (block mode)",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.34",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_defender_configuration_hideexclusionsfromlocalusers"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_defender_configuration_hideexclusionsfromlocalusers_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Hide Exclusions From Local Users",
+        "valueName": "If you enable this setting, local users will no longer be able to see the exclusion list in Windows Security App or via PowerShell.",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+      }
+    },
+    {
+      "ref": "Defender.35",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_defender_configuration_oobeenablertpandsigupdate"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_defender_configuration_oobeenablertpandsigupdate_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Oobe Enable Rtp And Sig Update",
+        "valueName": "If you enable this setting, real-time protection and Security Intelligence Updates are enabled during OOBE.",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+      }
+    },
+    {
+      "ref": "Defender.36",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_puaprotection"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_puaprotection_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "PUA Protection",
+        "valueName": "PUA Protection on. Detected items are blocked. They will show in history along with other threats.",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.37",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_defender_configuration_quickscanincludeexclusions"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_defender_configuration_quickscanincludeexclusions_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Quick Scan Include Exclusions",
+        "valueName": "If you set this setting to 1, all files and directories that are excluded from real-time protection using contextual exclusions are scanned during a quick scan.",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+      }
+    },
+    {
+      "ref": "Defender.38",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_realtimescandirection"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_realtimescandirection_0"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Real Time Scan Direction",
+        "valueName": "Monitor all files (bi-directional).",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#realtimescandirection"
+      }
+    },
+    {
+      "ref": "Defender.39",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_defender_configuration_behavioralnetworkblocks_remoteencryptionprotection_remoteencryptionprotectionconfiguredstate"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_defender_configuration_behavioralnetworkblocks_remoteencryptionprotection_remoteencryptionprotectionconfiguredstate_2"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Remote Encryption Protection Configured State",
+        "valueName": "Audit: Generate EDR detections without blocking",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+      }
+    },
+    {
+      "ref": "Defender.40",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_scanparameter"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_scanparameter_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Scan Parameter",
+        "valueName": "Quick scan",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.41",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_schedulequickscantime"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "120"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Schedule Quick Scan Time",
+        "valueName": "120",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#schedulequickscantime"
+      }
+    },
+    {
+      "ref": "Defender.42",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_schedulescanday"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_schedulescanday_0"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Schedule Scan Day",
+        "valueName": "Every day",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#schedulescanday"
+      }
+    },
+    {
+      "ref": "Defender.43",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_schedulescantime"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "120"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Schedule Scan Time",
+        "valueName": "120",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#schedulescantime"
+      }
+    },
+    {
+      "ref": "Defender.44",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_signatureupdateinterval"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "4"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Signature Update Interval",
+        "valueName": "4",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#signatureupdateinterval"
+      }
+    },
+    {
+      "ref": "Defender.45",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_submitsamplesconsent"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_submitsamplesconsent_1"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Submit Samples Consent",
+        "valueName": "Send safe samples automatically.",
+        "categoryPath": "Defender",
+        "platform": "windows10",
+        "cspUrl": "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+      }
+    },
+    {
+      "ref": "Defender.46",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats_quarantine"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Remediation action for High severity threats",
+        "valueName": "Quarantine. Moves files to quarantine.",
+        "categoryPath": "Defender",
+        "platform": "windows10"
+      }
+    },
+    {
+      "ref": "Defender.47",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_quarantine"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Remediation action for Moderate severity threats",
+        "valueName": "Quarantine. Moves files to quarantine.",
+        "categoryPath": "Defender",
+        "platform": "windows10"
+      }
+    },
+    {
+      "ref": "Defender.48",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_quarantine"
+      },
+      "test": {
+        "severity": "Medium",
+        "name": "Remediation action for Severe threats",
+        "valueName": "Quarantine. Moves files to quarantine.",
+        "categoryPath": "Defender",
+        "platform": "windows10"
+      }
+    }
+  ]
+}

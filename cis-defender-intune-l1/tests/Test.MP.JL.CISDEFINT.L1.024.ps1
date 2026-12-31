@@ -1,13 +1,13 @@
 function Test-JLDefenderAttacksurfacereductionrulesBlockofficecommunicationappfromcreatingchildprocesses {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.024',
-        Title        = 'ASR: Block Office communication application from creating child processes is set to Audit or Block',
+        Title        = 'Block Office communication application from creating child processes is set to Audit',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-defint-l1:2.20',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-defint-l1:Defender.20',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -27,7 +27,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockofficecommunicationappfr
         [string] $SettingDefinitionId = 'device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockofficecommunicationappfromcreatingchildprocesses',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = ('device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockofficecommunicationappfromcreatingchildprocesses_audit', 'device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockofficecommunicationappfromcreatingchildprocesses_block'),
+        [string[]] $Expected = 'device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockofficecommunicationappfromcreatingchildprocesses_audit',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockofficecommunicationappfr
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'in'
+        Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

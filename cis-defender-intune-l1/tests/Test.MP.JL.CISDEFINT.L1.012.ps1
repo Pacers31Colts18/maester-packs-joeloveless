@@ -1,13 +1,13 @@
 function Test-JLDefenderAllowioavprotection {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.012',
-        Title        = 'Allow scanning of all downloaded files and attachments is set to Allowed',
+        Title        = 'Allow scanning of all downloaded files and attachments is set to Allowed.',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.8',
+        Control      = 'cis-intune-defint-l1:Defender.8',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

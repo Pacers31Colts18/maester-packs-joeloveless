@@ -1,13 +1,13 @@
 function Test-JLDefenderAttacksurfacereductionrulesBlockofficeapplicationsfromcreatingexecutablecontent {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.022',
-        Title        = 'ASR: Block Office applications from creating executable content is set to Block',
+        Title        = 'Block Office applications from creating executable content is set to Block',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-defint-l1:2.18',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-defint-l1:Defender.18',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

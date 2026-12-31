@@ -7,7 +7,7 @@ function Test-JLDefenderEnablenetworkprotection {
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.34',
+        Control      = 'cis-intune-defint-l1:Defender.33',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

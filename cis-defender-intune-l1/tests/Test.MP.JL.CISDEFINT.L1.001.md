@@ -1,6 +1,6 @@
 #### Description
 
-CIS Intune for Microsoft Defender Antivirus Benchmark, recommendation 1.3.1 (Level 1).
+CIS Intune for Microsoft Defender Antivirus Benchmark, recommendation MAPS.1 (Level 1).
 
 The test passes when an assigned settings catalog policy for Windows sets **Administrative Templates > Windows Components > Microsoft Defender Antivirus > MAPS > Configure local setting override for reporting to Microsoft MAPS** to **Disabled**, and no other assigned policy sets it to something else.
 

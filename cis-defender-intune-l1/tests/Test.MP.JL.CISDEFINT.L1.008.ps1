@@ -1,13 +1,13 @@
 function Test-JLDefenderAllowemailscanning {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.008',
-        Title        = 'Allow Email Scanning is set to Allowed',
+        Title        = 'Allow Email Scanning is set to Allowed. Turns on email scanning.',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.4',
+        Control      = 'cis-intune-defint-l1:Defender.4',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

@@ -1,13 +1,13 @@
 function Test-JLDefenderAllowfullscanremovabledrivescanning {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.009',
-        Title        = 'Allow Full Scan Removable Drive Scanning is set to Allowed',
+        Title        = 'Allow Full Scan Removable Drive Scanning is set to Allowed. Scans removable drives.',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.5',
+        Control      = 'cis-intune-defint-l1:Defender.5',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

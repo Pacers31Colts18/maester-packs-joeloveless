@@ -1,13 +1,13 @@
 function Test-JLDefenderAllowscriptscanning {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.013',
-        Title        = 'Allow Script Scanning is set to Allowed',
+        Title        = 'Allow Script Scanning is set to Allowed.',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.9',
+        Control      = 'cis-intune-defint-l1:Defender.9',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

@@ -7,7 +7,7 @@ function Test-JLAdmxMicrosoftdefenderantivirusDisableblockatfirstseen {
         Area         = 'MAPS',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:1.3.2',
+        Control      = 'cis-intune-defint-l1:MAPS.2',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

@@ -1,13 +1,13 @@
 function Test-JLDefenderConfigurationOobeenablertpandsigupdate {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.039',
-        Title        = 'Oobe Enable Rtp And Sig Update is set to Enabled',
+        Title        = 'Oobe Enable Rtp And Sig Update is set to If you enable this setting, real-time protection and Security Intelligence Updates are enabled during OOBE.',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.36',
+        Control      = 'cis-intune-defint-l1:Defender.35',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

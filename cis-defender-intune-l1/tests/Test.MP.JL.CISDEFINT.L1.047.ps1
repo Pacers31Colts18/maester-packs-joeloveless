@@ -1,13 +1,13 @@
-function Test-JLDefenderSchedulescanday {
+function Test-JLDefenderSchedulescantime {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.047',
-        Title        = 'Schedule Scan Day is not set to No scheduled scan',
+        Title        = 'Schedule Scan Time is set to 120',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.45',
+        Control      = 'cis-intune-defint-l1:Defender.43',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -24,10 +24,10 @@ function Test-JLDefenderSchedulescanday {
         [string] $Platform = 'windows10',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'device_vendor_msft_policy_config_defender_schedulescanday',
+        [string] $SettingDefinitionId = 'device_vendor_msft_policy_config_defender_schedulescantime',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'device_vendor_msft_policy_config_defender_schedulescanday_8',
+        [string[]] $Expected = '120',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLDefenderSchedulescanday {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'ne'
+        Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

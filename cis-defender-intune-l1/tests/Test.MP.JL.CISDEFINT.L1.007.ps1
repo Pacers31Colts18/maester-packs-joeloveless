@@ -1,13 +1,13 @@
 function Test-JLDefenderAllowcloudprotection {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.007',
-        Title        = 'Allow Cloud Protection is set to Allowed',
+        Title        = 'Allow Cloud Protection is set to Allowed. Turns on Cloud Protection.',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.3',
+        Control      = 'cis-intune-defint-l1:Defender.3',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

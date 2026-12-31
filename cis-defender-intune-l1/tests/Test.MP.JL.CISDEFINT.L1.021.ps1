@@ -1,13 +1,13 @@
 function Test-JLDefenderAttacksurfacereductionrulesBlockjavascriptorvbscriptfromlaunchingdownloadedexecutablecontent {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.021',
-        Title        = 'ASR: Block JavaScript or VBScript from launching downloaded executable content is set to Block',
+        Title        = 'Block JavaScript or VBScript from launching downloaded executable content is set to Block',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-defint-l1:2.17',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-defint-l1:Defender.17',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

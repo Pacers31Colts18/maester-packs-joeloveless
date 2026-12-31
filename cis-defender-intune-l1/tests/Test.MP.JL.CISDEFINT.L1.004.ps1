@@ -7,7 +7,7 @@ function Test-JLAdmxMicrosoftdefenderantivirusDisableroutinelytakingaction {
         Area         = 'Microsoft Defender Antivirus',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:1.14',
+        Control      = 'cis-intune-defint-l1:MicrosoftDefenderAntivirus.1',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

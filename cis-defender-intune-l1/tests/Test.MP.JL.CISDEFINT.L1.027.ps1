@@ -1,13 +1,13 @@
 function Test-JLDefenderAttacksurfacereductionrulesBlockrebootingmachineinsafemode {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.027',
-        Title        = 'ASR: Block rebooting machine in Safe Mode is set to Block',
+        Title        = 'Block rebooting machine in Safe Mode is set to Block',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-defint-l1:2.23',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-defint-l1:Defender.23',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

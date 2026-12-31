@@ -1,13 +1,13 @@
 function Test-JLDefenderAttacksurfacereductionrulesBlockofficeapplicationsfrominjectingcodeintootherprocesses {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.023',
-        Title        = 'ASR: Block Office applications from injecting code into other processes is set to Block',
+        Title        = 'Block Office applications from injecting code into other processes is set to Block',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-defint-l1:2.19',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-defint-l1:Defender.19',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

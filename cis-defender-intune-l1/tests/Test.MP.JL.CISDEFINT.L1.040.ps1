@@ -1,13 +1,13 @@
 function Test-JLDefenderPuaprotection {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.040',
-        Title        = 'PUA Protection is set to PUA Protection on',
+        Title        = 'PUA Protection is set to PUA Protection on. Detected items are blocked. They will show in history along with other threats.',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.37',
+        Control      = 'cis-intune-defint-l1:Defender.36',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

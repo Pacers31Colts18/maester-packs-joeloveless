@@ -1,6 +1,6 @@
 #### Description
 
-CIS Intune for Microsoft Defender Antivirus Benchmark, recommendation 2.34 (Level 1).
+CIS Intune for Microsoft Defender Antivirus Benchmark, recommendation Defender.33 (Level 1).
 
 The test passes when an assigned settings catalog policy for Windows sets **Defender > Enable Network Protection** to **Enabled (block mode)**, and no other assigned policy sets it to something else.
 

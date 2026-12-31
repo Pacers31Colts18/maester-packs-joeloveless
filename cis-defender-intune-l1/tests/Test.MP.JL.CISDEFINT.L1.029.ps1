@@ -1,13 +1,13 @@
 function Test-JLDefenderAttacksurfacereductionrulesBlockwin32apicallsfromofficemacros {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.029',
-        Title        = 'ASR: Block Win32 API calls from Office macros is set to Block',
+        Title        = 'Block Win32 API calls from Office macros is set to Block',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-defint-l1:2.25',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-defint-l1:Defender.25',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

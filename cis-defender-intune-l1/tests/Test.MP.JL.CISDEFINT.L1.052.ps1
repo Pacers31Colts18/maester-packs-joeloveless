@@ -1,13 +1,13 @@
 function Test-JLDefenderThreatseveritydefaultactionSeverethreats {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.052',
-        Title        = 'Remediation action for Severe threats is set to Quarantine or Remove',
+        Title        = 'Remediation action for Severe threats is set to Quarantine. Moves files to quarantine.',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.50',
+        Control      = 'cis-intune-defint-l1:Defender.48',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -27,7 +27,7 @@ function Test-JLDefenderThreatseveritydefaultactionSeverethreats {
         [string] $SettingDefinitionId = 'device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = ('device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_quarantine', 'device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_remove'),
+        [string[]] $Expected = 'device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_quarantine',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLDefenderThreatseveritydefaultactionSeverethreats {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'in'
+        Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

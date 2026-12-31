@@ -1,13 +1,13 @@
 function Test-JLDefenderAllowarchivescanning {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.005',
-        Title        = 'Allow Archive Scanning is set to Allowed',
+        Title        = 'Allow Archive Scanning is set to Allowed. Scans the archive files.',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.1',
+        Control      = 'cis-intune-defint-l1:Defender.1',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

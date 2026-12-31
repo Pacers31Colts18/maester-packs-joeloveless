@@ -1,6 +1,6 @@
 #### Description
 
-CIS Intune for Microsoft Defender Antivirus Benchmark, recommendation 2.33 (Level 1).
+CIS Intune for Microsoft Defender Antivirus Benchmark, recommendation Defender.32 (Level 1).
 
 The test passes when an assigned settings catalog policy for Windows sets **Defender > Enable File Hash Computation** to **Enable**, and no other assigned policy sets it to something else.
 

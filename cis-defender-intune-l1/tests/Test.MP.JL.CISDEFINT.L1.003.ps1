@@ -7,7 +7,7 @@ function Test-JLAdmxMicrosoftdefenderantivirusRealtimeprotectionDisablescanonrea
         Area         = 'Real-time Protection',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:1.8.1',
+        Control      = 'cis-intune-defint-l1:RealTimeProtection.1',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
