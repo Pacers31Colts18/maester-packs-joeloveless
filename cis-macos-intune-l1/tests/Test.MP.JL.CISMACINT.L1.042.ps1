@@ -1,13 +1,13 @@
-function Test-JLComAppleSecurityFirewallEnablefirewall {
+function Test-JLComAppleMcxFilevault2Userentersmissinginfo {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.042',
-        Title        = 'Enable Firewall is set to True',
+        Title        = 'User Enters Missing Info is set to True',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Firewall',
+        Area         = 'FileVault',
         ResourceType = 'Policy',
         Severity     = 'High',
-        Control      = 'cis-intune-macos26-l1:2.6.2.2',
+        Control      = 'cis-intune-macos-l1:FileVault.6',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLComAppleSecurityFirewallEnablefirewall {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'com.apple.security.firewall_enablefirewall',
+        [string] $SettingDefinitionId = 'com.apple.mcx.filevault2_userentersmissinginfo',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'com.apple.security.firewall_enablefirewall_true',
+        [string[]] $Expected = 'com.apple.mcx.filevault2_userentersmissinginfo_true',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

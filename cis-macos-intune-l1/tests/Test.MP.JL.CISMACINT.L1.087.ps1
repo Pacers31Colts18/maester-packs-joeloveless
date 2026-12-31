@@ -1,13 +1,13 @@
-function Test-JLComAppleSystempolicyControlEnablexprotectmalwareupload {
+function Test-JLComAppleMcxDestroyfvkeyonstandby {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.087',
-        Title        = 'Enable XProtect Malware Upload is set to Disabled',
+        Title        = 'Destroy FV Key On Standby is set to True',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'System Policy Control',
+        Area         = 'Energy Saver',
         ResourceType = 'Policy',
-        Severity     = 'Medium',
-        Control      = 'cis-intune-macos26-l1:2.12.1.1',
+        Severity     = 'High',
+        Control      = 'cis-intune-macos-l1:EnergySaver.5',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLComAppleSystempolicyControlEnablexprotectmalwareupload {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'com.apple.systempolicy.control_enablexprotectmalwareupload',
+        [string] $SettingDefinitionId = 'com.apple.mcx_destroyfvkeyonstandby',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'com.apple.systempolicy.control_enablexprotectmalwareupload_false',
+        [string[]] $Expected = 'com.apple.mcx_destroyfvkeyonstandby_true',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

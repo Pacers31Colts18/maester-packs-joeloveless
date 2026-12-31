@@ -1,13 +1,13 @@
-function Test-JLComAppleApplicationaccessAllowbluetoothsharingmodification {
+function Test-JLComAppleApplicationaccessAllowairdrop {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.050',
-        Title        = 'Allow Bluetooth Sharing Modification is set to False',
+        Title        = 'Allow AirDrop is set to False',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-macos26-l1:2.8.1',
+        Control      = 'cis-intune-macos-l1:Restrictions.3',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLComAppleApplicationaccessAllowbluetoothsharingmodification {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'com.apple.applicationaccess_allowbluetoothsharingmodification',
+        [string] $SettingDefinitionId = 'com.apple.applicationaccess_allowairdrop',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'com.apple.applicationaccess_allowbluetoothsharingmodification_false',
+        [string[]] $Expected = 'com.apple.applicationaccess_allowairdrop_false',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

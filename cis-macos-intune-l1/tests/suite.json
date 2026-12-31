@@ -1,6 +1,6 @@
 {
   "Id": "JL.CISMACINT.L1",
-  "Name": "CIS Apple MacOS 26 Tahoe Intune Benchmark",
+  "Name": "CIS Apple MacOS 27 Golden Gate Intune Benchmark (Level 1)",
   "Source": "Custom",
   "Tags": [
     "CIS-Intune",
@@ -10,7 +10,7 @@
   "RequiresMaester": "3.0",
   "Frameworks": [
     {
-      "Key": "cis-intune-macos26-l1"
+      "Key": "cis-intune-macos-l1"
     }
   ]
 }

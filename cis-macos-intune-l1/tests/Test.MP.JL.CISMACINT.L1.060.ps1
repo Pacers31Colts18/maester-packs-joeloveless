@@ -1,13 +1,13 @@
-function Test-JLComAppleApplicationaccessAllowcloudphotolibrary {
+function Test-JLComAppleApplicationaccessAllowcloudfreeform {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.060',
-        Title        = 'Allow Cloud Photo Library is set to False',
+        Title        = 'Allow Cloud Freeform is set to False',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-macos26-l1:2.8.7',
+        Control      = 'cis-intune-macos-l1:Restrictions.13',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLComAppleApplicationaccessAllowcloudphotolibrary {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'com.apple.applicationaccess_allowcloudphotolibrary',
+        [string] $SettingDefinitionId = 'com.apple.applicationaccess_allowcloudfreeform',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'com.apple.applicationaccess_allowcloudphotolibrary_false',
+        [string[]] $Expected = 'com.apple.applicationaccess_allowcloudfreeform_false',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

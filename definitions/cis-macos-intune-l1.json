@@ -1,0 +1,1895 @@
+{
+  "schemaVersion": 1,
+  "baseline": {
+    "id": "cis-macos-intune-l1",
+    "name": "CIS Apple MacOS 26 Tahoe Intune Benchark",
+    "version": "1.0.0",
+    "sourceUrl": null,
+    "license": null,
+    "retrieved": "2026-12-31"
+  },
+  "pack": "cis-macos-intune-l1",
+  "policies": [
+    "MAC27_D_CISL1_*"
+  ],
+  "recommendations": [
+    {
+      "ref": "Accounts.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx_disableguestaccount"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.mcx_disableguestaccount_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Disable Guest Account",
+        "valueName": "True",
+        "categoryPath": "Accounts > Accounts",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "ExternalIntelligence.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "externalintelligencesettings_allowsignin"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "externalintelligencesettings_allowsignin_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Sign In",
+        "valueName": "False",
+        "categoryPath": "Declarative Device Management (DDM) > External Intelligence Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "ExternalIntelligence.2",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "externalintelligencesettings_enabled"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "externalintelligencesettings_enabled_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Enabled",
+        "valueName": "False",
+        "categoryPath": "Declarative Device Management (DDM) > External Intelligence Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Intelligence.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "intelligencesettings_allowappleintelligencereport"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "intelligencesettings_allowappleintelligencereport_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Apple Intelligence Report",
+        "valueName": "False",
+        "categoryPath": "Declarative Device Management (DDM) > Intelligence Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Intelligence.2",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "intelligencesettings_allowgenmoji"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "intelligencesettings_allowgenmoji_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Genmoji",
+        "valueName": "False",
+        "categoryPath": "Declarative Device Management (DDM) > Intelligence Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Intelligence.3",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "intelligencesettings_allowimageplayground"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "intelligencesettings_allowimageplayground_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Image Playground",
+        "valueName": "False",
+        "categoryPath": "Declarative Device Management (DDM) > Intelligence Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Intelligence.4",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "intelligencesettings_allowwritingtools"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "intelligencesettings_allowwritingtools_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Writing Tools",
+        "valueName": "False",
+        "categoryPath": "Declarative Device Management (DDM) > Intelligence Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Intelligence.5",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "intelligencesettings_apps_mail_allowsmartreplies"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "intelligencesettings_apps_mail_allowsmartreplies_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Smart Replies",
+        "valueName": "False",
+        "categoryPath": "Declarative Device Management (DDM) > Intelligence Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Intelligence.6",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "intelligencesettings_apps_mail_allowsummary"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "intelligencesettings_apps_mail_allowsummary_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Summary",
+        "valueName": "False",
+        "categoryPath": "Declarative Device Management (DDM) > Intelligence Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Intelligence.7",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "intelligencesettings_apps_notes_allowtranscription"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "intelligencesettings_apps_notes_allowtranscription_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Transcription",
+        "valueName": "False",
+        "categoryPath": "Declarative Device Management (DDM) > Intelligence Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Intelligence.8",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "intelligencesettings_apps_notes_allowtranscriptionsummary"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "intelligencesettings_apps_notes_allowtranscriptionsummary_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Transcription Summary",
+        "valueName": "False",
+        "categoryPath": "Declarative Device Management (DDM) > Intelligence Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Intelligence.9",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "intelligencesettings_apps_safari_allowsummary"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "intelligencesettings_apps_safari_allowsummary_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Summary",
+        "valueName": "False",
+        "categoryPath": "Declarative Device Management (DDM) > Intelligence Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Intelligence.10",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "intelligencesettings_forceondeviceonlydictation"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "intelligencesettings_forceondeviceonlydictation_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Force On Device Only Dictation",
+        "valueName": "True",
+        "categoryPath": "Declarative Device Management (DDM) > Intelligence Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Passcode.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_maximuminactivityinminutes"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "15"
+      },
+      "test": {
+        "severity": null,
+        "name": "Automatic Device Lock",
+        "valueName": "15",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Passcode.2",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_customregex_description_generickey"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "Not contain \"CIS\" or other work related terms."
+      },
+      "test": {
+        "severity": null,
+        "name": "ANY",
+        "valueName": "Not contain \"CIS\" or other work related terms.",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Passcode.3",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_customregex_description_generickey_keytobereplaced"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "default"
+      },
+      "test": {
+        "severity": null,
+        "name": "Description",
+        "valueName": "default",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Passcode.4",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_customregex_regex"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "(?i)^(?!.*(password|cis|example)).*"
+      },
+      "test": {
+        "severity": null,
+        "name": "Regex",
+        "valueName": "(?i)^(?!.*(password|cis|example)).*",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Passcode.5",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_failedattemptsresetinminutes"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "15"
+      },
+      "test": {
+        "severity": null,
+        "name": "Failed Attempts Reset In Minutes",
+        "valueName": "15",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Passcode.6",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_maximumgraceperiodinminutes"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "0"
+      },
+      "test": {
+        "severity": null,
+        "name": "Maximum Grace Period",
+        "valueName": "0",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Passcode.7",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_maximumfailedattempts"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "5"
+      },
+      "test": {
+        "severity": null,
+        "name": "Maximum Number of Failed Attempts",
+        "valueName": "5",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Passcode.8",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_maximumpasscodeageindays"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "365"
+      },
+      "test": {
+        "severity": null,
+        "name": "Maximum Passcode Age In Days",
+        "valueName": "365",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Passcode.9",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_minimumlength"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "15"
+      },
+      "test": {
+        "severity": null,
+        "name": "Minimum Passcode Length",
+        "valueName": "15",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Passcode.10",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_passcodereuselimit"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "24"
+      },
+      "test": {
+        "severity": null,
+        "name": "Passcode Reuse Limit",
+        "valueName": "24",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Passcode.11",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_requirealphanumericpasscode"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "passcode_requirealphanumericpasscode_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Require Alphanumeric Passcode",
+        "valueName": "Enabled",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Passcode.12",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_requirepasscode"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "passcode_requirepasscode_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Require Passcode on Device",
+        "valueName": "True",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Siri.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "sirisettings_enabled"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "sirisettings_enabled_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Enabled",
+        "valueName": "False",
+        "categoryPath": "Declarative Device Management (DDM) > Siri Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "SoftwareUpdateEnforceLatest.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "ddm-latestsoftwareupdate_enforcelatestsoftwareupdateversion"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "ddm-latestsoftwareupdate_enforcelatestsoftwareupdateversion_0"
+      },
+      "test": {
+        "severity": null,
+        "name": "Enforce Latest Software Update Version",
+        "valueName": "True",
+        "categoryPath": "Declarative Device Management (DDM) > Software Update Enforce Latest",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "SoftwareUpdateEnforceLatest.2",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "ddm-latestsoftwareupdate_enforcelatestsoftwareupdateversion"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "ddm-latestsoftwareupdate_enforcelatestsoftwareupdateversion_0"
+      },
+      "children": [
+        {
+          "id": "ddm-latestsoftwareupdate_delayindays",
+          "rule": {
+            "op": "equals",
+            "value": "0"
+          },
+          "name": "Delay In Days",
+          "valueName": "0"
+        }
+      ],
+      "test": {
+        "severity": null,
+        "name": "Enforce Latest Software Update Version",
+        "valueName": "True",
+        "categoryPath": "Declarative Device Management (DDM) > Software Update Enforce Latest",
+        "platform": "macOS",
+        "namedByChild": true
+      }
+    },
+    {
+      "ref": "SoftwareUpdateEnforceLatest.3",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "ddm-latestsoftwareupdate_enforcelatestsoftwareupdateversion"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "ddm-latestsoftwareupdate_enforcelatestsoftwareupdateversion_0"
+      },
+      "children": [
+        {
+          "id": "ddm-latestsoftwareupdate_installtime",
+          "rule": {
+            "op": "equals",
+            "value": "02:00"
+          },
+          "name": "Install Time",
+          "valueName": "02:00"
+        }
+      ],
+      "test": {
+        "severity": null,
+        "name": "Enforce Latest Software Update Version",
+        "valueName": "True",
+        "categoryPath": "Declarative Device Management (DDM) > Software Update Enforce Latest",
+        "platform": "macOS",
+        "namedByChild": true
+      }
+    },
+    {
+      "ref": "SoftwareUpdate.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "softwareupdate_allowstandarduserosupdates"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "softwareupdate_allowstandarduserosupdates_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Standard User OS Updates",
+        "valueName": "Allowed",
+        "categoryPath": "Declarative Device Management (DDM) > Software Update Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "SoftwareUpdate.2",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "softwareupdate_automaticactions_download"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "softwareupdate_automaticactions_download_1"
+      },
+      "test": {
+        "severity": null,
+        "name": "Download",
+        "valueName": "AlwaysOn",
+        "categoryPath": "Declarative Device Management (DDM) > Software Update Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "SoftwareUpdate.3",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "softwareupdate_automaticactions_installosupdates"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "softwareupdate_automaticactions_installosupdates_1"
+      },
+      "test": {
+        "severity": null,
+        "name": "Install OS Updates",
+        "valueName": "Always On",
+        "categoryPath": "Declarative Device Management (DDM) > Software Update Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "SoftwareUpdate.4",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "softwareupdate_automaticactions_installsecurityupdate"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "softwareupdate_automaticactions_installsecurityupdate_1"
+      },
+      "test": {
+        "severity": null,
+        "name": "Install Security Update",
+        "valueName": "AlwaysOn",
+        "categoryPath": "Declarative Device Management (DDM) > Software Update Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "SoftwareUpdate.5",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "softwareupdate_rapidsecurityresponse_enable"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "softwareupdate_rapidsecurityresponse_enable_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Enable",
+        "valueName": "True",
+        "categoryPath": "Declarative Device Management (DDM) > Software Update Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "SoftwareUpdate.6",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "softwareupdate_rapidsecurityresponse_enablerollback"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "softwareupdate_rapidsecurityresponse_enablerollback_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Enable Rollback",
+        "valueName": "False",
+        "categoryPath": "Declarative Device Management (DDM) > Software Update Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "SoftwareUpdate.7",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "softwareupdate_notifications"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "softwareupdate_notifications_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Notifications",
+        "valueName": "Enabled",
+        "categoryPath": "Declarative Device Management (DDM) > Software Update Settings",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "FileVault.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx.filevault2_defer"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.mcx.filevault2_defer_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Defer",
+        "valueName": "Enabled",
+        "categoryPath": "Full Disk Encryption > FileVault",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "FileVault.2",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx.filevault2_deferforceatuserloginmaxbypassattempts"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "0"
+      },
+      "test": {
+        "severity": null,
+        "name": "Defer Force At User Login Max Bypass Attempts",
+        "valueName": "0",
+        "categoryPath": "Full Disk Encryption > FileVault",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "FileVault.3",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx.filevault2_enable"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.mcx.filevault2_enable_0"
+      },
+      "test": {
+        "severity": null,
+        "name": "Enable",
+        "valueName": "On",
+        "categoryPath": "Full Disk Encryption > FileVault",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "FileVault.4",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx.filevault2_forceenableinsetupassistant"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.mcx.filevault2_forceenableinsetupassistant_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Force Enable In Setup Assistant",
+        "valueName": "True",
+        "categoryPath": "Full Disk Encryption > FileVault",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "FileVault.5",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx.filevault2_showrecoverykey"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.mcx.filevault2_showrecoverykey_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Show Recovery Key",
+        "valueName": "Disabled",
+        "categoryPath": "Full Disk Encryption > FileVault",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "FileVault.6",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx.filevault2_userentersmissinginfo"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.mcx.filevault2_userentersmissinginfo_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "User Enters Missing Info",
+        "valueName": "True",
+        "categoryPath": "Full Disk Encryption > FileVault",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "FileVaultOptions.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx_dontallowfdedisable"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.mcx_dontallowfdedisable_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Prevent FileVault From Being Disabled",
+        "valueName": "True",
+        "categoryPath": "Full Disk Encryption > FileVault Options",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "LoginWindowBehavior.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.loginwindow_showfullname"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.loginwindow_showfullname_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Show Full Name",
+        "valueName": "True",
+        "categoryPath": "Login > Login Window Behavior",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "LoginWindowLoginItems.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "loginwindow_disableloginitemssuppression"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "loginwindow_disableloginitemssuppression_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Disable Login Items Suppression",
+        "valueName": "True",
+        "categoryPath": "Login > Login Window Login Items",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Firewall.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.security.firewall_enablefirewall"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.security.firewall_enablefirewall_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Enable Firewall",
+        "valueName": "True",
+        "categoryPath": "Networking > Firewall",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Firewall.2",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.security.firewall_enablestealthmode"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.security.firewall_enablestealthmode_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Enable Stealth Mode",
+        "valueName": "True",
+        "categoryPath": "Networking > Firewall",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowactivitycontinuation"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowactivitycontinuation_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Activity Continuation",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.2",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowairplayincomingrequests"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowairplayincomingrequests_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Air Play Incoming Requests",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.3",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowairdrop"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowairdrop_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow AirDrop",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.4",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowapplepersonalizedadvertising"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowapplepersonalizedadvertising_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Apple Personalized Advertising",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.5",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowardremotemanagementmodification"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowardremotemanagementmodification_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow ARD Remote Management Modification",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.6",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowautounlock"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowautounlock_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Auto Unlock",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.7",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowbluetoothsharingmodification"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowbluetoothsharingmodification_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Bluetooth Sharing Modification",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.8",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowcloudaddressbook"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowcloudaddressbook_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Cloud Address Book",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.9",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowcloudbookmarks"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowcloudbookmarks_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Cloud Bookmarks",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.10",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowcloudcalendar"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowcloudcalendar_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Cloud Calendar",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.11",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowclouddesktopanddocuments"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowclouddesktopanddocuments_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Cloud Desktop And Documents",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.12",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowclouddocumentsync"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowclouddocumentsync_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Cloud Document Sync",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.13",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowcloudfreeform"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowcloudfreeform_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Cloud Freeform",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.14",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowcloudkeychainsync"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowcloudkeychainsync_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Cloud Keychain Sync",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.15",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowcloudmail"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowcloudmail_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Cloud Mail",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.16",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowcloudnotes"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowcloudnotes_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Cloud Notes",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.17",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowcloudphotolibrary"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowcloudphotolibrary_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Cloud Photo Library",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.18",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowcloudreminders"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowcloudreminders_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Cloud Reminders",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.19",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowdevicenamemodification"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowdevicenamemodification_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Device Name Modification",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.20",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowdiagnosticsubmission"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowdiagnosticsubmission_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Diagnostic Submission",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.21",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowerasecontentandsettings"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowerasecontentandsettings_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Erase Content And Settings",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.22",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowfilesharingmodification"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowfilesharingmodification_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow File Sharing Modification",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.23",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowfindmyfriends"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowfindmyfriends_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Find My Friends",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.24",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowinternetsharingmodification"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowinternetsharingmodification_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Internet Sharing Modification",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.25",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowiphonemirroring"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowiphonemirroring_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow iPhone Mirroring",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.26",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowitunesfilesharing"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowitunesfilesharing_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow iTunes File Sharing",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.27",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowlocalusercreation"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowlocalusercreation_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Local User Creation",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.28",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowmediasharingmodification"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowmediasharingmodification_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Media Sharing Modification",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.29",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowmultiplayergaming"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowmultiplayergaming_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Multiplayer Gaming",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.30",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowpasswordproximityrequests"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowpasswordproximityrequests_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Password Proximity Requests",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.31",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowpasswordsharing"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowpasswordsharing_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Password Sharing",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.32",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowprintersharingmodification"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowprintersharingmodification_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Printer Sharing Modification",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.33",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowstartupdiskmodification"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowstartupdiskmodification_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Startup Disk Modification",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.34",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowuiconfigurationprofileinstallation"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowuiconfigurationprofileinstallation_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow UI Configuration Profile Installation",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Restrictions.35",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.applicationaccess_allowuniversalcontrol"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.applicationaccess_allowuniversalcontrol_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Universal Control",
+        "valueName": "False",
+        "categoryPath": "Restrictions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "EnergySaver.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx_com.apple.energysaver.desktop.acpower_display sleep timer"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "10"
+      },
+      "test": {
+        "severity": null,
+        "name": "Display Sleep Timer",
+        "valueName": "10",
+        "categoryPath": "System Configuration > Energy Saver",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "EnergySaver.2",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx_com.apple.energysaver.desktop.acpower_system sleep timer"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "15"
+      },
+      "test": {
+        "severity": null,
+        "name": "System Sleep Timer",
+        "valueName": "15",
+        "categoryPath": "System Configuration > Energy Saver",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "EnergySaver.3",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx_com.apple.energysaver.desktop.acpower_wake on lan"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.mcx_com.apple.energysaver.desktop.acpower_wake on lan_0"
+      },
+      "test": {
+        "severity": null,
+        "name": "Wake on LAN",
+        "valueName": "False",
+        "categoryPath": "System Configuration > Energy Saver",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "EnergySaver.4",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx_com.apple.energysaver.desktop.acpower_wake on modem ring"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.mcx_com.apple.energysaver.desktop.acpower_wake on modem ring_0"
+      },
+      "test": {
+        "severity": null,
+        "name": "Wake On Modem Ring",
+        "valueName": "False",
+        "categoryPath": "System Configuration > Energy Saver",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "EnergySaver.5",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx_destroyfvkeyonstandby"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.mcx_destroyfvkeyonstandby_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Destroy FV Key On Standby",
+        "valueName": "True",
+        "categoryPath": "System Configuration > Energy Saver",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "EnergySaver.6",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx_com.apple.energysaver.portable.batterypower_display sleep timer"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "10"
+      },
+      "test": {
+        "severity": null,
+        "name": "Display Sleep Timer",
+        "valueName": "10",
+        "categoryPath": "System Configuration > Energy Saver",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "EnergySaver.7",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx_com.apple.energysaver.portable.batterypower_system sleep timer"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "15"
+      },
+      "test": {
+        "severity": null,
+        "name": "System Sleep Timer",
+        "valueName": "15",
+        "categoryPath": "System Configuration > Energy Saver",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "EnergySaver.8",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx_com.apple.energysaver.portable.batterypower_wake on lan"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.mcx_com.apple.energysaver.portable.batterypower_wake on lan_0"
+      },
+      "test": {
+        "severity": null,
+        "name": "Wake on LAN",
+        "valueName": "False",
+        "categoryPath": "System Configuration > Energy Saver",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "EnergySaver.9",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx_com.apple.energysaver.portable.batterypower_wake on modem ring"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.mcx_com.apple.energysaver.portable.batterypower_wake on modem ring_0"
+      },
+      "test": {
+        "severity": null,
+        "name": "Wake On Modem Ring",
+        "valueName": "False",
+        "categoryPath": "System Configuration > Energy Saver",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "EnergySaver.10",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx_com.apple.energysaver.portable.acpower_display sleep timer"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "10"
+      },
+      "test": {
+        "severity": null,
+        "name": "Display Sleep Timer",
+        "valueName": "10",
+        "categoryPath": "System Configuration > Energy Saver",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "EnergySaver.11",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx_com.apple.energysaver.portable.acpower_system sleep timer"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "15"
+      },
+      "test": {
+        "severity": null,
+        "name": "System Sleep Timer",
+        "valueName": "15",
+        "categoryPath": "System Configuration > Energy Saver",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "EnergySaver.12",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx_com.apple.energysaver.portable.acpower_wake on lan"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.mcx_com.apple.energysaver.portable.acpower_wake on lan_0"
+      },
+      "test": {
+        "severity": null,
+        "name": "Wake on LAN",
+        "valueName": "False",
+        "categoryPath": "System Configuration > Energy Saver",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "EnergySaver.13",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.mcx_com.apple.energysaver.portable.acpower_wake on modem ring"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.mcx_com.apple.energysaver.portable.acpower_wake on modem ring_0"
+      },
+      "test": {
+        "severity": null,
+        "name": "Wake On Modem Ring",
+        "valueName": "False",
+        "categoryPath": "System Configuration > Energy Saver",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Screensaver.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.screensaver_askforpassword"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.screensaver_askforpassword_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Ask For Password",
+        "valueName": "True",
+        "categoryPath": "System Configuration > Screensaver",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Screensaver.2",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.screensaver_modulename"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "Ask For Password Module Name"
+      },
+      "test": {
+        "severity": null,
+        "name": "Module Name",
+        "valueName": "Ask For Password Module Name",
+        "categoryPath": "System Configuration > Screensaver",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "SystemExtensions.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.system-extension-policy_allowuseroverrides"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.system-extension-policy_allowuseroverrides_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow User Overrides",
+        "valueName": "False",
+        "categoryPath": "System Configuration > System Extensions",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "SystemPolicyControl.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.systempolicy.control_allowidentifieddevelopers"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.systempolicy.control_allowidentifieddevelopers_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Allow Identified Developers",
+        "valueName": "True",
+        "categoryPath": "System Policy Control > System Policy Control",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "SystemPolicyControl.2",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.systempolicy.control_enableassessment"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.systempolicy.control_enableassessment_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Enable Assessment",
+        "valueName": "True",
+        "categoryPath": "System Policy Control > System Policy Control",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "SystemPolicyControl.3",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.systempolicy.control_enablexprotectmalwareupload"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.systempolicy.control_enablexprotectmalwareupload_false"
+      },
+      "test": {
+        "severity": null,
+        "name": "Enable XProtect Malware Upload",
+        "valueName": "Disabled",
+        "categoryPath": "System Policy Control > System Policy Control",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "SystemPolicyManaged.1",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "com.apple.systempolicy.managed_disableoverride"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "com.apple.systempolicy.managed_disableoverride_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Disable Override",
+        "valueName": "True",
+        "categoryPath": "System Policy Control > System Policy Managed",
+        "platform": "macOS"
+      }
+    },
+    {
+      "ref": "Passcode.13",
+      "target": {
+        "type": "settingsCatalog",
+        "id": "passcode_changeatnextauth"
+      },
+      "rule": {
+        "op": "equals",
+        "value": "passcode_changeatnextauth_true"
+      },
+      "test": {
+        "severity": null,
+        "name": "Change At Next Auth",
+        "valueName": "Enabled",
+        "categoryPath": "Declarative Device Management (DDM) > Passcode",
+        "platform": "macOS"
+      }
+    }
+  ]
+}

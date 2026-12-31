@@ -1,13 +1,13 @@
-function Test-JLComAppleMcxFilevault2Forceenableinsetupassistant {
+function Test-JLSoftwareupdateNotifications {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.036',
-        Title        = 'Force Enable In Setup Assistant is set to True',
+        Title        = 'Notifications is set to Enabled',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'FileVault',
+        Area         = 'Software Update Settings',
         ResourceType = 'Policy',
         Severity     = 'High',
-        Control      = 'cis-intune-macos26-l1:2.3.1.5',
+        Control      = 'cis-intune-macos-l1:SoftwareUpdate.7',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLComAppleMcxFilevault2Forceenableinsetupassistant {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'com.apple.mcx.filevault2_forceenableinsetupassistant',
+        [string] $SettingDefinitionId = 'softwareupdate_notifications',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'com.apple.mcx.filevault2_forceenableinsetupassistant_true',
+        [string[]] $Expected = 'softwareupdate_notifications_true',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

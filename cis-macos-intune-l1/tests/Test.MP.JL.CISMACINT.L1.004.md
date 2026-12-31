@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation 2.14.2.4 (Level 1).
+CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation Intelligence.1 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **Declarative Device Management (DDM) > Intelligence Settings > Allow Apple Intelligence Report** to **False**, and no other assigned policy sets it to something else.
 

@@ -1,13 +1,13 @@
-function Test-JLComAppleMcxFilevault2Deferforceatuserloginmaxbypassattempts {
+function Test-JLSoftwareupdateRapidsecurityresponseEnable {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.034',
-        Title        = 'Defer Force At User Login Max Bypass Attempts is set to 0',
+        Title        = 'Enable is set to True',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'FileVault',
+        Area         = 'Software Update Settings',
         ResourceType = 'Policy',
         Severity     = 'High',
-        Control      = 'cis-intune-macos26-l1:2.3.1.3',
+        Control      = 'cis-intune-macos-l1:SoftwareUpdate.5',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLComAppleMcxFilevault2Deferforceatuserloginmaxbypassattempts {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'com.apple.mcx.filevault2_deferforceatuserloginmaxbypassattempts',
+        [string] $SettingDefinitionId = 'softwareupdate_rapidsecurityresponse_enable',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = '0',
+        [string[]] $Expected = 'softwareupdate_rapidsecurityresponse_enable_true',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

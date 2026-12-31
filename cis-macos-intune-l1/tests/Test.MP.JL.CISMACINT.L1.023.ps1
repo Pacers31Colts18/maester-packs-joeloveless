@@ -1,13 +1,13 @@
-function Test-JLPasscodeRequirealphanumericpasscode {
+function Test-JLPasscodePasscodereuselimit {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.023',
-        Title        = 'Require Alphanumeric Passcode is set to Enabled',
+        Title        = 'Passcode Reuse Limit is set to 24',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Passcode',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-macos26-l1:2.9.1.11',
+        Control      = 'cis-intune-macos-l1:Passcode.10',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLPasscodeRequirealphanumericpasscode {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'passcode_requirealphanumericpasscode',
+        [string] $SettingDefinitionId = 'passcode_passcodereuselimit',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'passcode_requirealphanumericpasscode_true',
+        [string[]] $Expected = '24',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

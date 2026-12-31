@@ -1,13 +1,13 @@
-function Test-JLComAppleScreensaverAskforpassword {
+function Test-JLComAppleMcxComAppleEnergysaverDesktopAcpowerSystemSleepTimer {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.084',
-        Title        = 'Ask For Password is set to True',
+        Title        = 'System Sleep Timer is set to 15',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Screensaver',
+        Area         = 'Energy Saver',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-macos26-l1:2.11.2.1',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-macos-l1:EnergySaver.2',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLComAppleScreensaverAskforpassword {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'com.apple.screensaver_askforpassword',
+        [string] $SettingDefinitionId = 'com.apple.mcx_com.apple.energysaver.desktop.acpower_system sleep timer',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'com.apple.screensaver_askforpassword_true',
+        [string[]] $Expected = '15',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,

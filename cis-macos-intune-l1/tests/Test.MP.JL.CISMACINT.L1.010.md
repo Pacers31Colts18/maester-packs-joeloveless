@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation 2.14.2.1.2.1 (Level 1).
+CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation Intelligence.7 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **Declarative Device Management (DDM) > Intelligence Settings > Allow Transcription** to **False**, and no other assigned policy sets it to something else.
 

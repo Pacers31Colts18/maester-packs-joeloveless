@@ -1,13 +1,13 @@
-function Test-JLPasscodeFailedattemptsresetinminutes {
+function Test-JLPasscodeCustomregexRegex {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.017',
-        Title        = 'Failed Attempts Reset In Minutes is at least 15',
+        Title        = 'Regex is set to (?i)^(?!.*(password|cis|example)).*',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Passcode',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-macos26-l1:2.9.1.10',
+        Control      = 'cis-intune-macos-l1:Passcode.4',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLPasscodeFailedattemptsresetinminutes {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'passcode_failedattemptsresetinminutes',
+        [string] $SettingDefinitionId = 'passcode_customregex_regex',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = '15',
+        [string[]] $Expected = '(?i)^(?!.*(password|cis|example)).*',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLPasscodeFailedattemptsresetinminutes {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'ge'
+        Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

@@ -1,13 +1,13 @@
-function Test-JLComAppleMcxFilevault2Userentersmissinginfo {
+function Test-JLComAppleMcxFilevault2Deferforceatuserloginmaxbypassattempts {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.038',
-        Title        = 'User Enters Missing Info is set to True',
+        Title        = 'Defer Force At User Login Max Bypass Attempts is set to 0',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'FileVault',
         ResourceType = 'Policy',
         Severity     = 'High',
-        Control      = 'cis-intune-macos26-l1:2.3.1.1',
+        Control      = 'cis-intune-macos-l1:FileVault.2',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -16,18 +16,18 @@ function Test-JLComAppleMcxFilevault2Userentersmissinginfo {
     [CmdletBinding()]
     [OutputType([bool])]
     param(
-        # Where the setting lives: settingsCatalog, compliance or deviceConfiguration.
-        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration')]
+        # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
+        [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
         [string] $Source = 'settingsCatalog',
 
         # settingsCatalog only: the platform the policy targets.
         [string] $Platform = 'macOS',
 
         # The settings catalog setting definition id to check.
-        [string] $SettingDefinitionId = 'com.apple.mcx.filevault2_userentersmissinginfo',
+        [string] $SettingDefinitionId = 'com.apple.mcx.filevault2_deferforceatuserloginmaxbypassattempts',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'com.apple.mcx.filevault2_userentersmissinginfo_true',
+        [string[]] $Expected = '0',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
