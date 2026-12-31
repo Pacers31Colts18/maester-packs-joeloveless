@@ -1,13 +1,13 @@
 function Test-JLDefenderConfigurationHideexclusionsfromlocalusers {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.038',
-        Title        = 'Hide Exclusions From Local Users is set to Enabled',
+        Title        = 'Hide Exclusions From Local Users is set to If you enable this setting, local users will no longer be able to see the exclusion list in Windows Security App or via PowerShell.',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.35',
+        Control      = 'cis-intune-defint-l1:Defender.34',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

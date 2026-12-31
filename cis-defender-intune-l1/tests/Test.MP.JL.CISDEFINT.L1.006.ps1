@@ -1,13 +1,13 @@
 function Test-JLDefenderAllowbehaviormonitoring {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.006',
-        Title        = 'Allow Behavior Monitoring is set to Allowed',
+        Title        = 'Allow Behavior Monitoring is set to Allowed. Turns on real-time behavior monitoring.',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.2',
+        Control      = 'cis-intune-defint-l1:Defender.2',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

@@ -7,7 +7,7 @@ function Test-JLDefenderConfigurationDaysuntilaggressivecatchupquickscan {
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.30',
+        Control      = 'cis-intune-defint-l1:Defender.30',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

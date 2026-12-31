@@ -1,13 +1,13 @@
 function Test-JLDefenderConfigurationQuickscanincludeexclusions {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.041',
-        Title        = 'Quick Scan Include Exclusions is set to 1',
+        Title        = 'Quick Scan Include Exclusions is set to If you set this setting to 1, all files and directories that are excluded from real-time protection using contextual exclusions are scanned during a quick scan.',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.38',
+        Control      = 'cis-intune-defint-l1:Defender.37',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

@@ -1,13 +1,13 @@
 function Test-JLDefenderAttacksurfacereductionrulesBlockadobereaderfromcreatingchildprocesses {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.015',
-        Title        = 'ASR: Block Adobe Reader from creating child processes is set to Block',
+        Title        = 'Block Adobe Reader from creating child processes is set to Block',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-defint-l1:2.11',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-defint-l1:Defender.11',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

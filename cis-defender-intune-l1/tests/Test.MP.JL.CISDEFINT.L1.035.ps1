@@ -1,13 +1,13 @@
 function Test-JLDefenderConfigurationReportingEnabledynamicsignaturedroppedeventreporting {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.035',
-        Title        = 'Enable Dynamic Signature Dropped Event Reporting is set to Dynamic Security intelligence update events will be reported',
+        Title        = 'Enable Dynamic Signature Dropped Event Reporting is set to Dynamic Security intelligence update events will be reported.',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.32',
+        Control      = 'cis-intune-defint-l1:Defender.31',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

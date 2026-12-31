@@ -1,13 +1,13 @@
 function Test-JLDefenderAttacksurfacereductionrulesBlockpersistencethroughwmieventsubscription {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.025',
-        Title        = 'ASR: Block persistence through WMI event subscription is set to Block',
+        Title        = 'Block persistence through WMI event subscription is set to Block',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-defint-l1:2.21',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-defint-l1:Defender.21',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

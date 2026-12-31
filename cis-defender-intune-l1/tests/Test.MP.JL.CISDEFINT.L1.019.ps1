@@ -1,13 +1,13 @@
 function Test-JLDefenderAttacksurfacereductionrulesBlockexecutablefilesrunningunlesstheymeetprevalenceagetrustedlistcriterion {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.019',
-        Title        = 'ASR: Block executable files from running unless they meet a prevalence, age, or trusted list criterion is set to Audit or Block',
+        Title        = 'Block executable files from running unless they meet a prevalence, age, or trusted list criterion is set to Audit',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-defint-l1:2.15',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-defint-l1:Defender.15',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -27,7 +27,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockexecutablefilesrunningun
         [string] $SettingDefinitionId = 'device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockexecutablefilesrunningunlesstheymeetprevalenceagetrustedlistcriterion',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = ('device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockexecutablefilesrunningunlesstheymeetprevalenceagetrustedlistcriterion_audit', 'device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockexecutablefilesrunningunlesstheymeetprevalenceagetrustedlistcriterion_block'),
+        [string[]] $Expected = 'device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockexecutablefilesrunningunlesstheymeetprevalenceagetrustedlistcriterion_audit',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockexecutablefilesrunningun
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'in'
+        Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

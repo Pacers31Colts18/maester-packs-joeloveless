@@ -7,7 +7,7 @@ function Test-JLAdmxMicrosoftdefenderantivirusSpynetLocalsettingoverridespynetre
         Area         = 'MAPS',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:1.3.1',
+        Control      = 'cis-intune-defint-l1:MAPS.1',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

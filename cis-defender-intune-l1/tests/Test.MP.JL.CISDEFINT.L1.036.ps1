@@ -7,7 +7,7 @@ function Test-JLDefenderConfigurationEnablefilehashcomputation {
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.33',
+        Control      = 'cis-intune-defint-l1:Defender.32',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

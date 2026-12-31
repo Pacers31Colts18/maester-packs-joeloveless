@@ -1,14 +1,14 @@
 #### Description
 
-CIS Intune for Microsoft Defender Antivirus Benchmark, recommendation 2.26 (Level 1).
+CIS Intune for Microsoft Defender Antivirus Benchmark, recommendation Defender.26 (Level 1).
 
-The test passes when an assigned settings catalog policy for Windows sets **Defender > ASR: Use advanced protection against ransomware** to **Audit or Block**, and no other assigned policy sets it to something else.
+The test passes when an assigned settings catalog policy for Windows sets **Defender > Use advanced protection against ransomware** to **Audit**, and no other assigned policy sets it to something else.
 
 #### Remediation action
 
 1. In the [Microsoft Intune admin center](https://intune.microsoft.com), go to **Devices** > **Configuration** and open
    (or create) a settings catalog policy for Windows 10 and later.
-2. Add **Defender** > **ASR: Use advanced protection against ransomware** and set it to **Audit or Block**.
+2. Add **Defender** > **Use advanced protection against ransomware** and set it to **Audit**.
 3. Assign the policy to your Windows devices, and remove any other assigned policy that sets it to something else.
 
 #### Related links

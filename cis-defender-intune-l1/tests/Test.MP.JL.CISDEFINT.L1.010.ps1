@@ -1,13 +1,13 @@
 function Test-JLDefenderAllowonaccessprotection {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.010',
-        Title        = 'Allow On Access Protection is set to Allow',
+        Title        = 'Allow On Access Protection is set to Allowed.',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.6',
+        Control      = 'cis-intune-defint-l1:Defender.6',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

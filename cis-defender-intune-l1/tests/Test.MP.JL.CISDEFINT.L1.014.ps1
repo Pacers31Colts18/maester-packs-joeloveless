@@ -1,13 +1,13 @@
 function Test-JLDefenderAttacksurfacereductionrulesBlockabuseofexploitedvulnerablesigneddrivers {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.014',
-        Title        = 'ASR: Block abuse of exploited vulnerable signed drivers is set to Block',
+        Title        = 'Block abuse of exploited vulnerable signed drivers (Device) is set to Block',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-defint-l1:2.10',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-defint-l1:Defender.10',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

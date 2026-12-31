@@ -1,6 +1,6 @@
 #### Description
 
-CIS Intune for Microsoft Defender Antivirus Benchmark, recommendation 2.30 (Level 1).
+CIS Intune for Microsoft Defender Antivirus Benchmark, recommendation Defender.30 (Level 1).
 
 The test passes when an assigned settings catalog policy for Windows sets **Defender > Days Until Aggressive Catchup Quick Scan** to **7**, and no other assigned policy sets it to something else.
 

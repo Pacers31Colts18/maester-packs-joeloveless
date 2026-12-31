@@ -1,13 +1,13 @@
 function Test-JLDefenderSchedulequickscantime {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.045',
-        Title        = 'Schedule Quick Scan Time is at least 1',
+        Title        = 'Schedule Quick Scan Time is set to 120',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.43',
+        Control      = 'cis-intune-defint-l1:Defender.41',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -27,7 +27,7 @@ function Test-JLDefenderSchedulequickscantime {
         [string] $SettingDefinitionId = 'device_vendor_msft_policy_config_defender_schedulequickscantime',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = '1',
+        [string[]] $Expected = '120',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLDefenderSchedulequickscantime {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'ge'
+        Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

@@ -1,13 +1,13 @@
 function Test-JLDefenderAttacksurfacereductionrulesBlockexecutablecontentfromemailclientandwebmail {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.018',
-        Title        = 'ASR: Block executable content from email client and webmail is set to Block',
+        Title        = 'Block executable content from email client and webmail is set to Block',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-defint-l1:2.14',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-defint-l1:Defender.14',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

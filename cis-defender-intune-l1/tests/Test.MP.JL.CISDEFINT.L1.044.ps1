@@ -1,13 +1,13 @@
 function Test-JLDefenderScanparameter {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.044',
-        Title        = 'Scan Parameter is set to Quick scan or Full scan',
+        Title        = 'Scan Parameter is set to Quick scan',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.42',
+        Control      = 'cis-intune-defint-l1:Defender.40',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -27,7 +27,7 @@ function Test-JLDefenderScanparameter {
         [string] $SettingDefinitionId = 'device_vendor_msft_policy_config_defender_scanparameter',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = ('device_vendor_msft_policy_config_defender_scanparameter_1', 'device_vendor_msft_policy_config_defender_scanparameter_2'),
+        [string[]] $Expected = 'device_vendor_msft_policy_config_defender_scanparameter_1',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLDefenderScanparameter {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'in'
+        Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

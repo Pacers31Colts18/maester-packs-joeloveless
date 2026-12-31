@@ -1,13 +1,13 @@
 function Test-JLDefenderAttacksurfacereductionrulesBlockcredentialstealingfromwindowslocalsecurityauthoritysubsystem {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.017',
-        Title        = 'ASR: Block credential stealing from the Windows local security authority subsystem is set to Block',
+        Title        = 'Block credential stealing from the Windows local security authority subsystem is set to Block',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-defint-l1:2.13',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-defint-l1:Defender.13',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

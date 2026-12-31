@@ -1,13 +1,13 @@
 function Test-JLDefenderRealtimescandirection {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.042',
-        Title        = 'Real Time Scan Direction is set to Monitor all files bi-directional',
+        Title        = 'Real Time Scan Direction is set to Monitor all files (bi-directional).',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.39',
+        Control      = 'cis-intune-defint-l1:Defender.38',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

@@ -1,13 +1,13 @@
 function Test-JLDefenderAllowrealtimemonitoring {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.011',
-        Title        = 'Allow Realtime Monitoring is set to Allowed',
+        Title        = 'Allow Realtime Monitoring is set to Allowed. Turns on and runs the real-time monitoring service.',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-defint-l1:2.7',
+        Control      = 'cis-intune-defint-l1:Defender.7',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',

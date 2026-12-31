@@ -1,6 +1,6 @@
 #### Description
 
-CIS Intune for Microsoft Defender Antivirus Benchmark, recommendation 1.8.1 (Level 1).
+CIS Intune for Microsoft Defender Antivirus Benchmark, recommendation RealTimeProtection.1 (Level 1).
 
 The test passes when an assigned settings catalog policy for Windows sets **Administrative Templates > Windows Components > Microsoft Defender Antivirus > Real-time Protection > Turn on process scanning whenever real-time protection is enabled** to **Enabled**, and no other assigned policy sets it to something else.
 
