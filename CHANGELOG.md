@@ -1,5 +1,9 @@
 # Changelog
 
+## cis-defender-intune-l1 0.3.1
+
+- Re-release with the published pack Guid.
+
 ## cis-macos-intune-l1 0.2.0
 
 - **MP.JL.CISMACINT.L1.001** Disable Guest Account is set to True
