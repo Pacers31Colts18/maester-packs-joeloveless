@@ -1,13 +1,13 @@
-function Test-JLIosGeneralDeviceConfigurationLockScreenBlockControlCenter {
+function Test-JLComAppleApplicationaccessAllowvpncreation {
     [MaesterTest(
         Id           = 'MP.JL.CISIOSINT.L1.035',
-        Title        = 'Block Control Center access in lock screen is set to Yes',
+        Title        = 'Allow VPN Creation is set to False',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Locked Screen Experience',
+        Area         = 'Restrictions',
         ResourceType = 'Policy',
         Severity     = 'Medium',
-        Control      = 'cis-intune-ios26-supl1:3.6.1',
+        Control      = 'cis-intune-ios-l1:Restrictions.28',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -18,16 +18,16 @@ function Test-JLIosGeneralDeviceConfigurationLockScreenBlockControlCenter {
     param(
         # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
         [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
-        [string] $Source = 'deviceConfiguration',
+        [string] $Source = 'settingsCatalog',
 
-        # compliance / deviceConfiguration only: the policy type, such as #microsoft.graph.windows10CompliancePolicy.
-        [string] $ODataType = '#microsoft.graph.iosGeneralDeviceConfiguration',
+        # settingsCatalog only: the platform the policy targets.
+        [string] $Platform = 'iOS',
 
-        # The property to check, dots for nested.
-        [string] $Property = 'lockScreenBlockControlCenter',
+        # The settings catalog setting definition id to check.
+        [string] $SettingDefinitionId = 'com.apple.applicationaccess_allowvpncreation',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'true',
+        [string[]] $Expected = 'com.apple.applicationaccess_allowvpncreation_false',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -41,8 +41,8 @@ function Test-JLIosGeneralDeviceConfigurationLockScreenBlockControlCenter {
 
     $Params = @{
         Source              = $Source
-        ODataType           = $ODataType
-        Property            = $Property
+        Platform            = $Platform
+        SettingDefinitionId = $SettingDefinitionId
         Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter

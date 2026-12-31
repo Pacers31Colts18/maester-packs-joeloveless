@@ -1,6 +1,6 @@
 {
   "Id": "JL.CISIOSINT.L1",
-  "Name": "CIS Apple iOS 26 and iPadOS26 Intune Benchmark",
+  "Name": "CIS Apple iOS 27 and iPadOS 27 Intune Benchmark (Level 1)",
   "Source": "Custom",
   "Tags": [
     "CIS-Intune",
@@ -10,7 +10,7 @@
   "RequiresMaester": "3.0",
   "Frameworks": [
     {
-      "Key": "cis-intune-ios26-supl1"
+      "Key": "cis-intune-ios-l1"
     }
   ]
 }

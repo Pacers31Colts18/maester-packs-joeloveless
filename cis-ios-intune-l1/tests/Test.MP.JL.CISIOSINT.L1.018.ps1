@@ -1,13 +1,13 @@
-function Test-JLIosGeneralDeviceConfigurationKeychainBlockCloudSync {
+function Test-JLComAppleApplicationaccessAllowdiagnosticsubmission {
     [MaesterTest(
         Id           = 'MP.JL.CISIOSINT.L1.018',
-        Title        = 'Block iCloud Keychain sync is set to Yes',
+        Title        = 'Allow Diagnostic Submission is set to False',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Cloud and Storage',
+        Area         = 'Restrictions',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-ios26-supl1:3.3.11',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-ios-l1:Restrictions.11',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -18,16 +18,16 @@ function Test-JLIosGeneralDeviceConfigurationKeychainBlockCloudSync {
     param(
         # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
         [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
-        [string] $Source = 'deviceConfiguration',
+        [string] $Source = 'settingsCatalog',
 
-        # compliance / deviceConfiguration only: the policy type, such as #microsoft.graph.windows10CompliancePolicy.
-        [string] $ODataType = '#microsoft.graph.iosGeneralDeviceConfiguration',
+        # settingsCatalog only: the platform the policy targets.
+        [string] $Platform = 'iOS',
 
-        # The property to check, dots for nested.
-        [string] $Property = 'keychainBlockCloudSync',
+        # The settings catalog setting definition id to check.
+        [string] $SettingDefinitionId = 'com.apple.applicationaccess_allowdiagnosticsubmission',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'true',
+        [string[]] $Expected = 'com.apple.applicationaccess_allowdiagnosticsubmission_false',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -41,8 +41,8 @@ function Test-JLIosGeneralDeviceConfigurationKeychainBlockCloudSync {
 
     $Params = @{
         Source              = $Source
-        ODataType           = $ODataType
-        Property            = $Property
+        Platform            = $Platform
+        SettingDefinitionId = $SettingDefinitionId
         Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter

@@ -1,13 +1,13 @@
-function Test-JLIosGeneralDeviceConfigurationPasscodeMinutesOfInactivityBeforeScreenTimeout {
+function Test-JLComAppleApplicationaccessForcewatchwristdetection {
     [MaesterTest(
         Id           = 'MP.JL.CISIOSINT.L1.042',
-        Title        = 'Maximum minutes of inactivity until screen locks is at most 2',
+        Title        = 'Force Watch Wrist Detection is set to True',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Password',
+        Area         = 'Restrictions',
         ResourceType = 'Policy',
-        Severity     = 'High',
-        Control      = 'cis-intune-ios26-supl1:3.7.6',
+        Severity     = 'Medium',
+        Control      = 'cis-intune-ios-l1:Restrictions.35',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -18,16 +18,16 @@ function Test-JLIosGeneralDeviceConfigurationPasscodeMinutesOfInactivityBeforeSc
     param(
         # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
         [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
-        [string] $Source = 'deviceConfiguration',
+        [string] $Source = 'settingsCatalog',
 
-        # compliance / deviceConfiguration only: the policy type, such as #microsoft.graph.windows10CompliancePolicy.
-        [string] $ODataType = '#microsoft.graph.iosGeneralDeviceConfiguration',
+        # settingsCatalog only: the platform the policy targets.
+        [string] $Platform = 'iOS',
 
-        # The property to check, dots for nested.
-        [string] $Property = 'passcodeMinutesOfInactivityBeforeScreenTimeout',
+        # The settings catalog setting definition id to check.
+        [string] $SettingDefinitionId = 'com.apple.applicationaccess_forcewatchwristdetection',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = '2',
+        [string[]] $Expected = 'com.apple.applicationaccess_forcewatchwristdetection_true',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -41,9 +41,9 @@ function Test-JLIosGeneralDeviceConfigurationPasscodeMinutesOfInactivityBeforeSc
 
     $Params = @{
         Source              = $Source
-        ODataType           = $ODataType
-        Property            = $Property
-        Operator            = 'le'
+        Platform            = $Platform
+        SettingDefinitionId = $SettingDefinitionId
+        Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

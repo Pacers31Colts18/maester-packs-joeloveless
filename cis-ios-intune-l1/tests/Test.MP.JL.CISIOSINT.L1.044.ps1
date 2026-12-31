@@ -1,13 +1,13 @@
-function Test-JLIosGeneralDeviceConfigurationPasswordBlockAirDropSharing {
+function Test-JLComAppleShareddeviceconfigurationLockscreenfootnote {
     [MaesterTest(
         Id           = 'MP.JL.CISIOSINT.L1.044',
-        Title        = 'Block password sharing is set to Yes',
+        Title        = 'Lock Screen Footnote is configured',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'Password',
+        Area         = 'Lock Screen Message',
         ResourceType = 'Policy',
         Severity     = 'High',
-        Control      = 'cis-intune-ios26-supl1:3.7.9',
+        Control      = 'cis-intune-ios-l1:LockScreenMessage.1',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -18,16 +18,13 @@ function Test-JLIosGeneralDeviceConfigurationPasswordBlockAirDropSharing {
     param(
         # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
         [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
-        [string] $Source = 'deviceConfiguration',
+        [string] $Source = 'settingsCatalog',
 
-        # compliance / deviceConfiguration only: the policy type, such as #microsoft.graph.windows10CompliancePolicy.
-        [string] $ODataType = '#microsoft.graph.iosGeneralDeviceConfiguration',
+        # settingsCatalog only: the platform the policy targets.
+        [string] $Platform = 'iOS',
 
-        # The property to check, dots for nested.
-        [string] $Property = 'passwordBlockAirDropSharing',
-
-        # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'true',
+        # The settings catalog setting definition id to check.
+        [string] $SettingDefinitionId = 'com.apple.shareddeviceconfiguration_lockscreenfootnote',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -41,10 +38,9 @@ function Test-JLIosGeneralDeviceConfigurationPasswordBlockAirDropSharing {
 
     $Params = @{
         Source              = $Source
-        ODataType           = $ODataType
-        Property            = $Property
-        Operator            = 'eq'
-        Expected            = $Expected
+        Platform            = $Platform
+        SettingDefinitionId = $SettingDefinitionId
+        Operator            = 'exists'
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned
         AllowConflicts      = $AllowConflicts

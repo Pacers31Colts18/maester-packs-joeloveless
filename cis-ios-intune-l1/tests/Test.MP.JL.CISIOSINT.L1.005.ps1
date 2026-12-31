@@ -1,13 +1,13 @@
-function Test-JLIosGeneralDeviceConfigurationFilesNetworkDriveAccessBlocked {
+function Test-JLPasscodeRequirepasscode {
     [MaesterTest(
         Id           = 'MP.JL.CISIOSINT.L1.005',
-        Title        = 'Block access to network drive in Files app is set to Yes',
+        Title        = 'Require Passcode on Device is set to True',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'App Store, Doc Viewing, Gaming',
+        Area         = 'Passcode',
         ResourceType = 'Policy',
-        Severity     = 'Medium',
-        Control      = 'cis-intune-ios26-supl1:3.1.5',
+        Severity     = 'High',
+        Control      = 'cis-intune-ios-l1:Passcode.5',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -18,16 +18,16 @@ function Test-JLIosGeneralDeviceConfigurationFilesNetworkDriveAccessBlocked {
     param(
         # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
         [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
-        [string] $Source = 'deviceConfiguration',
+        [string] $Source = 'settingsCatalog',
 
-        # compliance / deviceConfiguration only: the policy type, such as #microsoft.graph.windows10CompliancePolicy.
-        [string] $ODataType = '#microsoft.graph.iosGeneralDeviceConfiguration',
+        # settingsCatalog only: the platform the policy targets.
+        [string] $Platform = 'iOS',
 
-        # The property to check, dots for nested.
-        [string] $Property = 'filesNetworkDriveAccessBlocked',
+        # The settings catalog setting definition id to check.
+        [string] $SettingDefinitionId = 'passcode_requirepasscode',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'true',
+        [string[]] $Expected = 'passcode_requirepasscode_true',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -41,8 +41,8 @@ function Test-JLIosGeneralDeviceConfigurationFilesNetworkDriveAccessBlocked {
 
     $Params = @{
         Source              = $Source
-        ODataType           = $ODataType
-        Property            = $Property
+        Platform            = $Platform
+        SettingDefinitionId = $SettingDefinitionId
         Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter

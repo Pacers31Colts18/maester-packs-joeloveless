@@ -1,13 +1,13 @@
-function Test-JLIosGeneralDeviceConfigurationDocumentsBlockManagedDocumentsInUnmanagedApps {
+function Test-JLPasscodeMaximuminactivityinminutes {
     [MaesterTest(
         Id           = 'MP.JL.CISIOSINT.L1.001',
-        Title        = 'Block viewing corporate documents in unmanaged apps is set to Yes',
+        Title        = 'Automatic Device Lock is set to 2',
         Product      = 'Intune',
         Feature      = 'Device configuration',
-        Area         = 'App Store, Doc Viewing, Gaming',
+        Area         = 'Passcode',
         ResourceType = 'Policy',
         Severity     = 'High',
-        Control      = 'cis-intune-ios26-supl1:3.1.1',
+        Control      = 'cis-intune-ios-l1:Passcode.1',
         Service      = 'Graph',
         License      = 'INTUNE_A',
         Permission   = 'Graph:Scope:DeviceManagementConfiguration.Read.All',
@@ -18,16 +18,16 @@ function Test-JLIosGeneralDeviceConfigurationDocumentsBlockManagedDocumentsInUnm
     param(
         # Where the setting lives: settingsCatalog, compliance, deviceConfiguration or tenantSetting.
         [ValidateSet('settingsCatalog', 'compliance', 'deviceConfiguration', 'tenantSetting')]
-        [string] $Source = 'deviceConfiguration',
+        [string] $Source = 'settingsCatalog',
 
-        # compliance / deviceConfiguration only: the policy type, such as #microsoft.graph.windows10CompliancePolicy.
-        [string] $ODataType = '#microsoft.graph.iosGeneralDeviceConfiguration',
+        # settingsCatalog only: the platform the policy targets.
+        [string] $Platform = 'iOS',
 
-        # The property to check, dots for nested.
-        [string] $Property = 'documentsBlockManagedDocumentsInUnmanagedApps',
+        # The settings catalog setting definition id to check.
+        [string] $SettingDefinitionId = 'passcode_maximuminactivityinminutes',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'true',
+        [string[]] $Expected = '2',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -41,8 +41,8 @@ function Test-JLIosGeneralDeviceConfigurationDocumentsBlockManagedDocumentsInUnm
 
     $Params = @{
         Source              = $Source
-        ODataType           = $ODataType
-        Property            = $Property
+        Platform            = $Platform
+        SettingDefinitionId = $SettingDefinitionId
         Operator            = 'eq'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter

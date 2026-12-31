@@ -1,8 +1,95 @@
 # Changelog
 
-## cis-defender-intune-l1 0.3.1
+## cis-ios-intune-l1 0.2.0
 
-- Re-release with the published pack Guid.
+- **MP.JL.CISIOSINT.L1.001** Automatic Device Lock is set to 2
+- **MP.JL.CISIOSINT.L1.002** Maximum Grace Period is set to 0
+- **MP.JL.CISIOSINT.L1.003** Minimum Passcode Length is set to 6
+- **MP.JL.CISIOSINT.L1.004** Require Complex Passcode is set to True
+- **MP.JL.CISIOSINT.L1.005** Require Passcode on Device is set to True
+- **MP.JL.CISIOSINT.L1.006** Allow Disabling Fraud Warning is set to Blocked
+- **MP.JL.CISIOSINT.L1.007** Allow While Locked is set to False
+- **MP.JL.CISIOSINT.L1.008** Allow Activity Continuation is set to False
+- **MP.JL.CISIOSINT.L1.009** Allow AirPrint iBeacon Discovery is set to False
+- **MP.JL.CISIOSINT.L1.010** Allow App Installation is set to False
+- **MP.JL.CISIOSINT.L1.011** Allow Apple Personalized Advertising is set to False
+- **MP.JL.CISIOSINT.L1.012** Allow Auto Unlock is set to False
+- **MP.JL.CISIOSINT.L1.013** Allow Cloud Backup is set to False
+- **MP.JL.CISIOSINT.L1.014** Allow Cloud Document Sync is set to False
+- **MP.JL.CISIOSINT.L1.015** Allow Cloud Keychain Sync is set to False
+- **MP.JL.CISIOSINT.L1.016** Allow Cloud Photo Library is set to False
+- **MP.JL.CISIOSINT.L1.017** Allow Device Name Modification is set to False
+- **MP.JL.CISIOSINT.L1.018** Allow Diagnostic Submission is set to False
+- **MP.JL.CISIOSINT.L1.019** Allow Enterprise App Trust is set to False
+- **MP.JL.CISIOSINT.L1.020** Allow Enterprise Book Backup is set to False
+- **MP.JL.CISIOSINT.L1.021** Allow Enterprise Book Metadata Sync is set to False
+- **MP.JL.CISIOSINT.L1.022** Allow Erase Content And Settings is set to False
+- **MP.JL.CISIOSINT.L1.023** Allow Files Network Drive Access is set to False
+- **MP.JL.CISIOSINT.L1.024** Allow Files USB Drive Access is set to False
+- **MP.JL.CISIOSINT.L1.025** Allow Lock Screen Control Center is set to False
+- **MP.JL.CISIOSINT.L1.026** Allow Lock Screen Today View is set to False
+- **MP.JL.CISIOSINT.L1.027** Allow Managed Apps Cloud Sync is set to False
+- **MP.JL.CISIOSINT.L1.028** Allow Open From Managed To Unmanaged is set to False
+- **MP.JL.CISIOSINT.L1.029** Allow Passbook While Locked is set to False
+- **MP.JL.CISIOSINT.L1.030** Allow Password Proximity Requests is set to False
+- **MP.JL.CISIOSINT.L1.031** Allow Password Sharing is set to False
+- **MP.JL.CISIOSINT.L1.032** Allow Screen Shot is set to False
+- **MP.JL.CISIOSINT.L1.033** Allow Shared Stream is set to False
+- **MP.JL.CISIOSINT.L1.034** Allow UI Configuration Profile Installation is set to False
+- **MP.JL.CISIOSINT.L1.035** Allow VPN Creation is set to False
+- **MP.JL.CISIOSINT.L1.036** Force AirDrop Unmanaged is set to True
+- **MP.JL.CISIOSINT.L1.037** Force AirPlay Outgoing Requests Pairing Password is set to True
+- **MP.JL.CISIOSINT.L1.038** Force Authentication Before Auto Fill is set to True
+- **MP.JL.CISIOSINT.L1.039** Force Automatic Date And Time is set to True
+- **MP.JL.CISIOSINT.L1.040** Force Encrypted Backup is set to True
+- **MP.JL.CISIOSINT.L1.041** Force Limit Ad Tracking is set to True
+- **MP.JL.CISIOSINT.L1.042** Force Watch Wrist Detection is set to True
+- **MP.JL.CISIOSINT.L1.043** Require Managed Pasteboard is set to True
+- **MP.JL.CISIOSINT.L1.044** Lock Screen Footnote is set to This should be set appropriately as per 3.9.1
+- **MP.JL.CISIOSINT.L1.001** Automatic Device Lock is set to 2
+- **MP.JL.CISIOSINT.L1.002** Maximum Grace Period is set to 0
+- **MP.JL.CISIOSINT.L1.003** Minimum Passcode Length is set to 6
+- **MP.JL.CISIOSINT.L1.004** Require Complex Passcode is set to True
+- **MP.JL.CISIOSINT.L1.005** Require Passcode on Device is set to True
+- **MP.JL.CISIOSINT.L1.006** Allow Disabling Fraud Warning is set to Blocked
+- **MP.JL.CISIOSINT.L1.007** Allow While Locked is set to False
+- **MP.JL.CISIOSINT.L1.008** Allow Activity Continuation is set to False
+- **MP.JL.CISIOSINT.L1.009** Allow AirPrint iBeacon Discovery is set to False
+- **MP.JL.CISIOSINT.L1.010** Allow App Installation is set to False
+- **MP.JL.CISIOSINT.L1.011** Allow Apple Personalized Advertising is set to False
+- **MP.JL.CISIOSINT.L1.012** Allow Auto Unlock is set to False
+- **MP.JL.CISIOSINT.L1.013** Allow Cloud Backup is set to False
+- **MP.JL.CISIOSINT.L1.014** Allow Cloud Document Sync is set to False
+- **MP.JL.CISIOSINT.L1.015** Allow Cloud Keychain Sync is set to False
+- **MP.JL.CISIOSINT.L1.016** Allow Cloud Photo Library is set to False
+- **MP.JL.CISIOSINT.L1.017** Allow Device Name Modification is set to False
+- **MP.JL.CISIOSINT.L1.018** Allow Diagnostic Submission is set to False
+- **MP.JL.CISIOSINT.L1.019** Allow Enterprise App Trust is set to False
+- **MP.JL.CISIOSINT.L1.020** Allow Enterprise Book Backup is set to False
+- **MP.JL.CISIOSINT.L1.021** Allow Enterprise Book Metadata Sync is set to False
+- **MP.JL.CISIOSINT.L1.022** Allow Erase Content And Settings is set to False
+- **MP.JL.CISIOSINT.L1.023** Allow Files Network Drive Access is set to False
+- **MP.JL.CISIOSINT.L1.024** Allow Files USB Drive Access is set to False
+- **MP.JL.CISIOSINT.L1.025** Allow Lock Screen Control Center is set to False
+- **MP.JL.CISIOSINT.L1.026** Allow Lock Screen Today View is set to False
+- **MP.JL.CISIOSINT.L1.027** Allow Managed Apps Cloud Sync is set to False
+- **MP.JL.CISIOSINT.L1.028** Allow Open From Managed To Unmanaged is set to False
+- **MP.JL.CISIOSINT.L1.029** Allow Passbook While Locked is set to False
+- **MP.JL.CISIOSINT.L1.030** Allow Password Proximity Requests is set to False
+- **MP.JL.CISIOSINT.L1.031** Allow Password Sharing is set to False
+- **MP.JL.CISIOSINT.L1.032** Allow Screen Shot is set to False
+- **MP.JL.CISIOSINT.L1.033** Allow Shared Stream is set to False
+- **MP.JL.CISIOSINT.L1.034** Allow UI Configuration Profile Installation is set to False
+- **MP.JL.CISIOSINT.L1.035** Allow VPN Creation is set to False
+- **MP.JL.CISIOSINT.L1.036** Force AirDrop Unmanaged is set to True
+- **MP.JL.CISIOSINT.L1.037** Force AirPlay Outgoing Requests Pairing Password is set to True
+- **MP.JL.CISIOSINT.L1.038** Force Authentication Before Auto Fill is set to True
+- **MP.JL.CISIOSINT.L1.039** Force Automatic Date And Time is set to True
+- **MP.JL.CISIOSINT.L1.040** Force Encrypted Backup is set to True
+- **MP.JL.CISIOSINT.L1.041** Force Limit Ad Tracking is set to True
+- **MP.JL.CISIOSINT.L1.042** Force Watch Wrist Detection is set to True
+- **MP.JL.CISIOSINT.L1.043** Require Managed Pasteboard is set to True
+- **MP.JL.CISIOSINT.L1.044** Lock Screen Footnote is set to This should be set appropriately as per 3.9.1
 
 ## cis-macos-intune-l1 0.2.0
 
