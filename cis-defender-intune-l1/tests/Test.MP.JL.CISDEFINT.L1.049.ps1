@@ -1,7 +1,7 @@
 function Test-JLDefenderSubmitsamplesconsent {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.049',
-        Title        = 'Submit Samples Consent is set to Send safe samples automatically.',
+        Title        = 'Submit Samples Consent is set to Send safe samples automatically or Send all samples automatically',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
@@ -27,7 +27,7 @@ function Test-JLDefenderSubmitsamplesconsent {
         [string] $SettingDefinitionId = 'device_vendor_msft_policy_config_defender_submitsamplesconsent',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'device_vendor_msft_policy_config_defender_submitsamplesconsent_1',
+        [string[]] $Expected = ('device_vendor_msft_policy_config_defender_submitsamplesconsent_1', 'device_vendor_msft_policy_config_defender_submitsamplesconsent_3'),
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLDefenderSubmitsamplesconsent {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'eq'
+        Operator            = 'in'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

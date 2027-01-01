@@ -1,20 +1,22 @@
 ---
 name: create-intune-maester-test
-description: Add a test to one of the Maester Packs in this repo (one pack per baseline profile; one test per setting for CIS, one per STIG rule for the DoD STIG pack), such as a CIS Windows 11 Intune L1 recommendation or a DoD Windows 11 STIG rule, or create a new pack. Use when the user wants a test that checks an Intune setting (settings catalog, Endpoint Security, compliance or configuration profile property), or a pack for another baseline or profile.
+description: Add or update a test in the Maester Packs in this repo (one pack per baseline profile; one test per setting for CIS, Microsoft, ASD and NCSC packs, one per STIG rule for the DoD STIG packs), such as a CIS Windows 11, macOS or iOS recommendation, a Defender, Edge or Office setting, a DoD STIG rule, or a new pack. Use when the user wants a test that checks an Intune setting (settings catalog, Endpoint Security, compliance or configuration profile property), wants existing tests reviewed or updated so stricter values pass, or wants a pack for another baseline or profile.
 ---
 
 # Create an Intune Maester test or pack
 
 Packs and tests are written by the `JLMaesterTools` module (repo `maester-pack-tools-joeloveless`, cloned next to this
-one). Never write test files, framework entries, README rows or CHANGELOG lines by hand: the module keeps them in the
-repository's template and checks the result with Maester. Load it first:
+one). Never write new test files, framework entries, README rows or CHANGELOG lines by hand: the module keeps them in
+the repository's template and checks the result with Maester. Rule-only edits to existing tests (operator, expected
+value, title and description) may be made directly in a bulk review when the module cannot apply them cleanly; keep
+the generated structure and update every copy together. Load the module first:
 
 ```powershell
 Import-Module ../maester-pack-tools-joeloveless/JLMaesterTools/JLMaesterTools.psd1 -Force
 ```
 
 Each baseline profile is its own pack (a folder with `maester-pack.json`). Each setting is one native test (each
-STIG rule, in the DoD pack: see below): `<pack>/tests/Test.<ID>.ps1` and `Test.<ID>.md`. Reference:
+STIG rule, in the DoD STIG packs: see below): `<pack>/tests/Test.<ID>.ps1` and `Test.<ID>.md`. Reference:
 `cis-win11-intune-l1/tests/Test.MP.JL.CISW11INT.L1.001.ps1`.
 
 ## Packs
@@ -29,16 +31,21 @@ STIG rule, in the DoD pack: see below): `<pack>/tests/Test.<ID>.ps1` and `Test.<
 | `cis-office-intune-l1` | `JL.CISOFFINT.L1` | `cis-intune-office-l1` |
 | `cis-win11-intune-bl` | `JL.CISW11INT.BL` | `cis-intune-win11-bl` |
 | `cis-win11-intune-l1` | `JL.CISW11INT.L1` | `cis-intune-win11-l1` |
-| `dod-win11-intune` | `JL.DODW11INT` | `dod-win11-stig` |
+| `dod-defender-intune` | `JL.DODDEFINT` | `dod-defint` |
+| `dod-edge-intune` | `JL.DODEDGEINT` | `dod-edgeint` |
+| `dod-m365-intune` | `JL.DOD365INT` | `dod-m365int` |
 | `dod-macos-intune` | `JL.DODMACINT` | `dod-macos27-stig` |
+| `dod-win11-intune` | `JL.DODW11INT` | `dod-win11-stig` |
 | `msft-defender-intune` | `JL.MSFTDEFINT` | `msft-defint` |
 | `msft-edge-intune` | `JL.MSFTEDGINT` | `msft-edgeint` |
+| `msft-m365-intune` | `JL.MSFT365INT` | `msft-m365int` |
 | `msft-win11-intune` | `JL.MSFTW11INT` | `msft-win11int` |
 | `ncsc-win11-intune` | `JL.NCSCW11INT` | `ncsc-win11int` |
 
-## DoD STIG pack
+## DoD STIG packs
 
-`dod-win11-intune` covers the DoD Windows 11 STIG, every CAT in one pack. It differs from the CIS packs:
+`dod-win11-intune`, `dod-macos-intune`, `dod-defender-intune`, `dod-edge-intune` and `dod-m365-intune` cover the DoD
+STIGs, every CAT in one pack. They differ from the CIS packs:
 
 - **One test per STIG rule**, not per setting: a STIG is scored per rule. When one Intune setting covers several rules
   (audit Success+Failure: Credential Validation is WN11-AU-000005 failures and WN11-AU-000010 successes), each rule
@@ -68,12 +75,15 @@ within that category, such as `Firewall.3` or `SmartScreen.1`. Don't use the ben
 
 ## Stricter values pass
 
-Every test accepts a value stricter than the baseline's, not only the baseline's own: Block or Warn where it says
-Audit, a higher encryption strength or protection level, a shorter update interval. In a definition use `onlyFrom`
-(or `atLeast` / `atMost` for numbers) with every accepted value, and `includes` for a list the policy may add to; with
-`New-JLMaesterTest` use `-Operator`. Confirm each option id in the settings catalog. Watch for values that are numbers
-but not stricter, such as a signature update interval of 0 (never checks). Name the accepted values in
-`valueName`. If which value is stricter is debatable, ask.
+Every test accepts a value stricter than the baseline's, not only the baseline's own: `Block` where the benchmark
+says `Audit` (ask about `Warn`, which warns but lets the user proceed), a higher encryption strength or protection
+level, a shorter update interval, a longer cloud timeout. In a definition use `onlyFrom` (or `atLeast` / `atMost` for
+numbers) with every accepted value, and `includes` for a list the policy may add to; with `New-JLMaesterTest` use
+`-Operator`. Confirm each option id in the settings catalog (see Rules for sources). Watch for values that are numbers
+but not stricter, such as a signature update interval, passcode age or sleep timer of 0: `0` means never or disabled,
+so do not use `le` for those settings. Use an `in` list or a `match` regex such as `^(?:[1-9]|10)$` that excludes 0,
+and say "or fewer, but not 0" in the title and description. Name the accepted values in `valueName`. If which value is
+stricter is debatable, ask.
 
 ## Adding a test
 
@@ -143,6 +153,20 @@ Read the recommendation's title and remediation, not only its value: "or greater
 `ne`, `exists`, `match` for a range like "1 to 900, but not 0") and, for a child value, `-ChildOperator`. To fix a test
 that already exists, pass `-Replace`: it keeps the test's ID.
 
+## Reviewing or updating existing tests
+
+When asked to review existing tests, for example whether stricter values pass:
+
+1. Read each test's operator, expected value, `.md` wording and framework/definition entry.
+2. Compare against the benchmark wording and the setting's allowed options. Do not assume `eq` is right for numeric or
+   ordered settings.
+3. Apply "Stricter values pass", including the 0-means-never exception, and ask about debatable cases.
+4. Update the test `.ps1`, `.md`, README table row and matching `definitions/<pack>.json` entry together. Do not leave
+   an old title or wording in only one of them.
+5. Run `./tools/Test-Pack.ps1 -Pack <folder>` and `Invoke-Pester ./tests`; if Graph is connected, run the changed tests.
+6. Use `New-JLMaesterTest -Replace` where it can make the change. Rule-only bulk edits may be made directly in the
+   generated files when it cannot; keep the template and rerun both checks.
+
 ## Adding a pack
 
 A new profile (e.g. L2) or baseline is a new pack. Confirm the Code with the user first; it can never change.
@@ -171,9 +195,13 @@ the other built-in suite names are refused.
 
 ## Benchmark name and version
 
-Set once per pack in `tests/frameworks/<key>.json` (`Name`, `Version`). `Test-Pack.ps1` fails when the manifest
-`Description`, the guide `Summary`, the pack README or its row in the repo README doesn't say `v<Version>`. To move
-to a new benchmark version, follow "Moving to a new benchmark version" in the pack README.
+The framework file `tests/frameworks/<key>.json` holds the source of truth for `Name` and `Version`. The name is
+repeated in the manifest, guide, pack README, repo README, every test `.md` Description line (without the level suffix)
+and `definitions/<pack>.json` (`baseline.name`); the version is repeated in the manifest `Description`, guide `Summary`,
+pack README and repo README. `Test-Pack.ps1` fails when those files do not say `v<Version>`, but it does not check the
+name in test `.md` files or definitions. After changing a benchmark name or version, search the pack and definitions
+for the old name and update every copy. To move to a new benchmark version, follow "Moving to a new benchmark version"
+in the pack README.
 
 ## Helpers
 
@@ -195,9 +223,11 @@ to a new benchmark version, follow "Moving to a new benchmark version" in the pa
 ## Rules
 
 - **Never invent ids.** Every setting definition id, option id, property name, group id, recommendation number and
-  level must come from the user, the tenant (Graph) or a file the user points at. If it can't be verified, ask.
-- **Framework sources are user-supplied.** CIS content comes from the user's own benchmark files, not third-party
-  aggregators or MCP servers.
+  level must come from the user, the tenant (Graph), a file the user points at, or the Intune settings catalog for
+  setting and option ids. If it can't be verified, ask.
+- **Framework sources are user-supplied.** Benchmark wording, recommendations and values come from the user's own
+  benchmark files, not third-party aggregators or MCP servers. Use `Find-JLIntuneSetting` or the Intune settings
+  catalog viewer MCP to confirm setting and option ids, not to source benchmark content.
 
 ## What the tests can't check
 

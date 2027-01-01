@@ -1,7 +1,7 @@
 function Test-JLPasscodeMinimumlength {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.022',
-        Title        = 'Minimum Passcode Length is set to 15',
+        Title        = 'Minimum Passcode Length is at least 15',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Passcode',
@@ -43,7 +43,7 @@ function Test-JLPasscodeMinimumlength {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'eq'
+        Operator            = 'ge'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

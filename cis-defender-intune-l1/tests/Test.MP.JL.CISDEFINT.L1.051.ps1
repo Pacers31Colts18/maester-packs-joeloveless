@@ -1,7 +1,7 @@
 function Test-JLDefenderThreatseveritydefaultactionModerateseveritythreats {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.051',
-        Title        = 'Remediation action for Moderate severity threats is set to Quarantine. Moves files to quarantine.',
+        Title        = 'Remediation action for Moderate severity threats is set to Quarantine, Remove, or Block',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
@@ -27,7 +27,7 @@ function Test-JLDefenderThreatseveritydefaultactionModerateseveritythreats {
         [string] $SettingDefinitionId = 'device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_quarantine',
+        [string[]] $Expected = ('device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_quarantine', 'device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_remove', 'device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_block'),
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLDefenderThreatseveritydefaultactionModerateseveritythreats {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'eq'
+        Operator            = 'in'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

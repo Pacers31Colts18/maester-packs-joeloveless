@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation Restrictions.2 (Level 1).
+CIS Apple MacOS 27 Golden Gate Intune Benchmark, recommendation Restrictions.2 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **Restrictions > Allow Air Play Incoming Requests** to **False**, and no other assigned policy sets it to something else.
 

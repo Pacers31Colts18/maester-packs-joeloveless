@@ -74,24 +74,24 @@ The pack's Code and test IDs stay the same, so `Update-MtPack` moves everyone to
 | MP.JL.CISDEFINT.L1.013 | Defender.9 | Allow Script Scanning is set to Allowed. | Medium |
 | MP.JL.CISDEFINT.L1.014 | Defender.10 | Block abuse of exploited vulnerable signed drivers (Device) is set to Block | Medium |
 | MP.JL.CISDEFINT.L1.015 | Defender.11 | Block Adobe Reader from creating child processes is set to Block | Medium |
-| MP.JL.CISDEFINT.L1.016 | Defender.12 | Block all Office applications from creating child processes is set to Audit | Medium |
+| MP.JL.CISDEFINT.L1.016 | Defender.12 | Block all Office applications from creating child processes is set to Audit or Block | Medium |
 | MP.JL.CISDEFINT.L1.017 | Defender.13 | Block credential stealing from the Windows local security authority subsystem is set to Block | Medium |
 | MP.JL.CISDEFINT.L1.018 | Defender.14 | Block executable content from email client and webmail is set to Block | Medium |
-| MP.JL.CISDEFINT.L1.019 | Defender.15 | Block executable files from running unless they meet a prevalence, age, or trusted list criterion is set to Audit | Medium |
-| MP.JL.CISDEFINT.L1.020 | Defender.16 | Block execution of potentially obfuscated scripts is set to Audit | Medium |
+| MP.JL.CISDEFINT.L1.019 | Defender.15 | Block executable files from running unless they meet a prevalence, age, or trusted list criterion is set to Audit or Block | Medium |
+| MP.JL.CISDEFINT.L1.020 | Defender.16 | Block execution of potentially obfuscated scripts is set to Audit or Block | Medium |
 | MP.JL.CISDEFINT.L1.021 | Defender.17 | Block JavaScript or VBScript from launching downloaded executable content is set to Block | Medium |
 | MP.JL.CISDEFINT.L1.022 | Defender.18 | Block Office applications from creating executable content is set to Block | Medium |
 | MP.JL.CISDEFINT.L1.023 | Defender.19 | Block Office applications from injecting code into other processes is set to Block | Medium |
-| MP.JL.CISDEFINT.L1.024 | Defender.20 | Block Office communication application from creating child processes is set to Audit | Medium |
+| MP.JL.CISDEFINT.L1.024 | Defender.20 | Block Office communication application from creating child processes is set to Audit or Block | Medium |
 | MP.JL.CISDEFINT.L1.025 | Defender.21 | Block persistence through WMI event subscription is set to Block | Medium |
-| MP.JL.CISDEFINT.L1.026 | Defender.22 | Block process creations originating from PSExec and WMI commands is set to Audit | Medium |
+| MP.JL.CISDEFINT.L1.026 | Defender.22 | Block process creations originating from PSExec and WMI commands is set to Audit or Block | Medium |
 | MP.JL.CISDEFINT.L1.027 | Defender.23 | Block rebooting machine in Safe Mode is set to Block | Medium |
 | MP.JL.CISDEFINT.L1.028 | Defender.24 | Block untrusted and unsigned processes that run from USB is set to Block | Medium |
 | MP.JL.CISDEFINT.L1.029 | Defender.25 | Block Win32 API calls from Office macros is set to Block | Medium |
-| MP.JL.CISDEFINT.L1.030 | Defender.26 | Use advanced protection against ransomware is set to Audit | Medium |
+| MP.JL.CISDEFINT.L1.030 | Defender.26 | Use advanced protection against ransomware is set to Audit or Block | Medium |
 | MP.JL.CISDEFINT.L1.031 | Defender.27 | Check For Signatures Before Running Scan is set to Enabled | Medium |
-| MP.JL.CISDEFINT.L1.032 | Defender.28 | Cloud Block Level is set to High | Medium |
-| MP.JL.CISDEFINT.L1.033 | Defender.29 | Cloud Extended Timeout is set to 1 | Medium |
+| MP.JL.CISDEFINT.L1.032 | Defender.28 | Cloud Block Level is set to High, High Plus, or Zero Tolerance | Medium |
+| MP.JL.CISDEFINT.L1.033 | Defender.29 | Cloud Extended Timeout is at least 1 | Medium |
 | MP.JL.CISDEFINT.L1.034 | Defender.30 | Days Until Aggressive Catchup Quick Scan is set to 7 | Medium |
 | MP.JL.CISDEFINT.L1.035 | Defender.31 | Enable Dynamic Signature Dropped Event Reporting is set to Dynamic Security intelligence update events will be reported. | Medium |
 | MP.JL.CISDEFINT.L1.036 | Defender.32 | Enable File Hash Computation is set to Enable | Medium |
@@ -101,13 +101,13 @@ The pack's Code and test IDs stay the same, so `Update-MtPack` moves everyone to
 | MP.JL.CISDEFINT.L1.040 | Defender.36 | PUA Protection is set to PUA Protection on. Detected items are blocked. They will show in history along with other threats. | Medium |
 | MP.JL.CISDEFINT.L1.041 | Defender.37 | Quick Scan Include Exclusions is set to If you set this setting to 1, all files and directories that are excluded from real-time protection using contextual exclusions are scanned during a quick scan. | Medium |
 | MP.JL.CISDEFINT.L1.042 | Defender.38 | Real Time Scan Direction is set to Monitor all files (bi-directional). | Medium |
-| MP.JL.CISDEFINT.L1.043 | Defender.39 | Remote Encryption Protection Configured State is set to Audit: Generate EDR detections without blocking | Medium |
-| MP.JL.CISDEFINT.L1.044 | Defender.40 | Scan Parameter is set to Quick scan | Medium |
+| MP.JL.CISDEFINT.L1.043 | Defender.39 | Remote Encryption Protection Configured State is set to Audit or Block | Medium |
+| MP.JL.CISDEFINT.L1.044 | Defender.40 | Scan Parameter is set to Quick scan or Full scan | Medium |
 | MP.JL.CISDEFINT.L1.045 | Defender.41 | Schedule Quick Scan Time is set to 120 | Medium |
 | MP.JL.CISDEFINT.L1.046 | Defender.42 | Schedule Scan Day is set to Every day | Medium |
 | MP.JL.CISDEFINT.L1.047 | Defender.43 | Schedule Scan Time is set to 120 | Medium |
-| MP.JL.CISDEFINT.L1.048 | Defender.44 | Signature Update Interval is set to 4 | Medium |
-| MP.JL.CISDEFINT.L1.049 | Defender.45 | Submit Samples Consent is set to Send safe samples automatically. | Medium |
-| MP.JL.CISDEFINT.L1.050 | Defender.46 | Remediation action for High severity threats is set to Quarantine. Moves files to quarantine. | Medium |
-| MP.JL.CISDEFINT.L1.051 | Defender.47 | Remediation action for Moderate severity threats is set to Quarantine. Moves files to quarantine. | Medium |
-| MP.JL.CISDEFINT.L1.052 | Defender.48 | Remediation action for Severe threats is set to Quarantine. Moves files to quarantine. | Medium |
+| MP.JL.CISDEFINT.L1.048 | Defender.44 | Signature Update Interval is at most 4 hours, but not 0 | Medium |
+| MP.JL.CISDEFINT.L1.049 | Defender.45 | Submit Samples Consent is set to Send safe samples automatically or Send all samples automatically | Medium |
+| MP.JL.CISDEFINT.L1.050 | Defender.46 | Remediation action for High severity threats is set to Quarantine, Remove, or Block | Medium |
+| MP.JL.CISDEFINT.L1.051 | Defender.47 | Remediation action for Moderate severity threats is set to Quarantine, Remove, or Block | Medium |
+| MP.JL.CISDEFINT.L1.052 | Defender.48 | Remediation action for Severe threats is set to Quarantine, Remove, or Block | Medium |

@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation EnergySaver.5 (Level 1).
+CIS Apple MacOS 27 Golden Gate Intune Benchmark, recommendation EnergySaver.5 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **System Configuration > Energy Saver > Destroy FV Key On Standby** to **True**, and no other assigned policy sets it to something else.
 

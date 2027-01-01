@@ -1,5 +1,25 @@
 # Changelog
 
+## cis-ios-intune-l1 0.2.1
+
+- Accept stricter values than the benchmark: Automatic Device Lock at most 2 minutes (MP.JL.CISIOSINT.L1.001) and Minimum Passcode Length at least 6 (MP.JL.CISIOSINT.L1.003).
+- Updated test titles and descriptions to match.
+
+## cis-macos-intune-l1 0.2.1
+
+- Accept stricter values than the benchmark: Automatic Device Lock at most 15 minutes (MP.JL.CISMACINT.L1.014), Failed Attempts Reset In Minutes at least 15 (.018), Maximum Number of Failed Attempts at most 5 (.020), Maximum Passcode Age In Days at most 365 days but not 0 (.021), Minimum Passcode Length at least 15 (.022), Passcode Reuse Limit at least 24 (.023), and Display and System Sleep Timers at most 10 and 15 minutes but not 0 (.083, .084, .088, .089, .092, .093).
+- Updated benchmark name to CIS Apple MacOS 27 Golden Gate Intune Benchmark in test and README descriptions and definitions.
+- Updated test titles and descriptions to match.
+
+## cis-defender-intune-l1 0.3.2
+
+- Accept stricter values than the benchmark: ASR rules set to Block (MP.JL.CISDEFINT.L1.016, .019, .020, .024, .026, .030), Cloud Block Level High Plus or Zero Tolerance (.032), Cloud Extended Timeout 1 or more (.033), Remote Encryption Protection Block (.043), Scan Parameter Full scan (.044), Signature Update Interval 1-4 hours (.048), Submit Samples Consent Send all samples automatically (.049), and threat remediation Remove or Block (.050-.052).
+- Updated test titles and descriptions to match.
+
+## cis-defender-intune-l1 0.3.1
+
+- Re-release with the published pack Guid.
+
 ## cis-ios-intune-l1 0.2.0
 
 - **MP.JL.CISIOSINT.L1.001** Automatic Device Lock is set to 2

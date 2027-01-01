@@ -1,7 +1,7 @@
-# CIS Apple MacOS 27 Tahoe Intune Benchmark
+# CIS Apple MacOS 27 Golden Gate Intune Benchmark
 
 A [Maester Pack](https://maester.dev/docs/packs) that checks your Intune policies against the Level 1 recommendations of
-the [CIS Apple MacOS 27 Golden Gate Intune Benchark](https://www.cissecurity.org/benchmark/apple_macos_ios_intune) v1.0.0. One test per setting; tests are numbered in the order they were added (MP.JL.CISMACINT.L1.001), and each test's description names
+the [CIS Apple MacOS 27 Golden Gate Intune Benchmark](https://www.cissecurity.org/benchmark/apple_macos_ios_intune) v1.0.0. One test per setting; tests are numbered in the order they were added (MP.JL.CISMACINT.L1.001), and each test's description names
 its recommendation.
 
 The tests read policy configuration (a policy exists, is assigned and has the value), not whether devices applied it.
@@ -72,16 +72,16 @@ The pack's Code and test IDs stay the same, so `Update-MtPack` moves everyone to
 | MP.JL.CISMACINT.L1.011 | Intelligence.8 | Allow Transcription Summary is set to False | Medium |
 | MP.JL.CISMACINT.L1.012 | Intelligence.9 | Allow Summary is set to False | Medium |
 | MP.JL.CISMACINT.L1.013 | Intelligence.10 | Force On Device Only Dictation is set to True | Medium |
-| MP.JL.CISMACINT.L1.014 | Passcode.1 | Automatic Device Lock is set to 15 | High |
+| MP.JL.CISMACINT.L1.014 | Passcode.1 | Automatic Device Lock is at most 15 minutes | High |
 | MP.JL.CISMACINT.L1.015 | Passcode.2 | ANY is set to Not contain "CIS" or other work related terms. | Medium |
 | MP.JL.CISMACINT.L1.016 | Passcode.3 | Description is set to default | Medium |
 | MP.JL.CISMACINT.L1.017 | Passcode.4 | Regex is set to (?i)^(?!.*(password\|cis\|example)).* | Medium |
-| MP.JL.CISMACINT.L1.018 | Passcode.5 | Failed Attempts Reset In Minutes is set to 15 | Medium |
+| MP.JL.CISMACINT.L1.018 | Passcode.5 | Failed Attempts Reset In Minutes is at least 15 | Medium |
 | MP.JL.CISMACINT.L1.019 | Passcode.6 | Maximum Grace Period is set to 0 | Medium |
-| MP.JL.CISMACINT.L1.020 | Passcode.7 | Maximum Number of Failed Attempts is set to 5 | Medium |
-| MP.JL.CISMACINT.L1.021 | Passcode.8 | Maximum Passcode Age In Days is set to 365 | Medium |
-| MP.JL.CISMACINT.L1.022 | Passcode.9 | Minimum Passcode Length is set to 15 | Medium |
-| MP.JL.CISMACINT.L1.023 | Passcode.10 | Passcode Reuse Limit is set to 24 | Medium |
+| MP.JL.CISMACINT.L1.020 | Passcode.7 | Maximum Number of Failed Attempts is at most 5 | Medium |
+| MP.JL.CISMACINT.L1.021 | Passcode.8 | Maximum Passcode Age In Days is at most 365 days, but not 0 | Medium |
+| MP.JL.CISMACINT.L1.022 | Passcode.9 | Minimum Passcode Length is at least 15 | Medium |
+| MP.JL.CISMACINT.L1.023 | Passcode.10 | Passcode Reuse Limit is at least 24 | Medium |
 | MP.JL.CISMACINT.L1.024 | Passcode.11 | Require Alphanumeric Passcode is set to Enabled | Medium |
 | MP.JL.CISMACINT.L1.025 | Passcode.12 | Require Passcode on Device is set to True | Medium |
 | MP.JL.CISMACINT.L1.026 | Siri.1 | Enabled is set to False | Medium |
@@ -141,17 +141,17 @@ The pack's Code and test IDs stay the same, so `Update-MtPack` moves everyone to
 | MP.JL.CISMACINT.L1.080 | Restrictions.33 | Allow Startup Disk Modification is set to False | Medium |
 | MP.JL.CISMACINT.L1.081 | Restrictions.34 | Allow UI Configuration Profile Installation is set to False | Medium |
 | MP.JL.CISMACINT.L1.082 | Restrictions.35 | Allow Universal Control is set to False | Medium |
-| MP.JL.CISMACINT.L1.083 | EnergySaver.1 | Display Sleep Timer is set to 10 | Medium |
-| MP.JL.CISMACINT.L1.084 | EnergySaver.2 | System Sleep Timer is set to 15 | Medium |
+| MP.JL.CISMACINT.L1.083 | EnergySaver.1 | Display Sleep Timer is at most 10 minutes, but not 0 | Medium |
+| MP.JL.CISMACINT.L1.084 | EnergySaver.2 | System Sleep Timer is at most 15 minutes, but not 0 | Medium |
 | MP.JL.CISMACINT.L1.085 | EnergySaver.3 | Wake on LAN is set to False | Medium |
 | MP.JL.CISMACINT.L1.086 | EnergySaver.4 | Wake On Modem Ring is set to False | Medium |
 | MP.JL.CISMACINT.L1.087 | EnergySaver.5 | Destroy FV Key On Standby is set to True | High |
-| MP.JL.CISMACINT.L1.088 | EnergySaver.6 | Display Sleep Timer is set to 10 | Medium |
-| MP.JL.CISMACINT.L1.089 | EnergySaver.7 | System Sleep Timer is set to 15 | Medium |
+| MP.JL.CISMACINT.L1.088 | EnergySaver.6 | Display Sleep Timer is at most 10 minutes, but not 0 | Medium |
+| MP.JL.CISMACINT.L1.089 | EnergySaver.7 | System Sleep Timer is at most 15 minutes, but not 0 | Medium |
 | MP.JL.CISMACINT.L1.090 | EnergySaver.8 | Wake on LAN is set to False | Medium |
 | MP.JL.CISMACINT.L1.091 | EnergySaver.9 | Wake On Modem Ring is set to False | Medium |
-| MP.JL.CISMACINT.L1.092 | EnergySaver.10 | Display Sleep Timer is set to 10 | Medium |
-| MP.JL.CISMACINT.L1.093 | EnergySaver.11 | System Sleep Timer is set to 15 | Medium |
+| MP.JL.CISMACINT.L1.092 | EnergySaver.10 | Display Sleep Timer is at most 10 minutes, but not 0 | Medium |
+| MP.JL.CISMACINT.L1.093 | EnergySaver.11 | System Sleep Timer is at most 15 minutes, but not 0 | Medium |
 | MP.JL.CISMACINT.L1.094 | EnergySaver.12 | Wake on LAN is set to False | Medium |
 | MP.JL.CISMACINT.L1.095 | EnergySaver.13 | Wake On Modem Ring is set to False | Medium |
 | MP.JL.CISMACINT.L1.096 | Screensaver.1 | Ask For Password is set to True | Medium |

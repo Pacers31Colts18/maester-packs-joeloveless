@@ -1,7 +1,7 @@
 function Test-JLPasscodeMaximuminactivityinminutes {
     [MaesterTest(
         Id           = 'MP.JL.CISIOSINT.L1.001',
-        Title        = 'Automatic Device Lock is set to 2',
+        Title        = 'Automatic Device Lock is at most 2 minutes',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Passcode',
@@ -43,7 +43,7 @@ function Test-JLPasscodeMaximuminactivityinminutes {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'eq'
+        Operator            = 'le'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

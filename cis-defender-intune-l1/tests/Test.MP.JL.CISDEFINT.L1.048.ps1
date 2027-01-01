@@ -1,7 +1,7 @@
 function Test-JLDefenderSignatureupdateinterval {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.048',
-        Title        = 'Signature Update Interval is set to 4',
+        Title        = 'Signature Update Interval is at most 4 hours, but not 0',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
@@ -27,7 +27,7 @@ function Test-JLDefenderSignatureupdateinterval {
         [string] $SettingDefinitionId = 'device_vendor_msft_policy_config_defender_signatureupdateinterval',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = '4',
+        [string[]] $Expected = '^[1-4]$',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLDefenderSignatureupdateinterval {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'eq'
+        Operator            = 'match'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

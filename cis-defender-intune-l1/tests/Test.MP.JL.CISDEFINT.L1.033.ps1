@@ -1,7 +1,7 @@
 function Test-JLDefenderCloudextendedtimeout {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.033',
-        Title        = 'Cloud Extended Timeout is set to 1',
+        Title        = 'Cloud Extended Timeout is at least 1',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
@@ -43,7 +43,7 @@ function Test-JLDefenderCloudextendedtimeout {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'eq'
+        Operator            = 'ge'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

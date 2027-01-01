@@ -59,9 +59,9 @@ The pack's Code and test IDs stay the same, so `Update-MtPack` moves everyone to
 
 | ID | Recommendation # | Title | Severity |
 | --- | --- | --- | --- |
-| MP.JL.CISIOSINT.L1.001 | Passcode.1 | Automatic Device Lock is set to 2 | High |
+| MP.JL.CISIOSINT.L1.001 | Passcode.1 | Automatic Device Lock is at most 2 minutes | High |
 | MP.JL.CISIOSINT.L1.002 | Passcode.2 | Maximum Grace Period is set to 0 | High |
-| MP.JL.CISIOSINT.L1.003 | Passcode.3 | Minimum Passcode Length is set to 6 | High |
+| MP.JL.CISIOSINT.L1.003 | Passcode.3 | Minimum Passcode Length is at least 6 | High |
 | MP.JL.CISIOSINT.L1.004 | Passcode.4 | Require Complex Passcode is set to True | High |
 | MP.JL.CISIOSINT.L1.005 | Passcode.5 | Require Passcode on Device is set to True | High |
 | MP.JL.CISIOSINT.L1.006 | SafariBrowser.1 | Allow Disabling Fraud Warning is set to Blocked | Medium |

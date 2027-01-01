@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation Passcode.4 (Level 1).
+CIS Apple MacOS 27 Golden Gate Intune Benchmark, recommendation Passcode.4 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **Declarative Device Management (DDM) > Passcode > Regex** to **(?i)^(?!.\*(password|cis|example)).\***, and no other assigned policy sets it to something else.
 

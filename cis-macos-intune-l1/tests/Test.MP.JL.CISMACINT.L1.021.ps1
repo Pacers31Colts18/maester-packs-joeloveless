@@ -1,7 +1,7 @@
 function Test-JLPasscodeMaximumpasscodeageindays {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.021',
-        Title        = 'Maximum Passcode Age In Days is set to 365',
+        Title        = 'Maximum Passcode Age In Days is at most 365 days, but not 0',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Passcode',
@@ -27,7 +27,7 @@ function Test-JLPasscodeMaximumpasscodeageindays {
         [string] $SettingDefinitionId = 'passcode_maximumpasscodeageindays',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = '365',
+        [string[]] $Expected = '^(?:[1-9]|[1-9][0-9]|[12][0-9]{2}|3[0-5][0-9]|36[0-5])$',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLPasscodeMaximumpasscodeageindays {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'eq'
+        Operator            = 'match'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

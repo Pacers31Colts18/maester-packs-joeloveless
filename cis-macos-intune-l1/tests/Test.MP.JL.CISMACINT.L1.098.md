@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation SystemExtensions.1 (Level 1).
+CIS Apple MacOS 27 Golden Gate Intune Benchmark, recommendation SystemExtensions.1 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **System Configuration > System Extensions > Allow User Overrides** to **False**, and no other assigned policy sets it to something else.
 

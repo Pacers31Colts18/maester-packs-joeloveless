@@ -1,7 +1,7 @@
 function Test-JLPasscodePasscodereuselimit {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.023',
-        Title        = 'Passcode Reuse Limit is set to 24',
+        Title        = 'Passcode Reuse Limit is at least 24',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Passcode',
@@ -43,7 +43,7 @@ function Test-JLPasscodePasscodereuselimit {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'eq'
+        Operator            = 'ge'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

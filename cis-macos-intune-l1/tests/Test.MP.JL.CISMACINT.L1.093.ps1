@@ -1,7 +1,7 @@
 function Test-JLComAppleMcxComAppleEnergysaverPortableAcpowerSystemSleepTimer {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.093',
-        Title        = 'System Sleep Timer is set to 15',
+        Title        = 'System Sleep Timer is at most 15 minutes, but not 0',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Energy Saver',
@@ -27,7 +27,7 @@ function Test-JLComAppleMcxComAppleEnergysaverPortableAcpowerSystemSleepTimer {
         [string] $SettingDefinitionId = 'com.apple.mcx_com.apple.energysaver.portable.acpower_system sleep timer',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = '15',
+        [string[]] $Expected = '^(?:[1-9]|1[0-5])$',
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLComAppleMcxComAppleEnergysaverPortableAcpowerSystemSleepTimer {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'eq'
+        Operator            = 'match'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

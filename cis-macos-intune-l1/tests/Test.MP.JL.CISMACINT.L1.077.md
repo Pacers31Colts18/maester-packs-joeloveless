@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation Restrictions.30 (Level 1).
+CIS Apple MacOS 27 Golden Gate Intune Benchmark, recommendation Restrictions.30 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **Restrictions > Allow Password Proximity Requests** to **False**, and no other assigned policy sets it to something else.
 

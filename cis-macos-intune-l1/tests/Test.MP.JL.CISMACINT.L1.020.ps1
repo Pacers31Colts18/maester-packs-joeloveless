@@ -1,7 +1,7 @@
 function Test-JLPasscodeMaximumfailedattempts {
     [MaesterTest(
         Id           = 'MP.JL.CISMACINT.L1.020',
-        Title        = 'Maximum Number of Failed Attempts is set to 5',
+        Title        = 'Maximum Number of Failed Attempts is at most 5',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Passcode',
@@ -43,7 +43,7 @@ function Test-JLPasscodeMaximumfailedattempts {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'eq'
+        Operator            = 'le'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

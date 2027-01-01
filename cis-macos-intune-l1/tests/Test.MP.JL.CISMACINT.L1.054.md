@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation Restrictions.7 (Level 1).
+CIS Apple MacOS 27 Golden Gate Intune Benchmark, recommendation Restrictions.7 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **Restrictions > Allow Bluetooth Sharing Modification** to **False**, and no other assigned policy sets it to something else.
 
