@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation FileVault.5 (Level 1).
+CIS Apple MacOS 27 Golden Gate Intune Benchmark, recommendation FileVault.5 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **Full Disk Encryption > FileVault > Show Recovery Key** to **Disabled**, and no other assigned policy sets it to something else.
 

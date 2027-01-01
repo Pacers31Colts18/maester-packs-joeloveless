@@ -1,7 +1,7 @@
 function Test-JLDefenderAttacksurfacereductionrulesBlockofficecommunicationappfromcreatingchildprocesses {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.024',
-        Title        = 'Block Office communication application from creating child processes is set to Audit',
+        Title        = 'Block Office communication application from creating child processes is set to Audit or Block',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
@@ -27,7 +27,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockofficecommunicationappfr
         [string] $SettingDefinitionId = 'device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockofficecommunicationappfromcreatingchildprocesses',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockofficecommunicationappfromcreatingchildprocesses_audit',
+        [string[]] $Expected = ('device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockofficecommunicationappfromcreatingchildprocesses_audit', 'device_vendor_msft_policy_config_defender_attacksurfacereductionrules_blockofficecommunicationappfromcreatingchildprocesses_block'),
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLDefenderAttacksurfacereductionrulesBlockofficecommunicationappfr
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'eq'
+        Operator            = 'in'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

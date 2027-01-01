@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation LoginWindowBehavior.1 (Level 1).
+CIS Apple MacOS 27 Golden Gate Intune Benchmark, recommendation LoginWindowBehavior.1 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **Login > Login Window Behavior > Show Full Name** to **True**, and no other assigned policy sets it to something else.
 

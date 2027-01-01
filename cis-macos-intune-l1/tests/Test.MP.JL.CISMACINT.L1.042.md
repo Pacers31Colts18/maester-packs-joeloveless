@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation FileVault.6 (Level 1).
+CIS Apple MacOS 27 Golden Gate Intune Benchmark, recommendation FileVault.6 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **Full Disk Encryption > FileVault > User Enters Missing Info** to **True**, and no other assigned policy sets it to something else.
 

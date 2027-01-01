@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation Screensaver.2 (Level 1).
+CIS Apple MacOS 27 Golden Gate Intune Benchmark, recommendation Screensaver.2 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **System Configuration > Screensaver > Module Name** to **Ask For Password Module Name**, and no other assigned policy sets it to something else.
 

@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation SystemPolicyManaged.1 (Level 1).
+CIS Apple MacOS 27 Golden Gate Intune Benchmark, recommendation SystemPolicyManaged.1 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **System Policy Control > System Policy Managed > Disable Override** to **True**, and no other assigned policy sets it to something else.
 

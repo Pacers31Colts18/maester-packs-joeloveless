@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation Siri.1 (Level 1).
+CIS Apple MacOS 27 Golden Gate Intune Benchmark, recommendation Siri.1 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **Declarative Device Management (DDM) > Siri Settings > Enabled** to **False**, and no other assigned policy sets it to something else.
 

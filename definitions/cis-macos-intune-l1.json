@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "baseline": {
     "id": "cis-macos-intune-l1",
-    "name": "CIS Apple MacOS 26 Tahoe Intune Benchark",
+    "name": "CIS Apple MacOS 27 Golden Gate Intune Benchmark",
     "version": "1.0.0",
     "sourceUrl": null,
     "license": null,

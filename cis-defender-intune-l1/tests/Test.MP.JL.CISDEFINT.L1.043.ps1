@@ -1,7 +1,7 @@
 function Test-JLDefenderConfigurationBehavioralnetworkblocksRemoteencryptionprotectionRemoteencryptionprotectionconfiguredstate {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.043',
-        Title        = 'Remote Encryption Protection Configured State is set to Audit: Generate EDR detections without blocking',
+        Title        = 'Remote Encryption Protection Configured State is set to Audit or Block',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
@@ -27,7 +27,7 @@ function Test-JLDefenderConfigurationBehavioralnetworkblocksRemoteencryptionprot
         [string] $SettingDefinitionId = 'device_vendor_msft_defender_configuration_behavioralnetworkblocks_remoteencryptionprotection_remoteencryptionprotectionconfiguredstate',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'device_vendor_msft_defender_configuration_behavioralnetworkblocks_remoteencryptionprotection_remoteencryptionprotectionconfiguredstate_2',
+        [string[]] $Expected = ('device_vendor_msft_defender_configuration_behavioralnetworkblocks_remoteencryptionprotection_remoteencryptionprotectionconfiguredstate_2', 'device_vendor_msft_defender_configuration_behavioralnetworkblocks_remoteencryptionprotection_remoteencryptionprotectionconfiguredstate_1'),
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLDefenderConfigurationBehavioralnetworkblocksRemoteencryptionprot
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'eq'
+        Operator            = 'in'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned

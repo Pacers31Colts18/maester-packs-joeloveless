@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation SoftwareUpdate.6 (Level 1).
+CIS Apple MacOS 27 Golden Gate Intune Benchmark, recommendation SoftwareUpdate.6 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **Declarative Device Management (DDM) > Software Update Settings > Enable Rollback** to **False**, and no other assigned policy sets it to something else.
 

@@ -1,6 +1,6 @@
 #### Description
 
-CIS Apple MacOS 26 Tahoe Intune Benchark, recommendation FileVault.2 (Level 1).
+CIS Apple MacOS 27 Golden Gate Intune Benchmark, recommendation FileVault.2 (Level 1).
 
 The test passes when an assigned settings catalog policy for macOS sets **Full Disk Encryption > FileVault > Defer Force At User Login Max Bypass Attempts** to **0**, and no other assigned policy sets it to something else.
 

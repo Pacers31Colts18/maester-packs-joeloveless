@@ -1,7 +1,7 @@
 function Test-JLDefenderCloudblocklevel {
     [MaesterTest(
         Id           = 'MP.JL.CISDEFINT.L1.032',
-        Title        = 'Cloud Block Level is set to High',
+        Title        = 'Cloud Block Level is set to High, High Plus, or Zero Tolerance',
         Product      = 'Intune',
         Feature      = 'Device configuration',
         Area         = 'Defender',
@@ -27,7 +27,7 @@ function Test-JLDefenderCloudblocklevel {
         [string] $SettingDefinitionId = 'device_vendor_msft_policy_config_defender_cloudblocklevel',
 
         # The value the recommendation requires (the option id for a choice setting).
-        [string[]] $Expected = 'device_vendor_msft_policy_config_defender_cloudblocklevel_2',
+        [string[]] $Expected = ('device_vendor_msft_policy_config_defender_cloudblocklevel_2', 'device_vendor_msft_policy_config_defender_cloudblocklevel_4', 'device_vendor_msft_policy_config_defender_cloudblocklevel_6'),
 
         # Only policies whose name matches this wildcard count, such as 'W11-CIS-*'. Empty uses the JLIntune.PolicyNameFilter setting.
         [string] $PolicyNameFilter,
@@ -43,7 +43,7 @@ function Test-JLDefenderCloudblocklevel {
         Source              = $Source
         Platform            = $Platform
         SettingDefinitionId = $SettingDefinitionId
-        Operator            = 'eq'
+        Operator            = 'in'
         Expected            = $Expected
         PolicyNameFilter    = $PolicyNameFilter
         IncludeUnassigned   = $IncludeUnassigned
