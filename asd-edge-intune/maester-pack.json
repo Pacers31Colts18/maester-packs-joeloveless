@@ -4,7 +4,7 @@
   "Guid": "54db0aed-ecab-4616-b4c4-98b17875ab63",
   "Name": "ASD Blueprint for Secure Cloud - Microsoft Edge Hardening",
   "Description": "Checks that Intune policies configure the recommendations of the ASD Blueprint for Secure Cloud - Microsoft Edge Hardening v1.4.0. One test per setting.",
-  "Version": "0.1.0",
+  "Version": "1.4.0",
   "Publisher": "pacers31colts18",
   "License": "MIT",
   "Homepage": "https://github.com/Pacers31Colts18/maester-packs-joeloveless/tree/main/asd-edge-intune",
