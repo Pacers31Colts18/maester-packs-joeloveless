@@ -1,6 +1,6 @@
 # Changelog
 
-## asd-edge-intune 0.1.0
+## asd-edge-intune 1.4.0
 
 First version.
 
