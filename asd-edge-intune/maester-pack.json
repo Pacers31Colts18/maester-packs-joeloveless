@@ -1,0 +1,38 @@
+{
+  "$schema": "https://maester.dev/schemas/maester-pack-1.0.json",
+  "Id": "pacers31colts18.asd-edge-intune",
+  "Guid": "54db0aed-ecab-4616-b4c4-98b17875ab63",
+  "Name": "ASD Blueprint for Secure Cloud - Microsoft Edge Hardening",
+  "Description": "Checks that Intune policies configure the recommendations of the ASD Blueprint for Secure Cloud - Microsoft Edge Hardening v1.4.0. One test per setting.",
+  "Version": "1.4.0",
+  "Publisher": "pacers31colts18",
+  "License": "MIT",
+  "Homepage": "https://github.com/Pacers31Colts18/maester-packs-joeloveless/tree/main/asd-edge-intune",
+  "Support": "https://github.com/Pacers31Colts18/maester-packs-joeloveless/issues",
+  "RequiresMaester": ">=3.0",
+  "Code": "JL.ASDEDGEINT",
+  "Suites": [
+    "tests"
+  ],
+  "Helpers": [
+    "helpers"
+  ],
+  "Guide": "maester-pack.guide.json",
+  "Banner": "assets/banner.png",
+  "Uses": {
+    "Services": [
+      "Graph"
+    ],
+    "GraphScopes": [
+      "DeviceManagementConfiguration.Read.All",
+      "GroupMember.Read.All"
+    ],
+    "TenantWrites": [],
+    "Network": [],
+    "Modules": []
+  },
+  "Categories": [
+    "Intune",
+    "Devices"
+  ]
+}
