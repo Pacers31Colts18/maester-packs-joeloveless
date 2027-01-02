@@ -22,13 +22,7 @@ function ConvertTo-JlIntuneSettingList {
             $values = @($Instance.simpleSettingValue.value)
         }
         '#microsoft.graph.deviceManagementConfigurationSimpleSettingCollectionInstance' {
-            # Edge list policies can arrive as one comma-separated string in a one-item collection; split it so list
-            # operators compare the configured entries individually.
-            $values = @($Instance.simpleSettingCollectionValue | ForEach-Object {
-                    if ($_.value -is [string] -and $_.value.Contains(',')) {
-                        $_.value -split ',' | ForEach-Object { $_.Trim() } | Where-Object { $_ }
-                    } else { $_.value }
-                })
+            $values = @($Instance.simpleSettingCollectionValue.value)
         }
         '#microsoft.graph.deviceManagementConfigurationGroupSettingInstance' {
             $children = @($Instance.groupSettingValue.children)

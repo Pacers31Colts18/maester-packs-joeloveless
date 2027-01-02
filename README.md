@@ -40,7 +40,6 @@ One pack per baseline profile, one test per setting. Every pack needs Maester 3.
 
 | Pack | Folder | Code | Checks |
 | --- | --- | --- | --- |
-| ASD Blueprint for Secure Cloud - Microsoft Edge Hardening | [asd-edge-intune](asd-edge-intune/README.md) | `JL.ASDEDGEINT` | ASD Blueprint for Secure Cloud - Microsoft Edge Hardening v1.4.0 |
 | ASD Blueprint for Secure Cloud - Windows Hardening | [asd-win11-intune](asd-win11-intune/README.md) | `JL.ASDW11INT` | ASD Blueprint for Secure Cloud - Windows Hardening v1.3.6 |
 
 ### United Kingdom NCSC

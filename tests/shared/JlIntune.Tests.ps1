@@ -131,17 +131,6 @@ Describe 'JlIntune helpers' {
             $list[0].IsGroup | Should -BeTrue
             $list[1].Values | Should -Be 30
         }
-
-        It 'splits a comma-separated simple setting collection value' {
-            $instance = [pscustomobject]@{
-                '@odata.type'                = '#microsoft.graph.deviceManagementConfigurationSimpleSettingCollectionInstance'
-                settingDefinitionId          = 'list'
-                simpleSettingCollectionValue = @([pscustomobject]@{ value = 'passwords, autofill, extensions' })
-            }
-            $list = @(ConvertTo-JlIntuneSettingList -Instance $instance)
-            $list.Id | Should -Be 'list'
-            $list[0].Values | Should -Be 'passwords', 'autofill', 'extensions'
-        }
     }
 
     Describe 'Test-JlIntuneSetting' {
