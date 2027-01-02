@@ -1,0 +1,14 @@
+{
+  "Id": "JL.ASDEDGEINT",
+  "Name": "ASD Blueprint for Secure Cloud - Microsoft Edge Hardening",
+  "Source": "Custom",
+  "Tags": [
+    "ASD-EDGE"
+  ],
+  "RequiresMaester": "3.0",
+  "Frameworks": [
+    {
+      "Key": "asd-edgeint"
+    }
+  ]
+}
